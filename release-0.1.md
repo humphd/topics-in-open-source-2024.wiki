@@ -158,6 +158,6 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 When you have completed all the requirements above, please add your details to the table below.
 
-| Name              | Blog Post (URL)            | GitHub Repo (URL)                    | |Language    |
+| Name              | Blog Post (URL)            | GitHub Repo (URL)                    |  Language    |
 |-------------------|----------------------------|--------------------------------------|--------------|      
 | Your Name         | https://example.com/blog/1 | https://github.com/example/til       |  JavaScript  |
