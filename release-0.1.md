@@ -144,9 +144,10 @@ You will be graded on the following.  Please make sure you have addressed everyt
 * GitHub Repo contains LICENSE file
 * GitHub Repo contains a README.md file with clear and complete information on the steps to use the tool, examples, and all of its features
 * GitHub README.md is free of typos, spelling mistakes, formatting or other errors
-* README includes a Movie, GIF, or link to recorded demo using [vhs](https://github.com/charmbracelet/vhs), [asciinema](https://asciinema.org/), or screen recording showing how your tool works
+* README includes a short Movie, GIF, or link to recorded demo using [vhs](https://github.com/charmbracelet/vhs), [asciinema](https://asciinema.org/), or screen recording showing a brief demo of how your tool works
 * GitHub Repo contains project's Source Code
 * GitHub Repo contains an `examples/` directory with some sample/test files to use
+* GitHub Repo does NOT contain any API Keys or other secrets (make sure you don't leak these when you add your code!)
 * Source Code implements all Mandatory Requirements, and each one is Complete and Working
 * Source Code implements 2 of the Optional Requirements, and both are Complete and Working
 * Source Code is well written (consistent formatting, code comments, good naming, etc)
