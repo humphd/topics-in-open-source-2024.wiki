@@ -66,6 +66,8 @@ Each of these providers works in a similar way:
 
 After that, you can use any of the [many open source libraries](https://platform.openai.com/docs/libraries/community-libraries) for different programming languages that work with OpenAI compatible APIs.  If you don't find one you like, you can also use direct HTTP calls.
 
+You can also try the API Base URL https://free-chatcraft-ai.deno.dev/api/v1 we use in [ChatCraft](https://chatcraft.org/) for our free provider (use any string for the API Key, since no API key is necessary).  It will route between various free models for you automatically if you use the `auto` model.  See https://free-chatcraft-ai.deno.dev/api/v1/models for the list of all models it supports.
+
 ### Required Features (implement ALL)
 
 To begin, your tool must include all of the following: 
