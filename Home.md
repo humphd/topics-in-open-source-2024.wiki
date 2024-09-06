@@ -39,7 +39,7 @@ Our community is made up of these amazing people:
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
 | Nonthachai Plodthong | [fadingNA](https://github.com/fadingNA) | https://dev.to/fadingna/|
 | Majd Al Mnayer | [Mounayer](https://github.com/Mounayer) | https://dev.to/majd_almnayer_2101 |
-| Lily Huang | [lilyhuang-github](https://github.com/lilyhuang-github) | https://dev.to/vriskaserket |
+| Lily Huang | [lilyhuang-github](https://github.com/lilyhuang-github) | https://vriskaserket2.wordpress.com/ |
 | Henrique Toshio Sagara | [HTSagara](https://github.com/HTSagara) | https://dev.to/htsagara |
 | Cleo Buenaventura | [cleobnvntra](https://github.com/cleobnvntra) | https://dev.to/cleobnvntra |
 | Abdullah Al Mamun Fahim | [aamfahim](https://github.com/aamfahim) | https://dev.to/aamfahim |
@@ -52,4 +52,6 @@ Our community is made up of these amazing people:
 | Anh Chien Vu | [AnhChienVu](https://github.com/AnhChienVu) | https://dev.to/anhchienvu |
 | Peter Wan | [peterdanwan](https://github.com/peterdanwan) | https://dev.to/peterdanwan |
 | Bregwin Jogi | [brokoli777](https://github.com/brokoli777) | https://dev.to/bregwin |
+| Harshil Patel | [hpatel292-seneca](https://github.com/hpatel292-seneca) | https://dev.to/harshil_patel |
+
 
