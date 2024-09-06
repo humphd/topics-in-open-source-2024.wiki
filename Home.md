@@ -53,5 +53,5 @@ Our community is made up of these amazing people:
 | Peter Wan | [peterdanwan](https://github.com/peterdanwan) | https://dev.to/peterdanwan |
 | Bregwin Jogi | [brokoli777](https://github.com/brokoli777) | https://dev.to/bregwin |
 | Harshil Patel | [hpatel292-seneca](https://github.com/hpatel292-seneca) | https://dev.to/harshil_patel |
-
+| Krinskumar Vaghasia | [KrinsKumar](https://github.com/KrinsKumar)| https://dev.to/krinskumar |
 
