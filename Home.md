@@ -51,3 +51,5 @@ Our community is made up of these amazing people:
 | Aryan Khurana | [AryanK1511](https://github.com/AryanK1511) | https://aryank1511.hashnode.dev/ |
 | Anh Chien Vu | [AnhChienVu](https://github.com/AnhChienVu) | https://dev.to/anhchienvu |
 | Peter Wan | [peterdanwan](https://github.com/peterdanwan) | https://dev.to/peterdanwan |
+| Bregwin Jogi | [brokoli777](https://github.com/brokoli777) | https://dev.to/bregwin |
+
