@@ -42,3 +42,6 @@ Our community is made up of these amazing people (add yourself!)
 | Lily Huang | [lilyhuang-github](https://github.com/lilyhuang-github) | https://dev.to/vriskaserket |
 | Henrique Toshio Sagara | [HTSagara](https://github.com/HTSagara) | https://dev.to/htsagara |
 | Cleo Buenaventura | [cleobnvntra](https://github.com/cleobnvntra) | https://dev.to/cleobnvntra |
+| Abdullah Al Mamun Fahim | [aamfahim](https://github.com/aamfahim) | https://dev.to/aamfahim |
+| Uday Rana | [uday-rana](https://github.com/uday-rana) | https://dev.to/udayrana |
+| Kannav Sethi | [Kannav02](https://github.com/Kannav02) | https://dev.to/kannav02 |
