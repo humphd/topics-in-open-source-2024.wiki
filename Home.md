@@ -37,3 +37,8 @@ Our community is made up of these amazing people (add yourself!)
 |Name | GitHub | Blog |
 |-----|--------|------|
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
+| Nonthachai Plodthong | [fadingNA](https://github.com/fadingNA) | https://dev.to/fadingna/|
+| Majd Al Mnayer | [Mounayer](https://github.com/Mounayer) | https://dev.to/majd_almnayer_2101 |
+| Lily Huang | [lilyhuang-github](https://github.com/lilyhuang-github) | https://dev.to/vriskaserket |
+| Henrique Toshio Sagara | [HTSagara](https://github.com/HTSagara) | https://dev.to/htsagara |
+| Cleo Buenaventura | [cleobnvntra](https://github.com/cleobnvntra) | https://dev.to/cleobnvntra |
