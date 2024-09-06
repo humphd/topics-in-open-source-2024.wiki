@@ -46,3 +46,5 @@ Our community is made up of these amazing people (add yourself!)
 | Uday Rana | [uday-rana](https://github.com/uday-rana) | https://dev.to/udayrana |
 | Kannav Sethi | [Kannav02](https://github.com/Kannav02) | https://dev.to/kannav02 |
 | Mayank Kumar | [mayank-Pareek](https://github.com/mayank-Pareek) | https://dev.to/mayankpareek |
+| Fahad Ali Khan | [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca)] | https://dev.to/fahadalikhanca |
+| Hyunjin Shin | [gitdevjin](https://github.com/gitdevjin) | https://dev.to/jinger-ale |
