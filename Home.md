@@ -32,7 +32,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 
 Open Source is about community and people working together to solve complex problems together.  Being part of a community of software developers will help you write better code, and hopefully have more fun!
 
-Our community is made up of these amazing people (add yourself!)
+Our community is made up of these amazing people:
 
 |Name | GitHub | Blog |
 |-----|--------|------|
@@ -48,3 +48,6 @@ Our community is made up of these amazing people (add yourself!)
 | Mayank Kumar | [mayank-Pareek](https://github.com/mayank-Pareek) | https://dev.to/mayankpareek |
 | Fahad Ali Khan | [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca)] | https://dev.to/fahadalikhanca |
 | Hyunjin Shin | [gitdevjin](https://github.com/gitdevjin) | https://dev.to/jinger-ale |
+| Aryan Khurana | [AryanK1511](https://github.com/AryanK1511) | https://aryank1511.hashnode.dev/ |
+| Anh Chien Vu | [AnhChienVu](https://github.com/AnhChienVu) | https://dev.to/anhchienvu |
+| Peter Wan | [peterdanwan](https://github.com/peterdanwan) | https://dev.to/peterdanwan |
