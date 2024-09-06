@@ -163,4 +163,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name              | Blog Post (URL)            | GitHub Repo (URL)                    |  Language    |
 |-------------------|----------------------------|--------------------------------------|--------------|      
-| Your Name         | https://example.com/blog/1 | https://github.com/example/til       |  JavaScript  |
+| Majd Al Mnayer         | https://dev.to/majd_almnayer_2101/from-good-to-great-code-with-optimizeit-4p0n | https://github.com/Mounayer/OptimizeIt       |  TypeScript  |
