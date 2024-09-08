@@ -165,4 +165,4 @@ When you have completed all the requirements above, please add your details to t
 |-------------------|----------------------------|--------------------------------------|--------------|      
 | Majd Al Mnayer         | https://dev.to/majd_almnayer_2101/from-good-to-great-code-with-optimizeit-4p0n | https://github.com/Mounayer/OptimizeIt       |  TypeScript  |
 | Nonthachai Plodthong        | https://dev.to/fadingna/chatminal-1m4g | https://github.com/fadingNA/chat-completion-api       |  Python  |
-
+|Aryan Khurana|https://aryank1511.hashnode.dev/osd600-release001|https://github.com/AryanK1511/github-echo|`Python3`|
