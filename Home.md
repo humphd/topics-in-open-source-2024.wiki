@@ -55,3 +55,7 @@ Our community is made up of these amazing people:
 | Harshil Patel | [hpatel292-seneca](https://github.com/hpatel292-seneca) | https://dev.to/harshil_patel |
 | Krinskumar Vaghasia | [KrinsKumar](https://github.com/KrinsKumar)| https://dev.to/krinskumar |
 | Rong Chen | [Elisaaa](https://github.com/Elisaaa) | https://dev.to/elisaaa |
+| Christian Duarte | [cduarte3](https://github.com/cduarte3) | https://dev.to/cduarte3 |
+| Vinh Nhan | [vinhyan](https://github.com/vinhyan) | https://dev.to/vinhyan |
+| Liam Hutchinson | [mpa-LHutchinson](https://github.com/mpa-LHutchinson) | https://dev.to/mpalhutchinson |
+
