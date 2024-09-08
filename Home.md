@@ -69,4 +69,5 @@ Our community is made up of these amazing people:
 | Tasbi Tasbi | [Tasbi03](https://github.com/Tasbi03) | https://dev.to/tasbi03 |
 | Buxton Philp-Preuss | [Buxton-Philp-Preuss](https://github.com/Buxton-Philp-Preuss) | https://dev.to/buxton_philp-preuss |
 | Inderpreet Singh Parmar | [InderParmar](https://github.com/InderParmar) | https://dev.to/inderpreet |
+| Ajo George | [ajogseneca](https://github.com/ajogseneca) | https://dev.to/ajogseneca |
  
