@@ -58,4 +58,9 @@ Our community is made up of these amazing people:
 | Christian Duarte | [cduarte3](https://github.com/cduarte3) | https://dev.to/cduarte3 |
 | Vinh Nhan | [vinhyan](https://github.com/vinhyan) | https://dev.to/vinhyan |
 | Liam Hutchinson | [mpa-LHutchinson](https://github.com/mpa-LHutchinson) | https://dev.to/mpalhutchinson |
-
+| Arina Kolodeznikova | [arilloid](https://github.com/arilloid) | https://dev.to/arilloid/series/28695 |
+| Andrii Sych | [SychAndrii](https://github.com/SychAndrii) | https://dev.to/sych_andrii |
+| Amir Mullagaliev | [mulla028](https://github.com/mulla028) | https://dev.to/amullagaliev |
+| Jerus Allen Dorotan | [jadorotan](https://github.com/jadorotan) | https://dev.to/jadorotan |
+| Adam Davis | [Add00](https://github.com/Add00) | https://dev.to/add00 |
+| Aldrin Fernandez | [aldrin312](https://github.com/aldrin312) | https://dev.to/aldrin312 |
