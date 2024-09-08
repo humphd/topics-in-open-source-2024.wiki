@@ -64,3 +64,9 @@ Our community is made up of these amazing people:
 | Jerus Allen Dorotan | [jadorotan](https://github.com/jadorotan) | https://dev.to/jadorotan |
 | Adam Davis | [Add00](https://github.com/Add00) | https://dev.to/add00 |
 | Aldrin Fernandez | [aldrin312](https://github.com/aldrin312) | https://dev.to/aldrin312 |
+| Madhur Saluja | [MadhurSaluja](https://github.com/MadhurSaluja) | https://dev.to/msaluja |
+| Theo | [TheoForger](https://github.com/TheoForger) | https://dev.to/theoforger |
+| Tasbi Tasbi | [Tasbi03](https://github.com/Tasbi03) | https://dev.to/tasbi03 |
+| Buxton Philp-Preuss | [Buxton-Philp-Preuss](https://github.com/Buxton-Philp-Preuss) | https://dev.to/buxton_philp-preuss |
+| Inderpreet Singh Parmar | [InderParmar](https://github.com/InderParmar) | https://dev.to/inderpreet |
+ 
