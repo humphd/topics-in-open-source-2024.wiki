@@ -168,3 +168,4 @@ When you have completed all the requirements above, please add your details to t
 |Aryan Khurana|https://aryank1511.hashnode.dev/osd600-release001|https://github.com/AryanK1511/github-echo|`Python3`|
 |Lily Huang|https://vriskaserket2.wordpress.com/2024/09/09/cli-app-name-figuring-out/|https://github.com/lilyhuang-github/sweet-and-sour-maker|Typescript|
 | Uday Rana | https://dev.to/udayrana/building-codeshift-39k9 | https://github.com/uday-rana/codeshift | JavaScript |
+| Henrique Sagara | https://dev.to/htsagara/readmegenie-release-01-5cbc | https://github.com/HTSagara/readme_genie | Python |
