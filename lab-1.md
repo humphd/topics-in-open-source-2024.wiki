@@ -111,6 +111,6 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 
 | Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Your Repo (URL) | GitHub Name of Student Who Reviewed Your Repo |
 |---------------|-------------------------|-------------------|-------------------|-----------------------|      
-| Majd Al Mnayer | https://dev.to/majd_almnayer_2101/you-review-my-code-and-ill-review-yours-2j5l | https://github.com/cleobnvntra/rm-generator | https://github.com/Mounayer/OptimizeIt | cleobnvntra |
+| Majd Al Mnayer | https://dev.to/majd_almnayer_2101/you-review-my-code-and-ill-review-yours-2j5l | https://github.com/cleobnvntra/genereadme | https://github.com/Mounayer/OptimizeIt | cleobnvntra |
 | Nonthachai Plodthong | https://dev.to/fadingna/issue-01-3g2 | https://github.com/hpatel292-seneca/ResumeEnhancer | https://github.com/fadingNA/chat-completion-api | hpatel292-seneca |
 | Cleo Buenaventura | https://dev.to/cleobnvntra/first-collaboration-with-the-open-source-community-4ffp | https://github.com/Mounayer/OptimizeIt | https://github.com/cleobnvntra/genereadme | Mounayer |
