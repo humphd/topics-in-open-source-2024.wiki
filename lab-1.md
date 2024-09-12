@@ -93,7 +93,7 @@ When you're finished Steps 1-5, write a blog post.  In your post, talk about the
 - How did you go about doing your code reviews?  Do you prefer an async or sync approach?  Why?
 - What was it like testing and reviewing someone else's code?  Did you run into any problems?  Did anything surprise you?
 - What was it like having someone test and review your code?  Were you surprised by anything?
-- What kind of issues came up in your the testing and review?  Discuss a few of them in detail.
+- What kind of issues came up in your testing and review?  Discuss a few of them in detail.
 - Provide links to issues you filed, and summarize what you found
 - Provide links to issues that were filed on your repo, and what they were about
 - Were you able to fix all your issues?  What was that like?
