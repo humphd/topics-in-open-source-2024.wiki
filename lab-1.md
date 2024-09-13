@@ -116,3 +116,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Cleo Buenaventura | https://dev.to/cleobnvntra/first-collaboration-with-the-open-source-community-4ffp | https://github.com/Mounayer/OptimizeIt | https://github.com/cleobnvntra/genereadme | Mounayer |
 | Anh Chien Vu | https://dev.to/anhchienvu/working-in-an-open-source-environment-reviews-and-reflections-2enp | https://github.com/gitdevjin/code-mage | https://github.com/AnhChienVu/VShell | gitdevjin |
 | Harshil Patel | https://dev.to/harshil_patel/navigating-the-world-of-open-source-collaboration-my-first-experience-with-code-reviews-jpo | https://github.com/fadingNA/chat-completion-api | https://github.com/hpatel292-seneca/ResumeEnhancer | fadingNA |
+| Kannav Sethi | https://dev.to/kannav02/navigating-code-reviews-and-understanding-issues-4b1k | https://github.com/brokoli777/RefactorCode | https://github.com/Kannav02/DialectMorph | brokoli777 |
