@@ -166,7 +166,7 @@ When you have completed all the requirements above, please add your details to t
 | Majd Al Mnayer         | https://dev.to/majd_almnayer_2101/from-good-to-great-code-with-optimizeit-4p0n | https://github.com/Mounayer/OptimizeIt       |  TypeScript  |
 | Nonthachai Plodthong        | https://dev.to/fadingna/chatminal-1m4g | https://github.com/fadingNA/chat-completion-api       |  Python  |
 |Aryan Khurana|https://aryank1511.hashnode.dev/osd600-release001|https://github.com/AryanK1511/github-echo|`Python3`|
-|Lily Huang|https://vriskaserket2.wordpress.com/2024/09/09/cli-app-name-figuring-out/|https://github.com/lilyhuang-github/sweet-and-sour-maker|Typescript|
+|Lily Huang|https://vriskaserket2.wordpress.com/2024/09/13/rat-assistant/|https://github.com/lilyhuang-github/sweet-and-sour-maker|Typescript|
 | Uday Rana | https://dev.to/udayrana/building-codeshift-39k9 | https://github.com/uday-rana/codeshift | JavaScript |
 | Henrique Sagara | https://dev.to/htsagara/readmegenie-release-01-5cbc | https://github.com/HTSagara/readme_genie | Python |
 | Peter Wan | TBD | https://github.com/peterdanwan/gimme_readme | JavaScript |
