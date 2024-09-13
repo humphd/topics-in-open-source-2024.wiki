@@ -119,3 +119,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Kannav Sethi | https://dev.to/kannav02/navigating-code-reviews-and-understanding-issues-4b1k | https://github.com/brokoli777/RefactorCode | https://github.com/Kannav02/DialectMorph | brokoli777 |
 | Uday Rana | TBD | https://github.com/vinhyan/barrierless | https://github.com/uday-rana/codeshift | vinhyan |
 | Henrique Toshio Sagara | https://dev.to/htsagara/peer-review-2bce | https://github.com/mulla028/PolyglotCode | https://github.com/htsagara/readme_genie | mulla028 |
+| Hyunjin Shin | https://dev.to/jinger-ale/osd600-lab1-100o | https://github.com/AnhChienVu/VShell/issues | https://github.com/gitdevjin/code-mage | AnhChienVu |
