@@ -122,6 +122,6 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Hyunjin Shin | https://dev.to/jinger-ale/osd600-lab1-100o | https://github.com/AnhChienVu/VShell/issues | https://github.com/gitdevjin/code-mage | AnhChienVu |
 | Peter Wan | TBD | https://github.com/peterdanwan/gimme_readme | https://github.com/AryanK1511/github-echo | AryanK1511 |
 | Ajo George | TBD | https://github.com/mpa-LHutchinson/Auto-README | https://github.com/ajogseneca/DocBot | mpa-LHutchinson |
-| Amir Mullagaliev | TBD | hhttps://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
+| Amir Mullagaliev | TBD | https://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
 
 
