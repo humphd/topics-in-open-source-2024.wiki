@@ -118,3 +118,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Harshil Patel | https://dev.to/harshil_patel/navigating-the-world-of-open-source-collaboration-my-first-experience-with-code-reviews-jpo | https://github.com/fadingNA/chat-completion-api | https://github.com/hpatel292-seneca/ResumeEnhancer | fadingNA |
 | Kannav Sethi | https://dev.to/kannav02/navigating-code-reviews-and-understanding-issues-4b1k | https://github.com/brokoli777/RefactorCode | https://github.com/Kannav02/DialectMorph | brokoli777 |
 | Uday Rana | TBD | https://github.com/vinhyan/barrierless | https://github.com/uday-rana/codeshift | vinhyan |
+| Henrique Toshio Sagara | https://dev.to/htsagara/peer-review-2bce | https://github.com/mulla028/PolyglotCode | https://github.com/htsagara/readme_genie | mulla028 |
