@@ -125,5 +125,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Amir Mullagaliev | TBD | https://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
 | Liam Hutchinson | TBD | https://github.com/ajogseneca/DocBot | https://github.com/mpa-LHutchinson/Auto-README | ajogseneca |
 | Bregwin Jogi | https://dev.to/bregwin/starting-a-open-source-project-55d1 | https://github.com/Kannav02/DialectMorph | https://github.com/brokoli777/RefactorCode | Kannav02 |
-| Christian Duarte | TBD | https://github.com/Add00/DocBot | https://github.com/cduarte3/f2read | Add00 |
+| Christian Duarte | https://dev.to/cduarte3/week-2-2n27 | https://github.com/Add00/DocBot | https://github.com/cduarte3/f2read | Add00 |
 | Lily Huang | https://vriskaserket2.wordpress.com/2024/09/13/updating-stuff/ |https://github.com/arilloid/addcom| https://github.com/lilyhuang-github/rat-assistant| arilloid|
