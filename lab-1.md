@@ -123,5 +123,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Peter Wan | TBD | https://github.com/peterdanwan/gimme_readme | https://github.com/AryanK1511/github-echo | AryanK1511 |
 | Ajo George | TBD | https://github.com/mpa-LHutchinson/Auto-README | https://github.com/ajogseneca/DocBot | mpa-LHutchinson |
 | Amir Mullagaliev | TBD | https://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
-
+| Liam Hutchinson | TBD | https://github.com/ajogseneca/DocBot | https://github.com/mpa-LHutchinson/Auto-README | ajogseneca |
 
