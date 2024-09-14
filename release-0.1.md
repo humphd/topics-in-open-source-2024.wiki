@@ -171,3 +171,4 @@ When you have completed all the requirements above, please add your details to t
 | Henrique Sagara | https://dev.to/htsagara/readmegenie-release-01-5cbc | https://github.com/HTSagara/readme_genie | Python |
 | Peter Wan | https://dev.to/peterdanwan/dev-log-gimmereadme-01-release-3kfn | https://github.com/peterdanwan/gimme_readme | JavaScript |
 | Ajo George | TBD | https://github.com/ajogseneca/DocBot | Python |
+| Theo | TBD | https://github.com/theoforger/mastermind | Rust |
