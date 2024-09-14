@@ -131,3 +131,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Adam Davis | https://dev.to/add00/learning-collaoration-3lfb | https://github.com/cduarte3/f2read | https://github.com/Add00/DocBot | cduarte3 |
 | Krins Vaghasia | https://dev.to/krinskumar/peer-code-review-4gp |https://github.com/Elisassa/Code-Formatter-Advisor| https://github.com/KrinsKumar/Scrappy| [Elisassa](https://github.com/Elisassa)|
 | Rong Chen | https://dev.to/elisassa/review-my-partner-code-3po1 |https://github.com/KrinsKumar/Scrappy| https://github.com/Elisassa/Code-Formatter-Advisor| [KrinsKumar](https://github.com/KrinsKumar)|
+| Aldrin Fernandez | https://dev.to/aldrin312/lab-code-review-57c1 |https://github.com/fadingNA/chat-completion-api| https://github.com/aldrin312/AutoCommentingTool| [fadingNA](https://github.com/fadingNA)|
