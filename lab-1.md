@@ -134,3 +134,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Aldrin Fernandez | https://dev.to/aldrin312/lab-code-review-57c1 |https://github.com/fadingNA/chat-completion-api| https://github.com/aldrin312/AutoCommentingTool| [fadingNA](https://github.com/fadingNA)|
 | Abdullah Al Mamun Fahim | https://dev.to/aamfahim/dealing-with-issues-ofp | https://github.com/SychAndrii/infusion | https://github.com/aamfahim/explainer.js | [Andrii Sych](https://github.com/SychAndrii)|
 | Aryan Khurana | https://aryank1511.hashnode.dev/my-open-source-journey-week-01 | https://github.com/peterdanwan/gimme_readme | https://github.com/AryanK1511/github-echo | [Peter Wan](https://github.com/peterdanwan)|
+| Arina Kolodeznikova | https://dev.to/arilloid/doing-code-reviews-filing-github-issues-8b6 | https://github.com/lilyhuang-github/rat-assistant | https://github.com/arilloid/addcom | [Lily Huang](https://github.com/lilyhuang-github)
