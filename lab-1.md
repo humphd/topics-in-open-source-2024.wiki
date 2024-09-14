@@ -129,3 +129,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Lily Huang | https://vriskaserket2.wordpress.com/2024/09/13/updating-stuff/ |https://github.com/arilloid/addcom| https://github.com/lilyhuang-github/rat-assistant| arilloid|
 | Andrii Sych | https://dev.to/sych_andrii/infusion-docs-generation-cli-tool-ipg |https://github.com/aamfahim/explainer.js| https://github.com/SychAndrii/infusion| aamfahim|
 | Adam Davis | https://dev.to/add00/learning-collaoration-3lfb | https://github.com/cduarte3/f2read | https://github.com/Add00/DocBot | cduarte3 |
+| Krins Vaghasia | https://dev.to/krinskumar/peer-code-review-4gp |https://github.com/Elisassa/Code-Formatter-Advisor| https://github.com/KrinsKumar/Scrappy| [Elisassa](https://github.com/Elisassa)|
