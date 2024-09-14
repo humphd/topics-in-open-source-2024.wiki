@@ -122,7 +122,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Hyunjin Shin | https://dev.to/jinger-ale/osd600-lab1-100o | https://github.com/AnhChienVu/VShell/issues | https://github.com/gitdevjin/code-mage | AnhChienVu |
 | Peter Wan | TBD | https://github.com/peterdanwan/gimme_readme | https://github.com/AryanK1511/github-echo | AryanK1511 |
 | Ajo George | https://dev.to/ajogseneca/the-review-roundup-14p9 | https://github.com/mpa-LHutchinson/Auto-README | https://github.com/ajogseneca/DocBot | mpa-LHutchinson |
-| Amir Mullagaliev | TBD | https://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
+| Amir Mullagaliev | https://dev.to/amullagaliev/my-first-code-review-1d42 | https://github.com/HTSagara/readme_genie | https://github.com/mulla028/PolyglotCode | HTSagara |
 | Liam Hutchinson | https://dev.to/mpalhutchinson/week-2-lab-1-code-review-2749 | https://github.com/ajogseneca/DocBot | https://github.com/mpa-LHutchinson/Auto-README | ajogseneca |
 | Bregwin Jogi | https://dev.to/bregwin/starting-a-open-source-project-55d1 | https://github.com/Kannav02/DialectMorph | https://github.com/brokoli777/RefactorCode | Kannav02 |
 | Christian Duarte | https://dev.to/cduarte3/week-2-2n27 | https://github.com/Add00/DocBot | https://github.com/cduarte3/f2read | Add00 |
