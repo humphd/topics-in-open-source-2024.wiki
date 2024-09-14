@@ -169,5 +169,5 @@ When you have completed all the requirements above, please add your details to t
 |Lily Huang|https://vriskaserket2.wordpress.com/2024/09/13/rat-assistant/|https://github.com/lilyhuang-github/sweet-and-sour-maker|Typescript|
 | Uday Rana | https://dev.to/udayrana/building-codeshift-39k9 | https://github.com/uday-rana/codeshift | JavaScript |
 | Henrique Sagara | https://dev.to/htsagara/readmegenie-release-01-5cbc | https://github.com/HTSagara/readme_genie | Python |
-| Peter Wan | TBD | https://github.com/peterdanwan/gimme_readme | JavaScript |
+| Peter Wan | https://dev.to/peterdanwan/dev-log-gimmereadme-01-release-3kfn | https://github.com/peterdanwan/gimme_readme | JavaScript |
 | Ajo George | TBD | https://github.com/ajogseneca/DocBot | Python |
