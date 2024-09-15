@@ -14,6 +14,7 @@
 
 ## TODO
 
+* Complete and Submit your [[Release 0.1]]
 * Watch the Video lectures
 * Do the Readings
 * Complete [[Lab 2|lab-2]] before Friday at midnight
