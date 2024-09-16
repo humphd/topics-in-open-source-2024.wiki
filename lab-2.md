@@ -162,3 +162,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)            | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
 |---------------|----------------------------|---------------|----------------------------------|
 | Majd Al Mnayer   | [Open Source Adventures: First Contributions and Collaborations](https://dev.to/majd_almnayer_2101/open-source-adventures-first-contributions-and-collaborations-2060) | [GENEREADME, PR13](https://github.com/cleobnvntra/genereadme/pull/13) | [OptimizeIt, PR13](https://github.com/Mounayer/OptimizeIt/pull/13) |
+| Lily Huang | | https://github.com/brokoli777/RefactorCode/pull/4 | |
