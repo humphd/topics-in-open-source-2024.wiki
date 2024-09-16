@@ -172,3 +172,4 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan | https://dev.to/peterdanwan/dev-log-gimmereadme-01-release-3kfn | https://github.com/peterdanwan/gimme_readme | JavaScript |
 | Ajo George | TBD | https://github.com/ajogseneca/DocBot | Python |
 | Theo | TBD | https://github.com/theoforger/mastermind | Rust |
+| Kannav Sethi | https://dev.to/kannav02/dialectmorph-a-cli-tool-to-transpile-code-133o | https://github.com/Kannav02/DialectMorph | TypeScript |
