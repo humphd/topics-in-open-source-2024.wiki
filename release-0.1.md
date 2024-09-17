@@ -175,3 +175,4 @@ When you have completed all the requirements above, please add your details to t
 | Kannav Sethi | https://dev.to/kannav02/dialectmorph-a-cli-tool-to-transpile-code-133o | https://github.com/Kannav02/DialectMorph | TypeScript |
 | Cleo Buenaventura | https://dev.to/cleobnvntra/genereadme-v01-release-1dm3 | https://github.com/cleobnvntra/genereadme | JavaScript |
 | Amir Mullagaliev | TBD | https://github.com/mulla028/PolyglotCode | Java |
+| Abdullah Al Mamun Fahim | https://dev.to/aamfahim/explainerjs-release-v010-32cl | https://github.com/aamfahim/explainer.js | JavaScript |
