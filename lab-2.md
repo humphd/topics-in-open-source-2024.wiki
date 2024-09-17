@@ -163,3 +163,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|----------------------------|---------------|----------------------------------|
 | Majd Al Mnayer   | [Open Source Adventures: First Contributions and Collaborations](https://dev.to/majd_almnayer_2101/open-source-adventures-first-contributions-and-collaborations-2060) | [GENEREADME, PR13](https://github.com/cleobnvntra/genereadme/pull/13) | [OptimizeIt, PR13](https://github.com/Mounayer/OptimizeIt/pull/13) |
 | Lily Huang |https://vriskaserket2.wordpress.com/2024/09/16/contributing-to-open-source/ | https://github.com/brokoli777/RefactorCode/pull/4 | |
+| Uday Rana | TBD | https://github.com/mayank-Pareek/dev-mate-cli/pull/12 | |
