@@ -174,3 +174,4 @@ When you have completed all the requirements above, please add your details to t
 | Theo | TBD | https://github.com/theoforger/mastermind | Rust |
 | Kannav Sethi | https://dev.to/kannav02/dialectmorph-a-cli-tool-to-transpile-code-133o | https://github.com/Kannav02/DialectMorph | TypeScript |
 | Cleo Buenaventura | TBD | https://github.com/cleobnvntra/genereadme | JavaScript |
+| Amir Mullagaliev | TBD | https://github.com/mulla028/PolyglotCode | Java |
