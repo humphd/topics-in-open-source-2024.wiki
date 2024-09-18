@@ -179,3 +179,4 @@ When you have completed all the requirements above, please add your details to t
 | Bregwin Jogi | https://dev.to/bregwin/introducing-refactorcode-enhance-your-code-with-a-single-command-4982 | https://github.com/brokoli777/RefactorCode | Javascript |
 | Aldrin Fernandez | TBD | https://github.com/aldrin312/AutoCommentingTool | Javascript |
 | Tasbi Tasbi | TBD | https://github.com/tasbi03/ReadCraft | Python |
+| Vinh Nhan | TBD | https://github.com/vinhyan/barrierless | JavaScript |
