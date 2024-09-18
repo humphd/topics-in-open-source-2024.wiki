@@ -176,5 +176,6 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | https://dev.to/cleobnvntra/genereadme-v01-release-1dm3 | https://github.com/cleobnvntra/genereadme | JavaScript |
 | Amir Mullagaliev | https://dev.to/amullagaliev/first-interaction-with-open-source-3k92 | https://github.com/mulla028/PolyglotCode | Java |
 | Abdullah Al Mamun Fahim | https://dev.to/aamfahim/explainerjs-release-v010-32cl | https://github.com/aamfahim/explainer.js | JavaScript |
+| Bregwin Jogi | https://dev.to/bregwin/introducing-refactorcode-enhance-your-code-with-a-single-command-4982 | https://github.com/brokoli777/RefactorCode | Javascript |
 | Aldrin Fernandez | TBD | https://github.com/aldrin312/AutoCommentingTool | Javascript |
 | Tasbi Tasbi | TBD | https://github.com/tasbi03/ReadCraft | Python |
