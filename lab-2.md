@@ -166,7 +166,7 @@ When you have completed all the requirements above, please add your details to t
 | Uday Rana | TBD | https://github.com/mayank-Pareek/dev-mate-cli/pull/12, https://github.com/mayank-Pareek/dev-mate-cli/pull/13 | https://github.com/uday-rana/codeshift/pull/11, https://github.com/uday-rana/codeshift/pull/13, https://github.com/uday-rana/codeshift/pull/14 |
 | Abdullah Al Mamun Fahim | https://dev.to/aamfahim/making-acontribution-b40 | https://github.com/SychAndrii/infusion/pull/21 | https://github.com/aamfahim/explainer.js/pull/23 |
 | Bregwin Jogi| https://dev.to/bregwin/so-how-does-pull-requests-work-again-osd6003-19o3 | https://github.com/lilyhuang-github/rat-assistant/pull/12 | https://github.com/brokoli777/RefactorCode/pull/4 |
-| Cleo Buenaventura | TBD | https://github.com/fadingNA/chat-completion-api/pull/9 | https://github.com/cleobnvntra/genereadme/pull/13 |
+| Cleo Buenaventura | https://dev.to/cleobnvntra/my-first-open-source-contribution-47lf | https://github.com/fadingNA/chat-completion-api/pull/9 | https://github.com/cleobnvntra/genereadme/pull/13 |
 | Nonthachai Plodthong | [First Contribute](https://dev.to/fadingna/first-contribute-48h5) | [OptimizeIT, PR](https://github.com/Mounayer/OptimizeIt/pull/13) | [ChatMinal, PR](https://github.com/fadingNA/chat-completion-api/pull/9) |
 | Aldrin Fernandez | https://dev.to/aldrin312/first-collaboration-3c0d | https://github.com/tasbi03/ReadCraft/pull/7 | |
 
