@@ -179,5 +179,5 @@ When you have completed all the requirements above, please add your details to t
 | Bregwin Jogi | https://dev.to/bregwin/introducing-refactorcode-enhance-your-code-with-a-single-command-4982 | https://github.com/brokoli777/RefactorCode | Javascript |
 | Aldrin Fernandez | TBD | https://github.com/aldrin312/AutoCommentingTool | Javascript |
 | Tasbi Tasbi | TBD | https://github.com/tasbi03/ReadCraft | Python |
-| Vinh Nhan | [TBD](https://dev.to/vinhyan/barrierless-breaking-language-barriers-with-seamless-translations-4m5p) | https://github.com/vinhyan/barrierless | JavaScript |
+| Vinh Nhan | https://dev.to/vinhyan/barrierless-breaking-language-barriers-with-seamless-translations-4m5p | https://github.com/vinhyan/barrierless | JavaScript |
 | Harshil Patel | https://dev.to/harshil_patel/announcing-resume-enhancer-your-resume-perfectly-tailored-for-every-job-4e39 | https://github.com/hpatel292-seneca/ResumeEnhancer | `Python`|
