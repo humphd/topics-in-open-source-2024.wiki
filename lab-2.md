@@ -93,7 +93,7 @@ Once you understand the existing code, start making changes in order to implemen
 
 **Try to change as little as possible in the existing code**.  Don't start rewriting everything because you like a different style.  Don't touch code that is unrelated to your changes.  Don't fix bugs unrelated to your current work (that should be done in another issue, pull request, branch). Be focused! **Touch only the code you need to in order to make your changes work**.  Write as little code as possible, while still making sure the feature works.  NOTE: if you do find other bugs while you are working, feel free to file additional issues in the other student's repo.
 
-As you work, **commit** changes to your branch.  For example, you might start by adding support for the `--token-usage` and `-t` flags.  Once that's written, you should commit your code before proceeding further.  Your commits should be small, and tell a story: "Add --token-usage and -t flats", "Update response parsing to extract token usage information", etc.
+As you work, **commit** changes to your branch.  For example, you might start by adding support for the `--token-usage` and `-t` flags.  Once that's written, you should commit your code before proceeding further.  Your commits should be small, and tell a story: "Add --token-usage and -t flags", "Update response parsing to extract token usage information", etc.
 
 Make sure your changes don't break the original code.  Test, test, test, and test again.  When you are satisfied that things are working, proceed to step 6.
 
