@@ -171,5 +171,5 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | https://dev.to/aldrin312/first-collaboration-3c0d | https://github.com/tasbi03/ReadCraft/pull/7 | |
 | Peter Wan| TBD | TBD | TBD |
 | Amir Mullagaliev | TBD | [mastermind, PR12](https://github.com/theoforger/mastermind/pull/12) | [PolyglotCode, PR6](https://github.com/mulla028/PolyglotCode/pull/6) |
-| Aryan Khurana | <https://aryank1511.hashnode.dev/my-open-source-journey-week-02> | [ResumeEnhancer, PR](https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17) | `TBD` |
+| Aryan Khurana | <https://aryank1511.hashnode.dev/my-open-source-journey-week-02> | [ResumeEnhancer, PR](https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17) | [Harshil's PR](https://github.com/AryanK1511/github-echo/pull/42) |
 
