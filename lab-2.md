@@ -170,5 +170,5 @@ When you have completed all the requirements above, please add your details to t
 | Nonthachai Plodthong | [First Contribute](https://dev.to/fadingna/first-contribute-48h5) | [OptimizeIT, PR](https://github.com/Mounayer/OptimizeIt/pull/13) | [ChatMinal, PR](https://github.com/fadingNA/chat-completion-api/pull/9) |
 | Aldrin Fernandez | https://dev.to/aldrin312/first-collaboration-3c0d | https://github.com/tasbi03/ReadCraft/pull/7 | |
 | Peter Wan| TBD | TBD | TBD |
-| Amir Mullagaliev | TBD | TBD | TBD |
+| Amir Mullagaliev | TBD | [mastermind, PR12](https://github.com/theoforger/mastermind/pull/12) | [PolyglotCode, PR6](https://github.com/mulla028/PolyglotCode/pull/6) |
 
