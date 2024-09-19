@@ -172,4 +172,5 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan| TBD | TBD | TBD |
 | Amir Mullagaliev | TBD | [mastermind, PR12](https://github.com/theoforger/mastermind/pull/12) | [PolyglotCode, PR6](https://github.com/mulla028/PolyglotCode/pull/6) |
 | Aryan Khurana | <https://aryank1511.hashnode.dev/my-open-source-journey-week-02> | [ResumeEnhancer, PR](https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17) | [Harshil's PR](https://github.com/AryanK1511/github-echo/pull/42) |
+| Theo | TBD | [mulla028/PolyglotCode - #6](https://github.com/mulla028/PolyglotCode/pull/6) | [theoforger/mastermind - #12](https://github.com/theoforger/mastermind/pull/12) |
 
