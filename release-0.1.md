@@ -180,3 +180,4 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | TBD | https://github.com/aldrin312/AutoCommentingTool | Javascript |
 | Tasbi Tasbi | TBD | https://github.com/tasbi03/ReadCraft | Python |
 | Vinh Nhan | TBD | https://github.com/vinhyan/barrierless | JavaScript |
+| Harshil Patel | https://dev.to/harshil_patel/announcing-resume-enhancer-your-resume-perfectly-tailored-for-every-job-4e39 | https://github.com/hpatel292-seneca/ResumeEnhancer | `Python`|
