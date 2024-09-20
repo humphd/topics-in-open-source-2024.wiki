@@ -184,3 +184,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjin Shin | https://dev.to/jinger-ale/python-project-release-01-week-2-jjg | https://github.com/gitdevjin/code-mage | Python |
 | Rong Chen | https://dev.to/elisassa/transform-your-code-without-touching-the-logic-the-power-of-code-formatter-advisor-2m06 | https://github.com/Elisassa/Code-Formatter-Advisor | Python |
 | Jerus Allen Dorotan | TBD | https://github.com/jadorotan/readMeMaker | Python |
+| Anh Chien Vu | (https://dev.to/anhchienvu/building-a-command-line-tool-to-leverage-large-language-models-for-text-transformation-1l5a) | https://github.com/AnhChienVu/VShell | JavaScript |
