@@ -186,3 +186,4 @@ When you have completed all the requirements above, please add your details to t
 | Jerus Allen Dorotan | TBD | https://github.com/jadorotan/readMeMaker | Python |
 | Anh Chien Vu | https://dev.to/anhchienvu/building-a-command-line-tool-to-leverage-large-language-models-for-text-transformation-1l5a | https://github.com/AnhChienVu/VShell | JavaScript |
 | Andrii Sych | https://dev.to/sych_andrii/infusion-v010-18nc | https://github.com/SychAndrii/infusion | Python |
+| Liam Hutchinson | TBD | https://github.com/mpa-LHutchinson/Auto-README | Javascript |
