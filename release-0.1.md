@@ -183,4 +183,4 @@ When you have completed all the requirements above, please add your details to t
 | Harshil Patel | https://dev.to/harshil_patel/announcing-resume-enhancer-your-resume-perfectly-tailored-for-every-job-4e39 | https://github.com/hpatel292-seneca/ResumeEnhancer | `Python`|
 | Hyunjin Shin | https://dev.to/jinger-ale/python-project-release-01-week-2-jjg | https://github.com/gitdevjin/code-mage | Python |
 | Rong Chen | https://dev.to/elisassa/transform-your-code-without-touching-the-logic-the-power-of-code-formatter-advisor-2m06 | https://github.com/Elisassa/Code-Formatter-Advisor | Python |
-| Jerus Allen Dorotan | TBD | https://github.com/jadorotan/readMeMaker |
+| Jerus Allen Dorotan | TBD | https://github.com/jadorotan/readMeMaker | Python |
