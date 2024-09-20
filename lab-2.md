@@ -183,3 +183,4 @@ When you have completed all the requirements above, please add your details to t
 | Arina Kolodeznikova | https://dev.to/arilloid/code-contributions-making-pull-requests-25mj | https://github.com/gitdevjin/code-mage/pull/8 | N/A |
 | Ajo George | https://dev.to/ajogseneca/contributions-and-prs-lab-02-10ep| https://github.com/mpa-LHutchinson/Auto-README/pull/5 | https://github.com/ajogseneca/DocBot/pull/6 |
 | Liam Hutchinson | TBD | https://github.com/ajogseneca/DocBot/pull/6 | https://github.com/mpa-LHutchinson/Auto-README/pull/5 |
+| Andrii Sych | https://dev.to/sych_andrii/first-pull-requests-ever-4mhk | https://github.com/aamfahim/explainer.js/pull/23 | https://github.com/SychAndrii/infusion/pull/21 |
