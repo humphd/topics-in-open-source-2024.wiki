@@ -169,7 +169,7 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | [My first open source contribution](https://dev.to/cleobnvntra/my-first-open-source-contribution-47lf) | [chat-minal, PR9](https://github.com/fadingNA/chat-completion-api/pull/9) | [GENEREADME, PR13](https://github.com/cleobnvntra/genereadme/pull/13) |
 | Nonthachai Plodthong | [First Contribute](https://dev.to/fadingna/first-contribute-48h5) | [OptimizeIT, PR](https://github.com/Mounayer/OptimizeIt/pull/13) | [ChatMinal, PR](https://github.com/fadingNA/chat-completion-api/pull/9) |
 | Aldrin Fernandez | https://dev.to/aldrin312/first-collaboration-3c0d | https://github.com/tasbi03/ReadCraft/pull/7 | |
-| Peter Wan| TBD | TBD | TBD |
+| Peter Wan| TBD | https://github.com/Kannav02/DialectMorph/pull/17 | https://github.com/peterdanwan/gimme_readme/pull/25 |
 | Amir Mullagaliev | https://dev.to/amullagaliev/learn-new-things-everyday-first-pull-request-548m | [mastermind, PR12](https://github.com/theoforger/mastermind/pull/12) | [PolyglotCode, PR6](https://github.com/mulla028/PolyglotCode/pull/6) |
 | Aryan Khurana | <https://aryank1511.hashnode.dev/my-open-source-journey-week-02> | [ResumeEnhancer, PR](https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17) | [Harshil's PR](https://github.com/AryanK1511/github-echo/pull/42) |
 | Theo | TBD | [mulla028/PolyglotCode - #6](https://github.com/mulla028/PolyglotCode/pull/6) | [theoforger/mastermind - #12](https://github.com/theoforger/mastermind/pull/12) |
