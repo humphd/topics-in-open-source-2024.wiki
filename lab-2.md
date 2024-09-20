@@ -177,4 +177,4 @@ When you have completed all the requirements above, please add your details to t
 | Anh Chien Vu | https://dev.to/anhchienvu/creating-pull-requests-to-external-repositories-5183 | https://github.com/KrinsKumar/Scrappy/pull/5 | https://github.com/AnhChienVu/VShell/pull/12 |
 | Henrique Sagara | https://dev.to/htsagara/adding-new-features-to-an-open-source-project-2iph | https://github.com/MadhurSaluja/Release-0.1/pull/6 | TBD|
 | Harshil Patel | https://dev.to/harshil_patel/my-first-open-source-pull-request-1dmb | https://github.com/AryanK1511/github-echo/pull/42 | https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17 |
-
+| Hyunjin Shin | https://dev.to/jinger-ale/osd600-lab2-2m6a | https://github.com/AnhChienVu/VShell/pull/12 | https://github.com/gitdevjin/code-mage/pull/8|
