@@ -178,3 +178,4 @@ When you have completed all the requirements above, please add your details to t
 | Henrique Sagara | https://dev.to/htsagara/adding-new-features-to-an-open-source-project-2iph | https://github.com/MadhurSaluja/Release-0.1/pull/6 | TBD|
 | Harshil Patel | https://dev.to/harshil_patel/my-first-open-source-pull-request-1dmb | https://github.com/AryanK1511/github-echo/pull/42 | https://github.com/hpatel292-seneca/ResumeEnhancer/pull/17 |
 | Hyunjin Shin | https://dev.to/jinger-ale/osd600-lab2-2m6a | https://github.com/AnhChienVu/VShell/pull/12 | https://github.com/gitdevjin/code-mage/pull/8|
+| Kannav Sethi | https://dev.to/kannav02/effective-prs-code-reviews-and-issue-fixes-4hm3 | [gimme_readme PR](https://github.com/peterdanwan/gimme_readme/pull/25) |[DialectMorph PR1](https://github.com/Kannav02/DialectMorph/pull/17) [DialectMorph PR2](https://github.com/Kannav02/DialectMorph/pull/20)|
