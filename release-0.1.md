@@ -186,7 +186,7 @@ When you have completed all the requirements above, please add your details to t
 | Jerus Allen Dorotan | TBD | https://github.com/jadorotan/readMeMaker | Python |
 | Anh Chien Vu | https://dev.to/anhchienvu/building-a-command-line-tool-to-leverage-large-language-models-for-text-transformation-1l5a | https://github.com/AnhChienVu/VShell | JavaScript |
 | Andrii Sych | https://dev.to/sych_andrii/infusion-v010-18nc | https://github.com/SychAndrii/infusion | Python |
-| Liam Hutchinson | TBD | https://github.com/mpa-LHutchinson/Auto-README | Javascript |
+| Liam Hutchinson | https://dev.to/mpalhutchinson/week-3-release-01-11if | https://github.com/mpa-LHutchinson/Auto-README | Javascript |
 | Christian Duarte | https://dev.to/cduarte3/week-3-lab-v01-218h | https://github.com/cduarte3/f2read | TypeScript |
 | Fahad Ali Khan | https://dev.to/fahadalikhanca/english-formatter-cli-app-for-formatting-text-documents-1lf5 | https://github.com/Fahad-Ali-Khan-ca/DPS909_Release_0.1 | C++ |
  Inderpreet Singh Parmar| https://dev.to/inderpreet/building-my-first-open-source-tool-tailor4job-5dmh | https://github.com/InderParmar/Tailor4Job | Python
