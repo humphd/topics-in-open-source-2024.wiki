@@ -171,7 +171,7 @@ When you have completed all the requirements above, please add your details to t
 | Henrique Sagara | https://dev.to/htsagara/readmegenie-release-01-5cbc | https://github.com/HTSagara/readme_genie | Python |
 | Peter Wan | https://dev.to/peterdanwan/dev-log-gimmereadme-01-release-3kfn | https://github.com/peterdanwan/gimme_readme | JavaScript |
 | Ajo George | https://dev.to/ajogseneca/docbot-your-readme-generator-50fd| https://github.com/ajogseneca/DocBot | Python |
-| Theo | TBD | https://github.com/theoforger/mastermind | Rust |
+| Theo | https://dev.to/theoforger/what-if-i-told-you-i-created-a-mastermind-5com | https://github.com/theoforger/mastermind | Rust |
 | Kannav Sethi | https://dev.to/kannav02/dialectmorph-a-cli-tool-to-transpile-code-133o | https://github.com/Kannav02/DialectMorph | TypeScript |
 | Cleo Buenaventura | https://dev.to/cleobnvntra/genereadme-v01-release-1dm3 | https://github.com/cleobnvntra/genereadme | JavaScript |
 | Amir Mullagaliev | https://dev.to/amullagaliev/first-interaction-with-open-source-3k92 | https://github.com/mulla028/PolyglotCode | Java |
