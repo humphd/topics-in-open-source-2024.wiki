@@ -192,3 +192,4 @@ When you have completed all the requirements above, please add your details to t
  Inderpreet Singh Parmar| https://dev.to/inderpreet/building-my-first-open-source-tool-tailor4job-5dmh | https://github.com/InderParmar/Tailor4Job | Python
 | Krinskumar Vaghasia | https://dev.to/krinskumar/url-markdown-2j8e | https://github.com/KrinsKumar/Scrappy | JavaScript |
 | Adam Davis | https://dev.to/add00_3/docbot-the-documenting-bot-9fn | https://github.com/Add00/DocBot | JavaScript |
+| Mayank Kumar | https://dev.to/mayankpareek/introducing-dev-mate-cli-2o9k | https://github.com/mayank-Pareek/dev-mate-cli | TypeScript |
