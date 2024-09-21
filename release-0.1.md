@@ -191,3 +191,4 @@ When you have completed all the requirements above, please add your details to t
 | Fahad Ali Khan | https://dev.to/fahadalikhanca/english-formatter-cli-app-for-formatting-text-documents-1lf5 | https://github.com/Fahad-Ali-Khan-ca/DPS909_Release_0.1 | C++ |
  Inderpreet Singh Parmar| https://dev.to/inderpreet/building-my-first-open-source-tool-tailor4job-5dmh | https://github.com/InderParmar/Tailor4Job | Python
 | Krinskumar Vaghasia | https://dev.to/krinskumar/url-markdown-2j8e | https://github.com/KrinsKumar/Scrappy | JavaScript |
+| Adam Davis | https://dev.to/add00_3/docbot-the-documenting-bot-9fn | https://github.com/Add00/DocBot | JavaScript |
