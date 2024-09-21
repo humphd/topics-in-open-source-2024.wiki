@@ -184,3 +184,4 @@ When you have completed all the requirements above, please add your details to t
 | Ajo George | https://dev.to/ajogseneca/contributions-and-prs-lab-02-10ep| https://github.com/mpa-LHutchinson/Auto-README/pull/5 | https://github.com/ajogseneca/DocBot/pull/6 |
 | Liam Hutchinson | https://dev.to/mpalhutchinson/week-3-lab-2-pull-request-38pj | https://github.com/ajogseneca/DocBot/pull/6 | https://github.com/mpa-LHutchinson/Auto-README/pull/5 |
 | Andrii Sych | https://dev.to/sych_andrii/first-pull-requests-ever-4mhk | https://github.com/aamfahim/explainer.js/pull/23 | https://github.com/SychAndrii/infusion/pull/21 |
+| Christian Duarte | https://dev.to/cduarte3/week-3-lab-v01-218h | https://github.com/Add00/DocBot/pull/9 | https://github.com/cduarte3/f2read/pull/10 |
