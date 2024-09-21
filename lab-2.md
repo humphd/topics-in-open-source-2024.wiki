@@ -188,3 +188,4 @@ When you have completed all the requirements above, please add your details to t
 | Tasbi Tasbi |https://dev.to/tasbi03/from-code-to-collaboration-my-journey-adding-token-usage-to-autocomment-2k0b | https://github.com/aldrin312/AutoCommentingTool/pull/8 | https://github.com/tasbi03/ReadCraft/pull/7 |
 | Vinh Nhan | https://dev.to/vinhyan/my-contribution-to-the-addcom-cli-tool-538f | https://github.com/arilloid/addcom/pull/5 | N/A |
 | Madhur Saluja | https://dev.to/msaluja/contributing-to-open-source-my-experience-with-pull-requests-and-collaboration-1opb | https://github.com/HTSagara/readme_genie/pull/5 | (https://github.com/MadhurSaluja/Release-0.1/pull/6) |
+| Adam Davis | https://dev.to/add00_3/learning-getting-my-git-pr-3gd3 |  [Added token information](https://github.com/cduarte3/f2read/pull/10) | [added token-usage feature](https://github.com/Add00/DocBot/pull/9) |
