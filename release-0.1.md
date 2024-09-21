@@ -188,3 +188,4 @@ When you have completed all the requirements above, please add your details to t
 | Andrii Sych | https://dev.to/sych_andrii/infusion-v010-18nc | https://github.com/SychAndrii/infusion | Python |
 | Liam Hutchinson | TBD | https://github.com/mpa-LHutchinson/Auto-README | Javascript |
 | Christian Duarte | https://dev.to/cduarte3/week-3-lab-v01-218h | https://github.com/cduarte3/f2read | TypeScript |
+| Fahad Ali Khan | https://dev.to/fahadalikhanca/english-formatter-cli-app-for-formatting-text-documents-1lf5 | https://github.com/Fahad-Ali-Khan-ca/DPS909_Release_0.1 | C++
