@@ -194,3 +194,4 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | https://dev.to/add00_3/docbot-the-documenting-bot-9fn | https://github.com/Add00/DocBot | JavaScript |
 | Mayank Kumar | https://dev.to/mayankpareek/introducing-dev-mate-cli-2o9k | https://github.com/mayank-Pareek/dev-mate-cli | TypeScript |
 | Madhur Saluja |https://dev.to/msaluja/introducing-my-release-01-project-a-code-complexity-analyzer-1mfc| https://github.com/MadhurSaluja/Code-Complexity-Pro/tree/main | Python |
+| Arina Kolodeznikova | https://dev.to/arilloid/addcom-release-01-4k3k | https://github.com/arilloid/addcom | Python
