@@ -55,7 +55,7 @@ One of git's powers is to allow you to have many different versions of the same 
 
 Remember to `git add` and `git commit` as you go, and put all your commits on the correct branch.  Every change for Issue #10 goes on the issue-10 branch, etc.
 
-## Step 4. Merge You First Feature Branch
+## Step 4. Merge Your First Feature Branch
 
 When you have completed both features, and each branch contains the necessary code, it's time to **merge**.
 
