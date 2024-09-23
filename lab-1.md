@@ -141,3 +141,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Theo | https://dev.to/theoforger/issue-exchange-7f | https://github.com/mayank-Pareek/dev-mate-cli | https://github.com/theoforger/mastermind | [mayank-Pareek](https://github.com/mayank-Pareek) |
 | Madhur Saluja |https://dev.to/msaluja/blog-postmy-rollercoaster-journey-with-code-reviews-bugs-and-fixes-3mkb|https://github.com/tasbi03/ReadCraft| https://github.com/MadhurSaluja/Release-0.1|[Tasbi Tasbi](https://github.com/Tasbi03) | 
 | Inderpreet Singh Parmar | https://dev.to/inderpreet/peer-partnership-2ni5 | https://github.com/Fahad-Ali-Khan-ca/DPS909_Release_0.1 | https://github.com/InderParmar/Tailor4Job | [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca) |
+| Fahad Ali Khan | https://dev.to/fahadalikhanca/code-review-20h | https://github.com/InderParmar/Tailor4Job | https://github.com/Fahad-Ali-Khan-ca/DPS909_Release_0.1 |
