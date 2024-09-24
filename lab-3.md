@@ -22,7 +22,7 @@ You are going to make changes to your own 0.1 repo (i.e., you can work on your o
 1. Support multiple files and/or folder arguments.  It should be possible to pass your tool multiple files and/or folder paths, and the files within should get processed.
 1. Make sure that the program exits with appropriate error codes and helpful error messages (stderr) in all cases.  If there are no errors, exit with `0`.  Otherwise, exit with a non-zero exit code (e.g., `1`).
 1. Add support for another provider other than the one(s) you currently use.  For example, add support for Cohere, Gemini, Grok, OpenAI, OpenRouter, etc.  Talk to your classmates who already use these providers to get tips on how to do the integration.
-1. Allow using multiple models at once.  The user should be able to specify multiple models, and output files should get generated for each model, allow for comparisons.
+1. Allow using multiple models at once.  The user should be able to specify multiple models, and output files should get generated for each model, allowing for comparisons.
 1. Add support for streaming responses with `--stream/-s`. When writing to `stdout` you will stream the response live as it updates vs. all at once at the end.
 1. Add support for using a `.gitignore` file to exclude files/folders when processing a directory.  If the user has a `.gitignore`, parse it and use that to build filesystem glob patterns to ignore
 1. Pick another feature to implement of your own choosing.  Confirm that it's OK with your professor (it probably is).
