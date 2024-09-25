@@ -7,7 +7,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 ## Weekly Notes
 
 1. [[Week 1|week-01]] - Course Intro
-2. [[Week 2|week-02]] - Open Source Licensing, Into to Git
+2. [[Week 2|week-02]] - Open Source Licensing, Intro to Git
 3. [[Week 3|week-03]] - Git Branching, Cloning, Forking, Pull Requests
 4. [[Week 4|week-04]] - Git Merge and Branch Workflows
 5. [[Week 5|week-05]] - Git Remotes, Fetch and Pull
