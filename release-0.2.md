@@ -147,18 +147,3 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
-
-#### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
-##### Issues
-
-* https://github.com/BurkusCat/r6-operator-counters/issues/207
-
-##### Pull Requests
-
-1. https://github.com/BurkusCat/r6-operator-counters/pull/249
-
-##### Blog Posts
-
-1. https://vriskaserket2.wordpress.com/2024/09/25/pr-1/
-
-***
