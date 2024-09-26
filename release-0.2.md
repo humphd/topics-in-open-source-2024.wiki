@@ -148,7 +148,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ***
 
-### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
+#### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
 ##### Issues
 
 * https://github.com/BurkusCat/r6-operator-counters/issues/207
