@@ -24,7 +24,7 @@ To accomplish this we'll once again add a new feature to our 0.1 Release app rep
 
 **NOTE:** it is *highly* recommended that you watch this week's video on git remotes before you start this lab. We're going to use a number of features of git that are important to understand going forward, so please ask questions if you get stuck.
 
-## New Feature: Support using a TOML config file in the users homedir
+## New Feature: Support using a TOML "dotfile" config file in the user's homedir
 
 ### Description
 
