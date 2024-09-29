@@ -14,4 +14,4 @@
 * Watch the Video lectures
 * Do the Readings
 * Complete [[Lab 4|lab-4]]
-* Complete your first PR and Blog Post for [[Release 0.2|release-0.2]], adding your info to the [Release 0.2 Submissions](https://github.com/Seneca-CDOT/topics-in-open-source-2022/wiki/release-0.2#submission).
+* Complete your first PR and Blog Post for [[Release 0.2|release-0.2]], adding your info to the [Release 0.2 Submissions](https://github.com/humphd/topics-in-open-source-2024/wiki/release-0.2#submission).
