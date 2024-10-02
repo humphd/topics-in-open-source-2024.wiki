@@ -184,3 +184,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. In progress
+
+#### [brokoli777](https://github.com/brokoli777) - Bregwin Jogi
+
+##### Issues
+
+* https://github.com/tldr-pages/tldr/issues/6141
+
+##### Pull Requests
+
+1. https://github.com/tldr-pages/tldr/pull/13934
+
+##### Blog Posts
+
+1. https://dev.to/bregwin/getting-started-with-hacktoberfest-my-first-open-source-contributions-54pc
