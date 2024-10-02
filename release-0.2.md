@@ -136,4 +136,25 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://dev.to/majd_almnayer_2101/my-first-hacktoberfest-45j2
 
+
+
+
+
+#### [Kannav02](https://github.com/Kannav02) - Kannav Sethi
+
+##### Issues
+
+*  https://github.com/brombomb/f1hub/issues/89
+
+##### Pull Requests
+
+1. https://github.com/brombomb/f1hub/pull/91
+
+
+##### Blog Posts
+
+1. https://dev.to/kannav02/my-first-hacktoberfest-contribution-5a06
+
+
+
 ***
