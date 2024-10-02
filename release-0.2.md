@@ -156,5 +156,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/kannav02/my-first-hacktoberfest-contribution-5a06
 
 
+#### [cleobnvntra](https://github.com/cleobnvntra) - Cleo Buenaventura
 
+##### Issues
+
+* https://github.com/surreal30/Food-Data-Scrapper/issues/2
+
+##### Pull Requests
+
+1. https://github.com/surreal30/Food-Data-Scrapper/pull/3
+
+##### Blog Post
+
+1. TBD
 ***
