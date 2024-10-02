@@ -194,6 +194,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Pull Requests
 
 1. https://github.com/tldr-pages/tldr/pull/13934
+2. https://github.com/nats-io/nats.docs/pull/752
 
 ##### Blog Posts
 
