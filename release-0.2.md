@@ -170,3 +170,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. TBD
 ***
+
+#### [fadingNA](https://github.com/fadingNA) - Nonthachai Plodthong
+
+##### Issues
+
+* [transformer KeyError update](https://github.com/huggingface/transformers/issues/33193)
+
+##### Pull Requests
+
+1. [PR Update KeyError, _evaluate function, _save_checkpoint function](https://github.com/huggingface/transformers/pull/33832)
+
+##### Blog Posts
+
+1. In progress
