@@ -120,7 +120,7 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 Please add a section for yourself to this wiki page, copy/pasting the template below.  Each week you should update your data for blogs, pull requests and issues you are working on:
 
-***
+---
 
 #### [Mounayer](https://github.com/Mounayer) - Majd Al Mnayer
 
@@ -136,9 +136,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://dev.to/majd_almnayer_2101/my-first-hacktoberfest-45j2
 
+---
 
+#### [AryanK1511](https://github.com/AryanK1511) - Aryan Khurana
 
+##### Issues
 
+1. https://github.com/zero-to-mastery/ZTM-Quest/issues/36
+
+##### Pull Requests
+
+1. https://github.com/zero-to-mastery/ZTM-Quest/pull/63
+
+##### Blog Posts
+
+1. https://aryank1511.hashnode.dev/hacktoberfest2024-pr1
+
+---
 
 #### [Kannav02](https://github.com/Kannav02) - Kannav Sethi
 
@@ -155,6 +169,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://dev.to/kannav02/my-first-hacktoberfest-contribution-5a06
 
+---
 
 #### [cleobnvntra](https://github.com/cleobnvntra) - Cleo Buenaventura
 
@@ -169,7 +184,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Post
 
 1. TBD
-***
+
+---
 
 #### [fadingNA](https://github.com/fadingNA) - Nonthachai Plodthong
 
@@ -184,6 +200,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. In progress
+
+---
 
 #### [brokoli777](https://github.com/brokoli777) - Bregwin Jogi
 
