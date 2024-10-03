@@ -155,3 +155,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Issue URL     | PR URL | Merge Commit URL on upstream default branch |
 |---------------|-------------------------|---------------|--------|-----------------------|
 |Abdullah Al Mamun Fahim   | https://dev.to/aamfahim/another-week-another-feature-2e6k | [13](https://github.com/Add00/DocBot/issues/13)| [14](https://github.com/Add00/DocBot/pull/14) | [49deaf30](https://github.com/aamfahim/explainer.js/commit/49deaf305eae5744fbfdfb6788967c595d0b22e7)  |
+| Peter Wan | TBD | [19](https://github.com/vinhyan/barrierless/issues/19) | [20](https://github.com/vinhyan/barrierless/pull/20) |
