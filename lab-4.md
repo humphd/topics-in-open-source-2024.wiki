@@ -156,3 +156,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|---------------|--------|-----------------------|
 |Abdullah Al Mamun Fahim   | https://dev.to/aamfahim/another-week-another-feature-2e6k | [13](https://github.com/Add00/DocBot/issues/13)| [14](https://github.com/Add00/DocBot/pull/14) | [49deaf30](https://github.com/aamfahim/explainer.js/commit/49deaf305eae5744fbfdfb6788967c595d0b22e7)  |
 | Peter Wan | TBD | [19](https://github.com/vinhyan/barrierless/issues/19) | [20](https://github.com/vinhyan/barrierless/pull/20) | TBD |
+| Bregwin Jogi | https://dev.to/bregwin/learning-more-about-git-merges-and-remotes-2ld4 | [17](https://github.com/cleobnvntra/genereadme/issues/17) | [18](https://github.com/cleobnvntra/genereadme/pull/18) | [7133bc1](https://github.com/cleobnvntra/genereadme/commit/7133bc19ec1e7a896b3e4e1abeaa7d47d6f62b85) |
