@@ -217,3 +217,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. https://dev.to/bregwin/getting-started-with-hacktoberfest-my-first-open-source-contributions-54pc
+
+---
+
+#### [peterdanwan](https://github.com/peterdanwan) - Peter Wan
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/691
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/692
+
+##### Blog Posts
+
+1. TBD
+
+---
