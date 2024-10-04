@@ -120,6 +120,32 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 Please add a section for yourself to this wiki page, copy/pasting the template below.  Each week you should update your data for blogs, pull requests and issues you are working on:
 
+### Template
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+- https://github.com/example/issues/1
+- https://github.com/example2/issues/2
+- https://github.com/example3/issues/3
+- https://github.com/example4/issues/4
+
+##### Pull Requests
+
+- https://github.com/example/pull/1
+- https://github.com/example2/pull/2
+- https://github.com/example3/pull/3
+- https://github.com/example4/pull/4
+
+##### Blog Posts
+
+- https://student.blog.com/hacktoberfest-week-one
+- https://student.blog.com/hacktoberfest-week-two
+- https://student.blog.com/hacktoberfest-week-three
+- https://student.blog.com/hacktoberfest-week-four
+- https://student.blog.com/hacktoberfest-recap
+
 ---
 
 #### [Mounayer](https://github.com/Mounayer) - Majd Al Mnayer
