@@ -371,3 +371,4 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/monyasau/PolyShare/pull/4
 
 ##### Blog Posts
+- https://dev.to/anhchienvu/my-first-small-start-in-hacktoberfest-2024-1pa3
