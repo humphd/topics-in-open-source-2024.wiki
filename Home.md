@@ -70,4 +70,5 @@ Our community is made up of these amazing people:
 | Buxton Philp-Preuss | [Buxton-Philp-Preuss](https://github.com/Buxton-Philp-Preuss) | https://dev.to/buxton_philp-preuss |
 | Inderpreet Singh Parmar | [InderParmar](https://github.com/InderParmar) | https://dev.to/inderpreet |
 | Ajo George | [ajogseneca](https://github.com/ajogseneca) | https://dev.to/ajogseneca |
-| Fahad Ali Khan | [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca) | https://dev.to/fahadalikhanca/code-review-20h
+| Fahad Ali Khan | [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca) | https://dev.to/fahadalikhanca/code-review-20h |
+| Christian Duarte | [cduarte3](https://github.com/cduarte3) | https://dev.to/cduarte3 |
