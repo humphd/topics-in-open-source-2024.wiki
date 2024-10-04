@@ -222,8 +222,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Pull Requests
 
-1. [PR Update KeyError, _evaluate function, _save_checkpoint function](https://github.com/huggingface/transformers/pull/33832)
-2. [PR Update Type for Scrape-it](https://github.com/IonicaBizau/scrape-it/pull/194)
+1. [PR Update KeyError, _evaluate function, _save_checkpoint function "ACCEPTED"](https://github.com/huggingface/transformers/pull/33832)
+2. [PR Update Type for Scrape-it "ACCEPTED"](https://github.com/IonicaBizau/scrape-it/pull/194)
 
 ##### Blog Posts
 
