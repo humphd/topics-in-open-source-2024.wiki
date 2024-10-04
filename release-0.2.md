@@ -209,7 +209,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Post
 
-1. https://dev.to/cleobnvntra/hacktoberfest-2024-part-1-110m
+1. TBD
 
 ---
 
@@ -327,3 +327,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://dev.to/arilloid/hacktoberfest-2024-1st-contribution-34i2
 
 ---
+#### [HTSagara](https://github.com/htsagara) - Henrique Sagara
+
+##### Issues
+
+*https://github.com/neomjs/neo/issues/5976
+
+##### Pull Requests
+1. https://github.com/neomjs/neo/pull/6018
+2. https://github.com/neomjs/pages/pull/5
+
+##### Blog Posts
+1. https://dev.to/htsagara/neomjs-a-high-performance-open-source-javascript-framework-739
+2. https://dev.to/htsagara/hacktoberfest-week-1-f8j
