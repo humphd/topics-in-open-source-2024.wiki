@@ -321,6 +321,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. TBD
+1. https://dev.to/arilloid/hacktoberfest-2024-1st-contribution-34i2
 
 ---
