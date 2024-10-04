@@ -218,14 +218,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * [transformer KeyError update](https://github.com/huggingface/transformers/issues/33193)
+* [scrape-it Update Type](https://github.com/IonicaBizau/scrape-it/issues/193)
 
 ##### Pull Requests
 
 1. [PR Update KeyError, _evaluate function, _save_checkpoint function](https://github.com/huggingface/transformers/pull/33832)
+2. [PR Update Type for Scrape-it](https://github.com/IonicaBizau/scrape-it/pull/194)
 
 ##### Blog Posts
 
 1. In progress
+2. In progress
 
 ---
 
