@@ -340,3 +340,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 1. https://dev.to/htsagara/neomjs-a-high-performance-open-source-javascript-framework-739
 2. https://dev.to/htsagara/hacktoberfest-week-1-f8j
+
+---
+#### [TheoForger](https://github.com/theoforger) - Theo
+
+##### Issues
+
+- https://github.com/domferr/tilingshell/issues/122
+
+##### Pull Requests
+
+- https://github.com/distrochooser/distrochooser/pull/316#event-14467814933
+- https://github.com/distrochooser/distrochooser/pull/320#issuecomment-2390737045
+
+##### Blog Posts
