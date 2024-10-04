@@ -251,6 +251,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/tarasglek/chatcraft.org/issues/691
+* https://github.com/beRajeevKumar/Frontend_Mentor/issues/52
 
 ##### Pull Requests
 
@@ -260,7 +261,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-14-23b
-2. https://github.com/beRajeevKumar/Frontend_Mentor/issues/52
+
 
 ---
 
