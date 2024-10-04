@@ -261,3 +261,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. TBD
 
 ---
+
+
+#### [uday-rana](https://github.com/uday-rana) - Uday Rana
+
+##### Issues
+
+- https://github.com/intel/cve-bin-tool/issues/4458
+- https://github.com/planetarium/libplanet/issues/3955
+
+##### Pull Requests
+
+- https://github.com/intel/cve-bin-tool/pull/4464
+- https://github.com/planetarium/libplanet/pull/3957
+
+##### Blog Posts
+
+- TBD
+- TBD
