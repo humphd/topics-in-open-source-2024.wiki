@@ -350,7 +350,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Pull Requests
 
-- https://github.com/distrochooser/distrochooser/pull/316#event-14467814933
-- https://github.com/distrochooser/distrochooser/pull/320#issuecomment-2390737045
+- https://github.com/distrochooser/distrochooser/pull/316
+- https://github.com/distrochooser/distrochooser/pull/320
 
 ##### Blog Posts
