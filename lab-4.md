@@ -174,3 +174,4 @@ When you have completed all the requirements above, please add your details to t
 | Ajo George | [Blog](https://dev.to/ajogseneca/contributing-a-new-feature--3lnc)| [#8](https://github.com/InderParmar/Tailor4Job/issues/8) | [PR 10](https://github.com/InderParmar/Tailor4Job/pull/10)| TBD |
 | Rong Chen |https://dev.to/elisassa/osd-lab4-adding-toml-support-to-a-github-project-3kml| [#15](https://github.com/fadingNA/chat-completion-api/issues/15) | [PR 16](https://github.com/fadingNA/chat-completion-api/pull/16)| [8f8d858](https://github.com/fadingNA/chat-completion-api/pull/16/commits/8f8d858a89e4326e9a57c0cafa0a4faf987c57bc) |
 | Kannav Sethi |https://dev.to/kannav02/a-practical-approach-to-toml-files-and-remote-branch-management-hh8| [#8](https://github.com/arilloid/addcom/issues/8) | [PR 9](https://github.com/arilloid/addcom/pull/9)|[15481f0](https://github.com/arilloid/addcom/commit/15481f0b5c0afcedbb259bc52e3612d7d80c5d9e)|
+| Amir Mullagaliev | TBA | | | |
