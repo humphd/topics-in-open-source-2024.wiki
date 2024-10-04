@@ -356,7 +356,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 ---
-#### [AnhChienVu](https://github.com/AnhChienVu) - AnhChienVu
+#### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
 
 ##### Issues
 
