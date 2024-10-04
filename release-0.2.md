@@ -305,3 +305,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-recap
 
 ---
+
+#### [arilloid](https://github.com/arilloid) - Arina Kolodeznikova
+
+##### Issues
+
+* https://github.com/sparshg/battleship/issues/18
+
+##### Pull Requests
+
+1. https://github.com/sparshg/battleship/pull/19
+
+##### Blog Posts
+
+1. TBD
+
+---
