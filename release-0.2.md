@@ -438,3 +438,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - TBD
+---
+### [ajogseneca](https://github.com/ajogseneca) - Ajo George
+
+##### Issues
+
+1. [Issue 1](https://github.com/FerdausPolok/dev-mates/issues/34)
+
+
+##### Pull Requests
+1. [PR 1](https://github.com/FerdausPolok/dev-mates/pull/35)
+
+##### Blog Posts
+- TBD
