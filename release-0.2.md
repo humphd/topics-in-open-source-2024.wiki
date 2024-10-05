@@ -450,4 +450,4 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. [PR 1](https://github.com/FerdausPolok/dev-mates/pull/35)
 
 ##### Blog Posts
-- TBD
+- https://dev.to/ajogseneca/getting-involved-in-hacktoberfest--4564
