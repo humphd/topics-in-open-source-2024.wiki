@@ -372,3 +372,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/anhchienvu/my-first-small-start-in-hacktoberfest-2024-1pa3
+
+---
+#### [hpatel292-seneca](https://github.com/hpatel292-seneca) - Harshil Patel
+
+##### Issues
+
+- https://github.com/tarasglek/chatcraft.org/issues/675
+
+##### Pull Requests
+- https://github.com/neomjs/neo/pull/6018
+
+##### Blog Posts
+- https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
