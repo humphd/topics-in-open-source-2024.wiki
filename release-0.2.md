@@ -385,3 +385,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
+
+---
+#### [cduarte3](https://github.com/cduarte3) - Christian Duarte
+
+##### Issues
+
+- https://github.com/admiralorbiter/EngageKC/issues/9
+
+##### Pull Requests
+- https://github.com/admiralorbiter/EngageKC/pull/16
+
+##### Blog Posts
+- https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
