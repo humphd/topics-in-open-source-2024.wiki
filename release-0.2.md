@@ -381,7 +381,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/tarasglek/chatcraft.org/issues/675
 
 ##### Pull Requests
-- https://github.com/neomjs/neo/pull/6018
+- https://github.com/tarasglek/chatcraft.org/pull/690
 
 ##### Blog Posts
 - https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
