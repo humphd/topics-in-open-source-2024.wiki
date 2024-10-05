@@ -412,3 +412,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 - https://dev.to/add00_3/hackoberfest-part-1-1b8j
 
+---
+### [aldrin312](https://github.com/aldrin312) - Aldrin Fernandez
+
+##### Issues
+
+- https://github.com/swamimalode07/SimonsaysGame/issues/51
+
+##### Pull Requests
+- https://github.com/swamimalode07/SimonsaysGame/pull/54
+
+##### Blog Posts
+- TBD
+
