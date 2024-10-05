@@ -398,3 +398,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
+
+---
+### [Add00](https://github.com/Add00) - Adam Davis
+
+##### Issues
+
+- https://github.com/admiralorbiter/EngageKC/issues/18
+
+##### Pull Requests
+- https://github.com/admiralorbiter/EngageKC/pull/17
+
+##### Blog Posts
+- https://dev.to/add00_3/hackoberfest-part-1-1b8j
+
