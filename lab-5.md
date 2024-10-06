@@ -429,4 +429,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
-|Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
+| Majd Al Mnayer   | [Optimizing OptimizeIt](https://dev.to/majd_almnayer_2101/optimizing-optimizeit-2k73) | [5ebcc6f](https://github.com/Mounayer/OptimizeIt/commit/5ebcc6ff3f1bcc7e3f5a27b8abd79c74de611868)| 
