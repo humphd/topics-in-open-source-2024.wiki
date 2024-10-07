@@ -334,7 +334,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/neomjs/neo/issues/5976
 
 ##### Pull Requests
-1. https://github.com/neomjs/neo/pull/6018
+1. https://github.com/neomjs/neo/pull/6021
 2. https://github.com/neomjs/pages/pull/5
 
 ##### Blog Posts
