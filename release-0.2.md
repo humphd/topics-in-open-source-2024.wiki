@@ -472,11 +472,11 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 #### [MadhurSaluja](https://github.com/MadhurSaluja) - Madhur Saluja
 
-##### Issues
+##### Issue 1
 
 1. [Issue](https://github.com/mlscgescoe/eventGuru/issues/1)
 
-##### Pull Requests
+##### Pull Request 1
 
 1. [Pull Request](https://github.com/mlscgescoe/eventGuru/pull/5)
 
