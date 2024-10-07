@@ -488,3 +488,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. [Blog 1](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
 
 --- 
+#### [vinhyan](https://github.com/vinhyan) - Vinh Nhan
+
+##### Issues
+
+1. [Issue 1](https://github.com/jaiyankargupta/GitExplorer/issues/1)
+
+##### Pull Requests
+
+1. [Pull Request 18](https://github.com/jaiyankargupta/GitExplorer/pull/18)
+
+##### Blog Posts
+
+1. [Blog Week 1](https://dev.to/vinhyan/hacktoberfest-2024-week-1-handling-github-api-rate-limits-in-gitexplorer-9ej)
+
+--- 
