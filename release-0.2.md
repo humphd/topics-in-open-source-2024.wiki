@@ -430,11 +430,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-1. https://github.com/noskofficial/noskofficial.github.io/issues/77
-2. https://github.com/vil02/puzzle_generator/issues/111
+1. https://github.com/computerclubkec/computerclubkec.github.io/issues/59
+2. https://github.com/noskofficial/noskofficial.github.io/issues/77
+3. https://github.com/vil02/puzzle_generator/issues/111
 
 ##### Pull Requests
-1. https://github.com/noskofficial/noskofficial.github.io/pull/79
+
+1. https://github.com/computerclubkec/computerclubkec.github.io/pull/61
+2. https://github.com/noskofficial/noskofficial.github.io/pull/79
 
 ##### Blog Posts
 - TBD
