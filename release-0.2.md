@@ -469,3 +469,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. TBD
 
 ---
+
+#### [MadhurSaluja](https://github.com/MadhurSaluja) - Madhur Saluja
+
+##### Issues
+
+* [Issue](https://github.com/mlscgescoe/eventGuru/issues/1)
+
+##### Pull Requests
+
+1. [Pull Request](https://github.com/mlscgescoe/eventGuru/pull/5)
+
+##### Blog Posts
+
+1. TBD
+
+--- [Blog](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
