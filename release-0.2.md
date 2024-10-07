@@ -474,7 +474,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-* [Issue](https://github.com/mlscgescoe/eventGuru/issues/1)
+1. [Issue](https://github.com/mlscgescoe/eventGuru/issues/1)
 
 ##### Pull Requests
 
@@ -482,6 +482,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. TBD
+1. [Blog](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
 
---- [Blog](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
+--- 
