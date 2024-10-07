@@ -466,7 +466,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. TBD
+1. [Blog Post](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
 
 ---
 
