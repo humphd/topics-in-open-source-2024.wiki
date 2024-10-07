@@ -440,7 +440,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/noskofficial/noskofficial.github.io/pull/79
 
 ##### Blog Posts
-- TBD
+1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
 ---
 ### [ajogseneca](https://github.com/ajogseneca) - Ajo George
 
