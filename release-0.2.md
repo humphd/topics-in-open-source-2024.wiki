@@ -451,3 +451,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/ajogseneca/getting-involved-in-hacktoberfest--4564
+
+#### [Tasbi Tasbi](https://github.com/tasbi03) - Tasbi Tasbi
+
+##### Issues
+
+* [Issue](https://github.com/freeCodeCamp/Developer_Quiz_Site/issues/1135)
+
+##### Pull Requests
+
+1. (Pull Request)(https://github.com/freeCodeCamp/Developer_Quiz_Site/pull/1140)
+
+##### Blog Posts
+
+1. TBD
+
+---
