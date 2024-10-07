@@ -2,7 +2,7 @@
 
 ## Videos
 
-1. [Rewriting Git History](https:a//www.youtube.com/watch?v=cDulwrZaSfo)
+1. [Rewriting Git History](https://www.youtube.com/watch?v=cDulwrZaSfo)
 1. [Walk-Through: Fixing a bug in VSCode: unable to reset zoom level](https://www.youtube.com/watch?v=YuX3idMOMS8)
 
 ## Readings
