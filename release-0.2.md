@@ -423,7 +423,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/swamimalode07/SimonsaysGame/pull/54
 
 ##### Blog Posts
-- TBD
+- https://dev.to/aldrin312/hacktoberfest-first-pull-request-1040
 
 ---
 ### [mpa-LHutchinson](https://github.com/mpa-LHutchinson) - Liam Hutchinson
