@@ -430,3 +430,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
 | Majd Al Mnayer   | [Optimizing OptimizeIt](https://dev.to/majd_almnayer_2101/optimizing-optimizeit-2k73) | [5ebcc6f](https://github.com/Mounayer/OptimizeIt/commit/5ebcc6ff3f1bcc7e3f5a27b8abd79c74de611868)| 
+|Tasbi Tasbi | [Refactoring Adventure: Cleaning Up My Code One Step at a Time🚀](https://dev.to/tasbi03/refactoring-adventure-cleaning-up-my-code-one-step-at-a-time-2o1n) |[52614a2](https://github.com/tasbi03/ReadCraft/commit/52614a290742db764d454573065e7d1fd4b16896)|
