@@ -236,7 +236,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. In progress
+1. [First PR Transformer](https://dev.to/fadingna/happy-hacking-my-first-hacktoberfest-pull-request-1lba)
 2. In progress
 
 ---
