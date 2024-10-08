@@ -169,14 +169,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 1. https://github.com/zero-to-mastery/ZTM-Quest/issues/36
+2. https://github.com/Canner/WrenAI/issues/713
 
 ##### Pull Requests
 
 1. https://github.com/zero-to-mastery/ZTM-Quest/pull/63
+2. https://github.com/Canner/WrenAI/pull/724
 
 ##### Blog Posts
 
 1. https://aryank1511.hashnode.dev/hacktoberfest2024-pr1
+2. https://aryank1511.hashnode.dev/hacktoberfest-continues-with-wren-ai
 
 ---
 
