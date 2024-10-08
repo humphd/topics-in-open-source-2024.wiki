@@ -218,7 +218,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Post
 
-1. TBD
+1. https://dev.to/cleobnvntra/hacktoberfest-2024-part-1-110m
 
 ---
 
