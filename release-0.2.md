@@ -153,14 +153,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 1. https://github.com/Ashish-simpleCoder/classic-react-hooks/issues/55
-2. https://github.com/codewithnick/ascii-art/issues/1058
-2. https://github.com/cieslarmichal/faker-cxx/issues/937
+2. 
+     - https://github.com/codewithnick/ascii-art/issues/1058
+     - https://github.com/cieslarmichal/faker-cxx/issues/937
 
 ##### Pull Requests
 
 1. https://github.com/Ashish-simpleCoder/classic-react-hooks/pull/69
-2. https://github.com/codewithnick/ascii-art/pull/1118
-2. https://github.com/cieslarmichal/faker-cxx/pull/951
+2. 
+     - https://github.com/codewithnick/ascii-art/pull/1118
+     - https://github.com/cieslarmichal/faker-cxx/pull/951
 
 ##### Blog Posts
 
