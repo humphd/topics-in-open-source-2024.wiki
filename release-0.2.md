@@ -361,6 +361,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/distrochooser/distrochooser/pull/316
 - https://github.com/distrochooser/distrochooser/pull/320
+- https://github.com/domferr/tilingshell/pull/151
 
 ##### Blog Posts
 
