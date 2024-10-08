@@ -152,15 +152,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-* https://github.com/Ashish-simpleCoder/classic-react-hooks/issues/55
+1. https://github.com/Ashish-simpleCoder/classic-react-hooks/issues/55
+2. https://github.com/codewithnick/ascii-art/issues/1058
+2. https://github.com/cieslarmichal/faker-cxx/issues/937
 
 ##### Pull Requests
 
 1. https://github.com/Ashish-simpleCoder/classic-react-hooks/pull/69
+2. https://github.com/codewithnick/ascii-art/pull/1118
+2. https://github.com/cieslarmichal/faker-cxx/pull/951
 
 ##### Blog Posts
 
 1. https://dev.to/majd_almnayer_2101/my-first-hacktoberfest-45j2
+2. https://dev.to/majd_almnayer_2101/contributing-to-open-source-c-edition-255a
 
 ---
 
