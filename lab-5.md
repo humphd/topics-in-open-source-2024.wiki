@@ -432,3 +432,4 @@ When you have completed all the requirements above, please add your details to t
 | Majd Al Mnayer   | [Optimizing OptimizeIt](https://dev.to/majd_almnayer_2101/optimizing-optimizeit-2k73) | [5ebcc6f](https://github.com/Mounayer/OptimizeIt/commit/5ebcc6ff3f1bcc7e3f5a27b8abd79c74de611868)| 
 |Tasbi Tasbi | [Refactoring Adventure: Cleaning Up My Code One Step at a Time🚀](https://dev.to/tasbi03/refactoring-adventure-cleaning-up-my-code-one-step-at-a-time-2o1n) |[52614a2](https://github.com/tasbi03/ReadCraft/commit/52614a290742db764d454573065e7d1fd4b16896)|
 | Lily Huang | [Rebasing](https://vriskaserket2.wordpress.com/2024/10/07/rebasing/) | [be57fad](https://github.com/lilyhuang-github/rat-assistant/commit/be57fad4eb33f041856f1830e2100bd22d737455)
+| Kannav Sethi| TBD | [b863472](https://github.com/Kannav02/DialectMorph/commit/b8634728f8779f1677b2f56f177467e3d7748750)| 
