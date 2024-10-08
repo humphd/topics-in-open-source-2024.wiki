@@ -434,4 +434,4 @@ When you have completed all the requirements above, please add your details to t
 | Lily Huang | [Rebasing](https://vriskaserket2.wordpress.com/2024/10/07/rebasing/) | [be57fad](https://github.com/lilyhuang-github/rat-assistant/commit/be57fad4eb33f041856f1830e2100bd22d737455)
 | Kannav Sethi| TBD | [b863472](https://github.com/Kannav02/DialectMorph/commit/b8634728f8779f1677b2f56f177467e3d7748750)| 
 | Cleo Buenaventura | [Refactoring GENEREADME](https://dev.to/cleobnvntra/refactoring-genereadme-3fo6) | [4f7db82](https://github.com/cleobnvntra/genereadme/commit/4f7db82e95a8781e9213bb55c71ed90af429c05f) |
-| Nonthachai Plodthong | [Refactoring to Object Minal]() | [58d180](https://github.com/fadingNA/chat-completion-api/commit/58d1806798c1bc8a396eee3bb575c9235a095938)
+| Nonthachai Plodthong | [Refactoring to Object Minal](https://dev.to/fadingna/squash-merge-34cl) | [58d180](https://github.com/fadingNA/chat-completion-api/commit/58d1806798c1bc8a396eee3bb575c9235a095938)
