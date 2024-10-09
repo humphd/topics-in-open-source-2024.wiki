@@ -520,4 +520,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. [Blog Week 1](https://dev.to/vinhyan/hacktoberfest-2024-week-1-handling-github-api-rate-limits-in-gitexplorer-9ej)
 
---- 
+---
+#### [aamfahim](https://github.com/aamfahim) - Abdullah Al Mamun Fahim
+
+##### Issues
+
+- https://github.com/0xflotus/valid-gtin/issues/81
+
+##### Pull Requests
+
+- https://github.com/0xflotus/valid-gtin/pull/84
+
+##### Blog Posts
+
+- https://dev.to/aamfahim/hacktoberfest-week-1-59f4
+
+---
