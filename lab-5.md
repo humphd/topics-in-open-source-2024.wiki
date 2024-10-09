@@ -436,3 +436,4 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | [Refactoring GENEREADME](https://dev.to/cleobnvntra/refactoring-genereadme-3fo6) | [4f7db82](https://github.com/cleobnvntra/genereadme/commit/4f7db82e95a8781e9213bb55c71ed90af429c05f) |
 | Nonthachai Plodthong | [Refactoring to Object Minal](https://dev.to/fadingna/squash-merge-34cl) | [58d180](https://github.com/fadingNA/chat-completion-api/commit/58d1806798c1bc8a396eee3bb575c9235a095938)
 | Henrique Sagara | [Refactoring ReadmeGenie](https://dev.to/htsagara/refactoring-readmegenie-4816) | [6be264b](https://github.com/HTSagara/readme_genie/commit/6be264bc4f2651ddc8de7c99eafc4fc4a2680855)
+| Abdullah Al Mamun Fahim | [Refactoring code and Git history!](https://dev.to/aamfahim/refactoring-code-and-git-history-46cl) | [5e9526c0](https://github.com/aamfahim/explainer.js/commit/5e9526c0c69280dce8c9ceb5bf792f411a71c89e)
