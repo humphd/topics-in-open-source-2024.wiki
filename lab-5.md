@@ -438,5 +438,5 @@ When you have completed all the requirements above, please add your details to t
 | Henrique Sagara | [Refactoring ReadmeGenie](https://dev.to/htsagara/refactoring-readmegenie-4816) | [6be264b](https://github.com/HTSagara/readme_genie/commit/6be264bc4f2651ddc8de7c99eafc4fc4a2680855)
 | Abdullah Al Mamun Fahim | [Refactoring code and Git history!](https://dev.to/aamfahim/refactoring-code-and-git-history-46cl) | [5e9526c0](https://github.com/aamfahim/explainer.js/commit/5e9526c0c69280dce8c9ceb5bf792f411a71c89e)
 | Anh Chien Vu | [Git Rebase and Code Refactoring for VShell Tool!](https://dev.to/anhchienvu/git-rebase-and-code-refactoring-for-vshell-tool-431e) | [9f450fb](https://github.com/AnhChienVu/VShell/commit/9f450fb684577ff2ae670dff29034158b799388c)
-| Ajo George | TBD | [25f2851](https://github.com/ajogseneca/DocBot/commit/25f285172126ffa469fb0cefac26fdde8d773907)
+| Ajo George | [BLOG](https://dev.to/ajogseneca/git-rebase-and-docbot-refactoring-5e1) | [25f2851](https://github.com/ajogseneca/DocBot/commit/25f285172126ffa469fb0cefac26fdde8d773907)
 | Aryan Khurana | [Using Git Rebase to rewrite the history of a project](https://aryank1511.hashnode.dev/using-git-rebase-to-rewrite-the-history-of-a-project) | [2a4f43d](https://github.com/AryanK1511/github-echo/commit/2a4f43dd8d7e94e8ef0aea705f77acefea13d13c)
