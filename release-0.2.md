@@ -479,15 +479,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-* [Issue](https://github.com/freeCodeCamp/Developer_Quiz_Site/issues/1135)
+* [Issue-1](https://github.com/freeCodeCamp/Developer_Quiz_Site/issues/1135)
+* [Issue-2](https://github.com/tjtanjin/react-chatbotify/issues/145)
+
 
 ##### Pull Requests
 
-1. [Pull Request](https://github.com/freeCodeCamp/Developer_Quiz_Site/pull/1140)
+1. [Pull Request-1](https://github.com/freeCodeCamp/Developer_Quiz_Site/pull/1140)
+2. [Pull Request-2](https://github.com/tjtanjin/react-chatbotify/pull/179)
 
 ##### Blog Posts
 
-1. [Blog Post](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
+1. [Blog Post-1](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
+2.1. [Blog Post-2](TBD)
 
 ---
 
