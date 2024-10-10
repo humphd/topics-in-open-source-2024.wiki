@@ -440,5 +440,5 @@ When you have completed all the requirements above, please add your details to t
 | Anh Chien Vu | [Git Rebase and Code Refactoring for VShell Tool!](https://dev.to/anhchienvu/git-rebase-and-code-refactoring-for-vshell-tool-431e) | [9f450fb](https://github.com/AnhChienVu/VShell/commit/9f450fb684577ff2ae670dff29034158b799388c)
 | Ajo George | [BLOG](https://dev.to/ajogseneca/git-rebase-and-docbot-refactoring-5e1) | [25f2851](https://github.com/ajogseneca/DocBot/commit/25f285172126ffa469fb0cefac26fdde8d773907)
 | Aryan Khurana | [Using Git Rebase to rewrite the history of a project](https://aryank1511.hashnode.dev/using-git-rebase-to-rewrite-the-history-of-a-project) | [2a4f43d](https://github.com/AryanK1511/github-echo/commit/2a4f43dd8d7e94e8ef0aea705f77acefea13d13c)
-| Liam Hutchinson | TBD | [fac3141](https://github.com/mpa-LHutchinson/Auto-README/commit/fac31419532e1b58a03f0fcdecd87136a1adab28)
-| Harshil Patel | [blog](https://dev.to/mpalhutchinson/week-5-refactoring-43ke) | [0f77bfb](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/0f77bfbb320f49a4a2719c45523a7f77e3ab7b0e)
+| Liam Hutchinson | [blog](https://dev.to/mpalhutchinson/week-5-refactoring-43ke) | [fac3141](https://github.com/mpa-LHutchinson/Auto-README/commit/fac31419532e1b58a03f0fcdecd87136a1adab28)
+| Harshil Patel | TBD | [0f77bfb](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/0f77bfbb320f49a4a2719c45523a7f77e3ab7b0e)
