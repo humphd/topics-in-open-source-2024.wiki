@@ -491,7 +491,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. [Blog Post-1](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
-2.1. [Blog Post-2](TBD)
+2. [Blog Post-2](https://dev.to/tasbi03/my-second-hacktoberfest-adventure-testing-with-jest-for-the-first-time-1ban)
 
 ---
 
