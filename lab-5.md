@@ -441,3 +441,4 @@ When you have completed all the requirements above, please add your details to t
 | Ajo George | [BLOG](https://dev.to/ajogseneca/git-rebase-and-docbot-refactoring-5e1) | [25f2851](https://github.com/ajogseneca/DocBot/commit/25f285172126ffa469fb0cefac26fdde8d773907)
 | Aryan Khurana | [Using Git Rebase to rewrite the history of a project](https://aryank1511.hashnode.dev/using-git-rebase-to-rewrite-the-history-of-a-project) | [2a4f43d](https://github.com/AryanK1511/github-echo/commit/2a4f43dd8d7e94e8ef0aea705f77acefea13d13c)
 | Liam Hutchinson | TBD | [fac3141](https://github.com/mpa-LHutchinson/Auto-README/commit/fac31419532e1b58a03f0fcdecd87136a1adab28)
+| Harshil Patel | TBD | [6461cbf](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/6461cbf71c566e1e5efac95a3ec6e97e376fcd89)
