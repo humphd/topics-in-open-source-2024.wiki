@@ -294,17 +294,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - [intel/cve-bin-tool/issues/4458](https://github.com/intel/cve-bin-tool/issues/4458)
 - [planetarium/libplanet/issues/3955](https://github.com/planetarium/libplanet/issues/3955)
+- [ghostfolio/ghostfolio/issues/3808](https://github.com/ghostfolio/ghostfolio/issues/3808)
 
 ##### Pull Requests
 
 - [intel/cve-bin-tool/pull/4464](https://github.com/intel/cve-bin-tool/pull/4464)
 - [planetarium/libplanet/pull/3957](https://github.com/planetarium/libplanet/pull/3957)
+- [ghostfolio/ghostfolio/pull/3897](https://github.com/ghostfolio/ghostfolio/pull/3897)
 
 ##### Blog Posts
 
 - [First Contribution](https://dev.to/udayrana/first-contribution-4n9l)
 - TBD
+- TBD
+
 ---
+
 #### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
 
 ##### Issues
