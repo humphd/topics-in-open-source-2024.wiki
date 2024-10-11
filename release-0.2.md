@@ -282,6 +282,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/tarasglek/chatcraft.org/pull/692
 2. https://github.com/beRajeevKumar/Frontend_Mentor/pull/59
 3. https://github.com/beRajeevKumar/Frontend_Mentor/pull/182
+4. https://github.com/microsoft/vscode/pull/230987
 
 
 ##### Blog Posts
