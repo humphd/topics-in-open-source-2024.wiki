@@ -274,15 +274,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/tarasglek/chatcraft.org/issues/691
 * https://github.com/beRajeevKumar/Frontend_Mentor/issues/52
+* https://github.com/beRajeevKumar/Frontend_Mentor/issues/180
+* https://github.com/microsoft/vscode/issues/230636
 
 ##### Pull Requests
 
 1. https://github.com/tarasglek/chatcraft.org/pull/692
 2. https://github.com/beRajeevKumar/Frontend_Mentor/pull/59
+3. https://github.com/beRajeevKumar/Frontend_Mentor/pull/182
+
 
 ##### Blog Posts
 
 1. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-14-23b
+2. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-24-32ja
 
 
 ---
