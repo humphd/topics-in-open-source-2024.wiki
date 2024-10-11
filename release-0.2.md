@@ -321,21 +321,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/BurkusCat/r6-operator-counters/issues/207
-- https://github.com/example2/issues/2
+- https://github.com/BurkusCat/r6-operator-counters/issues/176
 - https://github.com/example3/issues/3
 - https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 - https://github.com/BurkusCat/r6-operator-counters/pull/249
-- https://github.com/example2/pull/2
+- https://github.com/BurkusCat/r6-operator-counters/pull/250
 - https://github.com/example3/pull/3
 - https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 - https://vriskaserket2.wordpress.com/2024/09/25/pr-1/
-- https://student.blog.com/hacktoberfest-week-two
+- https://vriskaserket2.wordpress.com/2024/10/11/pr-2/
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
