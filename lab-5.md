@@ -447,3 +447,4 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan | [Refactor, Revise, Rebase](https://dev.to/peterdanwan/refactor-revise-rebase-gam) | [5037489](https://github.com/peterdanwan/gimme_readme/commit/503748989b3cfa79201e47c096a7b424f46981fc) |
 | Rong Chen | [Refactoring Code](https://dev.to/elisassa/refactoring-code-fok) | [c9492c0](https://github.com/Elisassa/Code-Formatter-Advisor/commit/c9492c0aebd78d33aaa3cf10daa792fdc8256992) |
 | Mayank Kumar | [Learning Git Rebase](https://dev.to/mayankpareek/learning-git-rebase-d41) | [16fe682](https://github.com/mayank-Pareek/dev-mate-cli/commit/16fe682e17cd0983d793298adfee504b16d71537) |
+| Arina Kolodeznikova | [Refactoring code & Rewriting the project history using Git Rebase](https://dev.to/arilloid/refactoring-my-project-rewriting-the-project-history-using-git-rebase-13hn) | [0d0529d](0d0529d6259676ce1b747fc329275b50c8ff12fc)
