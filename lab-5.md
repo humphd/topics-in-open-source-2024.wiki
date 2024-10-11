@@ -442,3 +442,4 @@ When you have completed all the requirements above, please add your details to t
 | Aryan Khurana | [Using Git Rebase to rewrite the history of a project](https://aryank1511.hashnode.dev/using-git-rebase-to-rewrite-the-history-of-a-project) | [2a4f43d](https://github.com/AryanK1511/github-echo/commit/2a4f43dd8d7e94e8ef0aea705f77acefea13d13c)
 | Liam Hutchinson | [blog](https://dev.to/mpalhutchinson/week-5-refactoring-43ke) | [fac3141](https://github.com/mpa-LHutchinson/Auto-README/commit/fac31419532e1b58a03f0fcdecd87136a1adab28)
 | Harshil Patel | TBD | [0f77bfb](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/0f77bfbb320f49a4a2719c45523a7f77e3ab7b0e)
+| Bregwin Jogi | [Refactoring my Messy Code and Using Git Rebase](https://dev.to/bregwin/refactoring-my-messy-code-and-git-rebase-osd600-470d) | [41a7649](https://github.com/brokoli777/RefactorCode/commit/41a7649a663e440c74c59615276c8271beaf0298)
