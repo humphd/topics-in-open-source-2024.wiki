@@ -362,14 +362,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/neomjs/neo/issues/5976
+* https://github.com/shardeum/validator-dashboard/issues/39
 
 ##### Pull Requests
 1. https://github.com/neomjs/neo/pull/6021
-2. https://github.com/neomjs/pages/pull/5
+2. https://github.com/shardeum/validator-dashboard/pull/40
+
 
 ##### Blog Posts
-1. https://dev.to/htsagara/neomjs-a-high-performance-open-source-javascript-framework-739
-2. https://dev.to/htsagara/hacktoberfest-week-1-f8j
+1. https://dev.to/htsagara/hacktoberfest-week-1-f8j
+2. https://dev.to/htsagara/hacktoberfest-week-2-shardeum-validator-dashboard-dl
 
 ---
 #### [TheoForger](https://github.com/theoforger) - Theo
