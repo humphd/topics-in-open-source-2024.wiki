@@ -445,3 +445,4 @@ When you have completed all the requirements above, please add your details to t
 | Bregwin Jogi | [Refactoring my Messy Code and Using Git Rebase](https://dev.to/bregwin/refactoring-my-messy-code-and-git-rebase-osd600-470d) | [41a7649](https://github.com/brokoli777/RefactorCode/commit/41a7649a663e440c74c59615276c8271beaf0298)
 | Hyunjin Shin | [Refactoring Codemage](https://dev.to/jinger-ale/osd600-lab05-1jo1) | [ff747e1](https://github.com/gitdevjin/code-mage/commit/ff747e1529aad086cb3f71f507d9298517adf9e9) |
 | Peter Wan | [Refactor, Revise, Rebase](https://dev.to/peterdanwan/refactor-revise-rebase-gam) | [5037489](https://github.com/peterdanwan/gimme_readme/commit/503748989b3cfa79201e47c096a7b424f46981fc) |
+| Rong Chen | [Refactoring Code](https://dev.to/elisassa/refactoring-code-fok) | [c9492c0](https://github.com/Elisassa/Code-Formatter-Advisor/commit/c9492c0aebd78d33aaa3cf10daa792fdc8256992) |
