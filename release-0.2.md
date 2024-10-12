@@ -220,11 +220,13 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-* https://github.com/surreal30/Food-Data-Scrapper/issues/2
+1. https://github.com/surreal30/Food-Data-Scrapper/issues/2
+2. https://github.com/vigneshs-dev/Q-Vote/issues/22
 
 ##### Pull Requests
 
 1. https://github.com/surreal30/Food-Data-Scrapper/pull/3
+2. https://github.com/vigneshs-dev/Q-Vote/pull/26
 
 ##### Blog Post
 
