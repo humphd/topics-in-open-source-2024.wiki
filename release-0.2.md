@@ -240,16 +240,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * [transformer KeyError update](https://github.com/huggingface/transformers/issues/33193)
 * [scrape-it Update Type](https://github.com/IonicaBizau/scrape-it/issues/193)
+* [DocsGPT New Feature Caching System](https://github.com/arc53/DocsGPT/issues/1295)
 
 ##### Pull Requests
 
 1. [PR Update KeyError, _evaluate function, _save_checkpoint function "ACCEPTED"](https://github.com/huggingface/transformers/pull/33832)
 2. [PR Update Type for Scrape-it "ACCEPTED"](https://github.com/IonicaBizau/scrape-it/pull/194)
+3. [PR Add New Feature for caching LLM response using Redis "In Review"](https://github.com/arc53/DocsGPT/pull/1308)
 
 ##### Blog Posts
 
 1. [First PR Transformer](https://dev.to/fadingna/happy-hacking-my-first-hacktoberfest-pull-request-1lba)
 2. In progress
+3. In progress
 
 ---
 
