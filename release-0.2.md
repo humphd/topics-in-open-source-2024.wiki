@@ -559,3 +559,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/aamfahim/hacktoberfest-week-1-59f4
 
 ---
+#### [gitdevjin](https://github.com/gitdevjin) - Hyunjin Shin
+
+##### Issues
+
+- TBD
+
+##### Pull Requests
+
+- TBD
+
+##### Blog Posts
+
+- TBD
+
+---
