@@ -434,12 +434,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/admiralorbiter/EngageKC/issues/9
+- https://github.com/narasimha-1511/travel-planner-app/issues/1
 
 ##### Pull Requests
 - https://github.com/admiralorbiter/EngageKC/pull/16
+- https://github.com/narasimha-1511/travel-planner-app/pull/2
 
 ##### Blog Posts
 - https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
+- https://dev.to/cduarte3/hacktoberfest-week-2-1na4
 
 ---
 ### [Add00](https://github.com/Add00) - Adam Davis
