@@ -450,4 +450,4 @@ When you have completed all the requirements above, please add your details to t
 | Arina Kolodeznikova | [Refactoring code & Rewriting the project history using Git Rebase](https://dev.to/arilloid/refactoring-my-project-rewriting-the-project-history-using-git-rebase-13hn) | [0d0529d](0d0529d6259676ce1b747fc329275b50c8ff12fc) |
 | Theo | [TBD]() | [0d00f9d](https://github.com/theoforger/mastermind/commit/0d00f9d54d5b0a5c1ccf98f00d4b0a852be63f74) |
 | Fahad Ali Khan | [Refactoring a C++ Project: A Journey of Improvement and Optimization](https://dev.to/fahadalikhanca/refactoring-a-c-project-a-journey-of-improvement-and-optimization-2mhg) | [7294f1](https://github.com/Fahad-Ali-Khan-ca/EnglishFormatter/commit/7294f133ae63a82710abb633096ce745a35a1970) |
-| Amir Mullagaliev | [TBD]() | [9f4f77e](https://github.com/mulla028/PolyglotCode/commit/9f4f77e0c15b90ab269554438e41bcac5ea59bfb) |
+| Amir Mullagaliev | [Enhancing Code Quality Through Refactoring](https://dev.to/amullagaliev/enhancing-code-quality-through-refactoring-196n) | [9f4f77e](https://github.com/mulla028/PolyglotCode/commit/9f4f77e0c15b90ab269554438e41bcac5ea59bfb) |
