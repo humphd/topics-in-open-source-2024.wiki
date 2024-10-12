@@ -451,3 +451,4 @@ When you have completed all the requirements above, please add your details to t
 | Theo | [TBD]() | [0d00f9d](https://github.com/theoforger/mastermind/commit/0d00f9d54d5b0a5c1ccf98f00d4b0a852be63f74) |
 | Fahad Ali Khan | [Refactoring a C++ Project: A Journey of Improvement and Optimization](https://dev.to/fahadalikhanca/refactoring-a-c-project-a-journey-of-improvement-and-optimization-2mhg) | [7294f1](https://github.com/Fahad-Ali-Khan-ca/EnglishFormatter/commit/7294f133ae63a82710abb633096ce745a35a1970) |
 | Amir Mullagaliev | [Enhancing Code Quality Through Refactoring](https://dev.to/amullagaliev/enhancing-code-quality-through-refactoring-196n) | [9f4f77e](https://github.com/mulla028/PolyglotCode/commit/9f4f77e0c15b90ab269554438e41bcac5ea59bfb) |
+| Christian Duarte | [Lab 5- Refactoring](https://dev.to/cduarte3/lab-5-refactoring-4nd9) | [223efc1](https://github.com/cduarte3/f2read/commit/223efc12b89f50a717031a8b10b24cdce2891fd9) |
