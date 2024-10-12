@@ -567,13 +567,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/expressjs/cookie-parser/issues/112
+- https://github.com/ozkary/UISpark/issues/1
 
 ##### Pull Requests
 
 - https://github.com/expressjs/cookie-parser/pull/113
+- https://github.com/ozkary/UISpark/pull/2
 
 ##### Blog Posts
 
 - https://dev.to/jinger-ale/hacktoberfest-week-1-39h6
-
+- https://dev.to/jinger-ale/hacktoberfest-week-2-31lk
 ---
