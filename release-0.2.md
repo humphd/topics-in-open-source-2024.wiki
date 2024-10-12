@@ -563,14 +563,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-- TBD
+- https://github.com/expressjs/cookie-parser/issues/112
 
 ##### Pull Requests
 
-- TBD
+- [TBD](https://github.com/expressjs/cookie-parser/pull/113)
 
 ##### Blog Posts
 
-- TBD
+- https://dev.to/jinger-ale/hacktoberfest-week-1-39h6
 
 ---
