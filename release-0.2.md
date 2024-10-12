@@ -567,7 +567,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Pull Requests
 
-- [TBD](https://github.com/expressjs/cookie-parser/pull/113)
+- https://github.com/expressjs/cookie-parser/pull/113
 
 ##### Blog Posts
 
