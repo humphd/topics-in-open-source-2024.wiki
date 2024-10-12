@@ -453,3 +453,4 @@ When you have completed all the requirements above, please add your details to t
 | Amir Mullagaliev | [Enhancing Code Quality Through Refactoring](https://dev.to/amullagaliev/enhancing-code-quality-through-refactoring-196n) | [9f4f77e](https://github.com/mulla028/PolyglotCode/commit/9f4f77e0c15b90ab269554438e41bcac5ea59bfb) |
 | Christian Duarte | [Lab 5- Refactoring](https://dev.to/cduarte3/lab-5-refactoring-4nd9) | [223efc1](https://github.com/cduarte3/f2read/commit/223efc12b89f50a717031a8b10b24cdce2891fd9) |
 | Aldrin Fernandez | [Refactoring - Rebasing](https://dev.to/aldrin312/refactoring-and-rebasing-3occ) | [1f36581](https://github.com/aldrin312/AutoCommentingTool/commit/1f36581bfb9279e77ede1804a9ee2956d5ce4f35) |
+| Adam Davis | [Refactor a code factor](https://dev.to/add00_3/refactor-a-code-factor-3igd) | [3e7d9bb](https://github.com/Add00/DocBot/commit/3e7d9bbe035e0cddac88474ef5a4dc90ff080db7) |
