@@ -456,4 +456,4 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | [Refactor a code factor](https://dev.to/add00_3/refactor-a-code-factor-3igd) | [3e7d9bb](https://github.com/Add00/DocBot/commit/3e7d9bbe035e0cddac88474ef5a4dc90ff080db7) |
 | Madhur Saluja |[Refactoring: My Journey Through Lab 5](https://dev.to/msaluja/refactoring-my-journey-through-lab-5-1noh) |[bf7c3ad](https://github.com/MadhurSaluja/Code-Complexity-Pro/commit/bf7c3ad5446b09a4f05c6852979a537cc52c3166) |
 | Vinh Nhan | https://dev.to/vinhyan/refactor-how-i-improve-barrierless-project-1m64 |[6796c](https://github.com/vinhyan/barrierless/commit/6796c20617e823cf399da9527fe5901f133ec892) |
-| Uday Rana | https://dev.to/udayrana/refactoring-codeshift-1pfb | [b72837f](https://github.com/uday-rana/codeshift/commit/b72837fb1f295711520f0d9a5a0815bb17349cd3) |
+| Uday Rana | [Refactoring codeshift](https://dev.to/udayrana/refactoring-codeshift-1pfb) | [b72837f](https://github.com/uday-rana/codeshift/commit/b72837fb1f295711520f0d9a5a0815bb17349cd3) |
