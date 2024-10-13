@@ -587,3 +587,24 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/jinger-ale/hacktoberfest-week-1-39h6
 - https://dev.to/jinger-ale/hacktoberfest-week-2-31lk
 ---
+### [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca) - Fahad ALi Khan
+
+#### Issues 
+- [Writing Test Cases](https://github.com/chaotic-society/theoretica/issues/53)
+- 
+-
+-
+
+#### Pull Requests 
+- [Adding Test cases](https://github.com/chaotic-society/theoretica/pull/88)
+-
+-
+-
+
+#### Blog Posts
+- [Adding Comprehensive Test Cases for Bitwise Operations in Theoretica](https://dev.to/fahadalikhanca/adding-comprehensive-test-cases-for-bitwise-operations-in-theoretica-1di8)
+-
+-
+-
+
+ 
