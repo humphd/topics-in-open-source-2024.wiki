@@ -544,15 +544,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-1. [Issue 1](https://github.com/jaiyankargupta/GitExplorer/issues/1)
+1. [Week 1 - Issue 1](https://github.com/jaiyankargupta/GitExplorer/issues/1)
+2. [Week 2 - Issue 21](https://github.com/zer0tonin/Mikochi/issues/21)
 
 ##### Pull Requests
 
-1. [Pull Request 18](https://github.com/jaiyankargupta/GitExplorer/pull/18)
+1. [Week 1 - Pull Request 18](https://github.com/jaiyankargupta/GitExplorer/pull/18)
+2. [Week 2 - Pull Request 22](https://github.com/zer0tonin/Mikochi/pull/22)
 
 ##### Blog Posts
 
-1. [Blog Week 1](https://dev.to/vinhyan/hacktoberfest-2024-week-1-handling-github-api-rate-limits-in-gitexplorer-9ej)
+1. [Week 1 - Blog](https://dev.to/vinhyan/hacktoberfest-2024-week-1-handling-github-api-rate-limits-in-gitexplorer-9ej)
+2. [Week 2 - Blog](https://dev.to/vinhyan/hacktoberfest-2024-week-2-fixing-makefile-errors-in-mikochi-25gd)
 
 ---
 #### [aamfahim](https://github.com/aamfahim) - Abdullah Al Mamun Fahim
