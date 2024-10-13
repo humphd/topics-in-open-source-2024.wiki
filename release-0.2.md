@@ -189,9 +189,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-1. https://aryank1511.hashnode.dev/hacktoberfest2024-pr1
-2. https://aryank1511.hashnode.dev/hacktoberfest-continues-with-wren-ai
-3. https://aryank1511.hashnode.dev/contributing-to-apache-airflow
+1. https://aryank1511.hashnode.dev/hacktoberfest2024-blog1
+2. https://aryank1511.hashnode.dev/hacktoberfest2024-blog2
+3. https://aryank1511.hashnode.dev/hacktoberfest2024-blog3
 4. Blog Post 04
 
 ---
