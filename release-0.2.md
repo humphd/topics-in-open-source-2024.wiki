@@ -177,21 +177,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://github.com/zero-to-mastery/ZTM-Quest/issues/36
 2. https://github.com/Canner/WrenAI/issues/713
-3. Issue 03
+3. https://github.com/apache/airflow/issues/42823
 4. Issue 04
 
 ##### Pull Requests
 
 1. https://github.com/zero-to-mastery/ZTM-Quest/pull/63
 2. https://github.com/Canner/WrenAI/pull/724
-3. Pull Request 03
+3. https://github.com/apache/airflow/pull/42964
 4. Pull Request 04
 
 ##### Blog Posts
 
 1. https://aryank1511.hashnode.dev/hacktoberfest2024-pr1
 2. https://aryank1511.hashnode.dev/hacktoberfest-continues-with-wren-ai
-3. Blog Post 03
+3. https://aryank1511.hashnode.dev/contributing-to-apache-airflow
 4. Blog Post 04
 
 ---
