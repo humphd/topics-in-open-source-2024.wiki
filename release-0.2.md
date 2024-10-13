@@ -316,7 +316,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 - [First Contribution](https://dev.to/udayrana/first-contribution-4n9l)
-- TBD
+- [Finally Contributing Actual Code to Open Source](https://dev.to/udayrana/finally-contributing-actual-code-to-open-source-ldb)
 - TBD
 
 ---
