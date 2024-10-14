@@ -563,14 +563,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/0xflotus/valid-gtin/issues/81
+- https://github.com/mattermost/docs/issues/7459
 
 ##### Pull Requests
 
 - https://github.com/0xflotus/valid-gtin/pull/84
+- https://github.com/mattermost/docs/pull/7466
 
 ##### Blog Posts
 
 - https://dev.to/aamfahim/hacktoberfest-week-1-59f4
+- https://dev.to/aamfahim/hacktoberfest-week-2-31oa
 
 ---
 #### [gitdevjin](https://github.com/gitdevjin) - Hyunjin Shin
