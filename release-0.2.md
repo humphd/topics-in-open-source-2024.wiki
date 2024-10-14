@@ -352,14 +352,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/sparshg/battleship/issues/18
+* https://github.com/mattermost/docs/issues/7458
 
 ##### Pull Requests
 
 1. https://github.com/sparshg/battleship/pull/19
+2. https://github.com/mattermost/docs/pull/7463
 
 ##### Blog Posts
 
 1. https://dev.to/arilloid/hacktoberfest-2024-1st-contribution-34i2
+2. https://dev.to/arilloid/hacktoberfest-2024-2nd-contribution-1med
 
 ---
 #### [HTSagara](https://github.com/htsagara) - Henrique Sagara
