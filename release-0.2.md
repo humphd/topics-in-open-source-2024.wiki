@@ -178,14 +178,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/zero-to-mastery/ZTM-Quest/issues/36
 2. https://github.com/Canner/WrenAI/issues/713
 3. https://github.com/apache/airflow/issues/42823
-4. Issue 04
+4. https://github.com/ToolJet/ToolJet/issues/10977
 
 ##### Pull Requests
 
 1. https://github.com/zero-to-mastery/ZTM-Quest/pull/63
 2. https://github.com/Canner/WrenAI/pull/724
 3. https://github.com/apache/airflow/pull/42964
-4. Pull Request 04
+4. https://github.com/ToolJet/ToolJet/pull/10982
 
 ##### Blog Posts
 
