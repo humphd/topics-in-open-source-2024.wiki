@@ -261,15 +261,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 * https://github.com/tldr-pages/tldr/issues/6141
+* https://github.com/ScottPlot/ScottPlot/issues/4318
+* https://github.com/microsoft/vscode-python/issues/24077
 
 ##### Pull Requests
 
 1. https://github.com/tldr-pages/tldr/pull/13934
 2. https://github.com/nats-io/nats.docs/pull/752
+3. https://github.com/ScottPlot/ScottPlot/pull/4335
+4. https://github.com/microsoft/vscode-python/pull/24300
 
 ##### Blog Posts
 
 1. https://dev.to/bregwin/getting-started-with-hacktoberfest-my-first-open-source-contributions-54pc
+2. https://dev.to/bregwin/contributing-to-other-open-source-projects-week-2-p94
 
 ---
 
