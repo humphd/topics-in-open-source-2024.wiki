@@ -426,11 +426,13 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/tarasglek/chatcraft.org/issues/675
 - https://github.com/Canner/WrenAI/issues/706
 - https://github.com/zero-to-mastery/ZTM-Quest/issues/142
+- https://github.com/planetarium/libplanet/issues/3781
 
 ##### Pull Requests
 - https://github.com/tarasglek/chatcraft.org/pull/690
 - https://github.com/Canner/WrenAI/pull/745
 - https://github.com/zero-to-mastery/ZTM-Quest/pull/153
+- https://github.com/planetarium/libplanet/pull/3972
 
 ##### Blog Posts
 - https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
