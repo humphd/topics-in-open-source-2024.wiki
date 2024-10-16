@@ -192,7 +192,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://aryank1511.hashnode.dev/hacktoberfest2024-blog1
 2. https://aryank1511.hashnode.dev/hacktoberfest2024-blog2
 3. https://aryank1511.hashnode.dev/hacktoberfest2024-blog3
-4. Blog Post 04
+4. https://aryank1511.hashnode.dev/hacktoberfest2024-blog4
 
 ---
 
