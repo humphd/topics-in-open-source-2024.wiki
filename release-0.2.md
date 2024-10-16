@@ -221,16 +221,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 1. https://github.com/surreal30/Food-Data-Scrapper/issues/2
-2. https://github.com/vigneshs-dev/Q-Vote/issues/22
+2. https://github.com/vigneshs-dev/Q-Vote/issues/22\
+3. https://github.com/onlook-dev/onlook/issues/524
 
 ##### Pull Requests
 
 1. https://github.com/surreal30/Food-Data-Scrapper/pull/3
 2. https://github.com/vigneshs-dev/Q-Vote/pull/26
+3. https://github.com/onlook-dev/onlook/pull/558
 
 ##### Blog Post
 
 1. https://dev.to/cleobnvntra/hacktoberfest-2024-part-1-110m
+2. https://dev.to/cleobnvntra/hacktoberfest-2024-part-2-1ldj
+3. In progress
 
 ---
 
