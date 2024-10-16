@@ -445,7 +445,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
-- TBD
+- https://dev.to/harshil_patel/hacktoberfest-24-pr-to-big-open-source-repo-72k
 - TBD
 
 ---
