@@ -522,6 +522,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/ajogseneca/getting-involved-in-hacktoberfest--4564
+- https://dev.to/ajogseneca/diving-into-open-source-part-2-30gb
 
 ---
 
