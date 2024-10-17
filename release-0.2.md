@@ -399,12 +399,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/domferr/tilingshell/issues/122
+- https://github.com/mattermost/mattermost/issues/28408
 
 ##### Pull Requests
 
 - https://github.com/distrochooser/distrochooser/pull/316
 - https://github.com/distrochooser/distrochooser/pull/320
 - https://github.com/domferr/tilingshell/pull/151
+- https://github.com/mattermost/mattermost-mobile/pull/8260
 
 ##### Blog Posts
 - https://dev.to/theoforger/hacktoberfest-week-1-2c13
