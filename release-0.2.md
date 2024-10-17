@@ -468,7 +468,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 - https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
 - https://dev.to/cduarte3/hacktoberfest-week-2-1na4
-= https://dev.to/cduarte3/hacktoberfest-week-3-1fbp
+- https://dev.to/cduarte3/hacktoberfest-week-3-1fbp
 
 ---
 ### [Add00](https://github.com/Add00) - Adam Davis
