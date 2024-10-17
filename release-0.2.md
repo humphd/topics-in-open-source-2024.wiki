@@ -458,14 +458,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/admiralorbiter/EngageKC/issues/9
 - https://github.com/narasimha-1511/travel-planner-app/issues/1
+- https://github.com/onlook-dev/onlook/issues/549
 
 ##### Pull Requests
 - https://github.com/admiralorbiter/EngageKC/pull/16
 - https://github.com/narasimha-1511/travel-planner-app/pull/2
+- https://github.com/onlook-dev/onlook/pull/572
 
 ##### Blog Posts
 - https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
 - https://dev.to/cduarte3/hacktoberfest-week-2-1na4
+= https://dev.to/cduarte3/hacktoberfest-week-3-1fbp
 
 ---
 ### [Add00](https://github.com/Add00) - Adam Davis
