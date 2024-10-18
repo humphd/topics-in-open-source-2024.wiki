@@ -314,7 +314,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-14-23b
 2. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-24-32ja
-
+3. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-34-44f
 
 ---
 
