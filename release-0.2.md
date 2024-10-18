@@ -423,6 +423,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/tarasglek/chatcraft.org/issues/176
 - https://github.com/monyasau/PolyShare/issues/3
 - https://github.com/jaiyankargupta/GitExplorer/issues/2
+- https://github.com/zero-to-mastery/ZTM-Quest/issues/3
 
 ##### Pull Requests
 
@@ -430,10 +431,12 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/tarasglek/chatcraft.org/pull/695
 - https://github.com/monyasau/PolyShare/pull/4
 - https://github.com/jaiyankargupta/GitExplorer/pull/19
+- https://github.com/zero-to-mastery/ZTM-Quest/pull/89
 
 ##### Blog Posts
 - https://dev.to/anhchienvu/my-first-small-start-in-hacktoberfest-2024-1pa3
 - https://dev.to/anhchienvu/hacktoberfest-week-2-diving-deeper-into-code-contributions-12g1
+- https://dev.to/anhchienvu/open-source-achievement-completing-my-third-pr-in-hacktoberfest-42ja
 
 ---
 #### [hpatel292-seneca](https://github.com/hpatel292-seneca) - Harshil Patel
