@@ -418,6 +418,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/theoforger/hacktoberfest-week-1-2c13
+- https://dev.to/theoforger/hacktoberfest-week-2-72k
 
 ---
 #### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
