@@ -296,6 +296,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/beRajeevKumar/Frontend_Mentor/issues/52
 * https://github.com/beRajeevKumar/Frontend_Mentor/issues/180
 * https://github.com/microsoft/vscode/issues/230636
+* https://github.com/aayushai/TranspilerX/issues/34
+* https://github.com/aayushai/TranspilerX/issues/27
+* https://github.com/aayushai/TranspilerX/issues/22
 
 ##### Pull Requests
 
@@ -303,6 +306,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/beRajeevKumar/Frontend_Mentor/pull/59
 3. https://github.com/beRajeevKumar/Frontend_Mentor/pull/182
 4. https://github.com/microsoft/vscode/pull/230987
+5. https://github.com/aayushai/TranspilerX/pull/37
+6. https://github.com/aayushai/TranspilerX/pull/29
 
 
 ##### Blog Posts
