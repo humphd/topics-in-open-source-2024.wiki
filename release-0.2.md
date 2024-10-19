@@ -521,7 +521,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/computerclubkec/computerclubkec.github.io/issues/59
 2. https://github.com/InDieTasten/ASCII-mate/issues/35
 3. https://github.com/noskofficial/noskofficial.github.io/issues/77
-4. https://github.com/vil02/puzzle_generator/issues/111
 
 ##### Pull Requests
 
@@ -531,6 +530,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
+2. https://dev.to/mpalhutchinson/week-7-hacktoberfest-pull-request-2-5dh9
 ---
 ### [ajogseneca](https://github.com/ajogseneca) - Ajo George
 
