@@ -538,6 +538,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. [Issue 1](https://github.com/FerdausPolok/dev-mates/issues/34)
 2. [Issue 2](https://github.com/computerclubkec/computerclubkec.github.io/issues/95)
+3. [Issue 3](https://github.com/computerclubkec/computerclubkec.github.io/issues/118)
 
 
 ##### Pull Requests
