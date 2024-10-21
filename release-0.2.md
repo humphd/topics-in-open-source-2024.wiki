@@ -391,15 +391,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 * https://github.com/neomjs/neo/issues/5976
 * https://github.com/shardeum/validator-dashboard/issues/39
+* https://github.com/manascb1344/Online-Auction-System/issues/9
 
 ##### Pull Requests
 1. https://github.com/neomjs/neo/pull/6021
 2. https://github.com/shardeum/validator-dashboard/pull/40
+3. https://github.com/manascb1344/Online-Auction-System/pull/15
 
 
 ##### Blog Posts
 1. https://dev.to/htsagara/hacktoberfest-week-1-f8j
 2. https://dev.to/htsagara/hacktoberfest-week-2-shardeum-validator-dashboard-dl
+3. https://dev.to/htsagara/hacktoberfest-week-3-online-auction-system-4knp
 
 ---
 #### [TheoForger](https://github.com/theoforger) - Theo
