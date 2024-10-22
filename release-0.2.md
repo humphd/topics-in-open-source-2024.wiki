@@ -248,18 +248,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * [transformer KeyError update](https://github.com/huggingface/transformers/issues/33193)
 * [scrape-it Update Type](https://github.com/IonicaBizau/scrape-it/issues/193)
 * [DocsGPT New Feature Caching System](https://github.com/arc53/DocsGPT/issues/1295)
+* [Graddio Update docstring issue on Button](https://github.com/gradio-app/gradio/issues/9787)
 
 ##### Pull Requests
 
 1. [PR Update KeyError, _evaluate function, _save_checkpoint function](https://github.com/huggingface/transformers/pull/33832)
 2. [PR Update Type for Scrape-it](https://github.com/IonicaBizau/scrape-it/pull/194)
 3. [PR Add New Feature for caching LLM response using Redis](https://github.com/arc53/DocsGPT/pull/1308)
+4. [PR Update Docstring for Button behavior with variant](https://github.com/gradio-app/gradio/pull/9806)
 
 ##### Blog Posts
 
 1. [First PR Transformer](https://dev.to/fadingna/happy-hacking-my-first-hacktoberfest-pull-request-1lba)
 2. [Second PR Scrape IT](https://dev.to/fadingna/scrape-it-contributor-1ko6-temp-slug-2118272?preview=477eea5cdff5d1da70300e0ad73b78a185f7015747c7792d8d80c09f5c59905c3627fbedccc5b20ce5a85e39aeafa9f9d54b38f3845da106e4b477fc)
 3. In progress
+4. In progress
 
 ---
 
