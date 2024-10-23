@@ -669,4 +669,30 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 -
 -
 
+---
+#### [mayank-Pareek](https://github.com/mayank-Pareek) - Mayank Kumar
+
+##### Issues
+
+- https://github.com/example/issues/1
+- https://github.com/example2/issues/2
+- https://github.com/example3/issues/3
+- https://github.com/example4/issues/4
+
+##### Pull Requests
+
+- https://github.com/example/pull/1
+- https://github.com/example2/pull/2
+- https://github.com/example3/pull/3
+- https://github.com/example4/pull/4
+
+##### Blog Posts
+
+- https://student.blog.com/hacktoberfest-week-one
+- https://student.blog.com/hacktoberfest-week-two
+- https://student.blog.com/hacktoberfest-week-three
+- https://student.blog.com/hacktoberfest-week-four
+- https://student.blog.com/hacktoberfest-recap
+
+---
  
