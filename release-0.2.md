@@ -688,7 +688,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- https://student.blog.com/hacktoberfest-week-one
+- https://dev.to/mayankpareek/my-first-hacktoberfest-pull-request-3m2
 - https://student.blog.com/hacktoberfest-week-two
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
