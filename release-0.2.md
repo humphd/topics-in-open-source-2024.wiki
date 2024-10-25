@@ -640,16 +640,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/expressjs/cookie-parser/issues/112
 - https://github.com/ozkary/UISpark/issues/1
+- https://github.com/devlup-labs/dev-playground/issues/14
 
 ##### Pull Requests
 
 - https://github.com/expressjs/cookie-parser/pull/113
 - https://github.com/ozkary/UISpark/pull/2
+- https://github.com/devlup-labs/dev-playground/pull/22
 
 ##### Blog Posts
 
 - https://dev.to/jinger-ale/hacktoberfest-week-1-39h6
 - https://dev.to/jinger-ale/hacktoberfest-week-2-31lk
+- https://dev.to/jinger-ale/hacktoberfest-week-4-478f
 
 - [post about failed attempts](https://dev.to/jinger-ale/hactoberfest-week3-2ckl)
 ---
