@@ -157,6 +157,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
      - https://github.com/codewithnick/ascii-art/issues/1058
      - https://github.com/cieslarmichal/faker-cxx/issues/937
 3. https://github.com/blenderskool/blaze/issues/172
+4. https://github.com/huggingface/chat-ui/issues/1432
 
 ##### Pull Requests
 
@@ -165,12 +166,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
      - https://github.com/codewithnick/ascii-art/pull/1118
      - https://github.com/cieslarmichal/faker-cxx/pull/951
 3. https://github.com/blenderskool/blaze/pull/176
+4. https://github.com/huggingface/chat-ui/pull/1539
 
 ##### Blog Posts
 
 1. https://dev.to/majd_almnayer_2101/my-first-hacktoberfest-45j2
 2. https://dev.to/majd_almnayer_2101/contributing-to-open-source-c-edition-255a
 3. https://dev.to/majd_almnayer_2101/p2p-websockets-webtorrent-3om1
+4. https://dev.to/majd_almnayer_2101/hacktoberfest-conclusion-hugging-face-finale-4hj4
 
 ---
 
