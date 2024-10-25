@@ -650,6 +650,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://dev.to/jinger-ale/hacktoberfest-week-1-39h6
 - https://dev.to/jinger-ale/hacktoberfest-week-2-31lk
+
+- [post about failed attempts](https://dev.to/jinger-ale/hactoberfest-week3-2ckl)
 ---
 ### [Fahad-Ali-Khan-ca](https://github.com/Fahad-Ali-Khan-ca) - Fahad ALi Khan
 
