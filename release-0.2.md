@@ -554,10 +554,12 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Pull Requests
 1. [PR 1](https://github.com/FerdausPolok/dev-mates/pull/35)
 2. [PR 2](https://github.com/computerclubkec/computerclubkec.github.io/pull/113)
+3. [PR 3](https://github.com/computerclubkec/computerclubkec.github.io/pull/127)
 
 ##### Blog Posts
 - https://dev.to/ajogseneca/getting-involved-in-hacktoberfest--4564
 - https://dev.to/ajogseneca/diving-into-open-source-part-2-30gb
+- TBD
 
 ---
 
