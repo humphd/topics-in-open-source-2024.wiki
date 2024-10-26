@@ -307,6 +307,11 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/aayushai/TranspilerX/issues/34
 * https://github.com/aayushai/TranspilerX/issues/27
 * https://github.com/aayushai/TranspilerX/issues/22
+* https://github.com/yzhang-gh/vscode-markdown/issues/1476
+* https://github.com/mjbvz/vscode-markdown-mermaid/issues/293
+* https://github.com/PlasmoHQ/plasmo/issues/658#issuecomment-2433289258
+* https://github.com/PlasmoHQ/plasmo/issues/1121
+* https://github.com/streetsidesoftware/vscode-spell-checker/issues/2409
 
 ##### Pull Requests
 
@@ -316,6 +321,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 4. https://github.com/microsoft/vscode/pull/230987
 5. https://github.com/aayushai/TranspilerX/pull/37
 6. https://github.com/aayushai/TranspilerX/pull/29
+7. https://github.com/PlasmoHQ/plasmo/pull/1122
 
 
 ##### Blog Posts
