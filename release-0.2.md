@@ -548,6 +548,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
 2. https://dev.to/mpalhutchinson/week-7-hacktoberfest-pull-request-2-5dh9
+3. https://dev.to/mpalhutchinson/week-8-hacktoberfest-pull-request-3-dn4
 ---
 ### [ajogseneca](https://github.com/ajogseneca) - Ajo George
 
