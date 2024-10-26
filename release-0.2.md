@@ -527,14 +527,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/swamimalode07/SimonsaysGame/issues/51
 - https://github.com/swamimalode07/SimonsaysGame/issues/60
+- https://github.com/whtrapp/whtrapp.github.io/issues/18
 
 ##### Pull Requests
 - https://github.com/swamimalode07/SimonsaysGame/pull/54
 - https://github.com/swamimalode07/SimonsaysGame/pull/61
+- https://github.com/whtrapp/whtrapp.github.io/pull/35
 
 ##### Blog Posts
 - https://dev.to/aldrin312/hacktoberfest-first-pull-request-1040
 - https://dev.to/aldrin312/hacktoberfest-2nd-pull-request-ihk
+- https://dev.to/aldrin312/3rd-pull-request-hacktoberfest-5cm6
 
 ---
 ### [mpa-LHutchinson](https://github.com/mpa-LHutchinson) - Liam Hutchinson
