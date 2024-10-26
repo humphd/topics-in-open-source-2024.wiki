@@ -322,6 +322,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 5. https://github.com/aayushai/TranspilerX/pull/37
 6. https://github.com/aayushai/TranspilerX/pull/29
 7. https://github.com/PlasmoHQ/plasmo/pull/1122
+8. https://github.com/streetsidesoftware/vscode-spell-checker/pull/3729
 
 
 ##### Blog Posts
