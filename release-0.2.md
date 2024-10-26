@@ -208,17 +208,27 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 *  https://github.com/brombomb/f1hub/issues/89
 *  https://github.com/DiceDB/dice/issues/798
+*  https://github.com/zero-to-mastery/ZTM-Quest/issues/21
+*  https://github.com/planetarium/www.nine-chronicles.dev/issues/90
+*  https://github.com/DiceDB/dice/issues/1103
+
 
 ##### Pull Requests
 
 1. https://github.com/brombomb/f1hub/pull/91
 2. https://github.com/DiceDB/dice/pull/975
+3. https://github.com/zero-to-mastery/ZTM-Quest/pull/115
+4. https://github.com/planetarium/www.nine-chronicles.dev/pull/92
+5. https://github.com/DiceDB/dice/pull/1170
+
 
 
 ##### Blog Posts
 
 1. https://dev.to/kannav02/my-first-hacktoberfest-contribution-5a06
 2. https://dev.to/kannav02/my-hacktobefest-contribution-to-dicedb-4egg
+3. https://dev.to/kannav02/hacktoberfest-contribution-to-ztm-quest-d38
+4. 
 
 ---
 
