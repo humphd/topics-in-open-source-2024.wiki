@@ -500,6 +500,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/harshil_patel/hacktoberfest-24-pr-to-big-open-source-repo-72k
 - https://dev.to/harshil_patel/hacktoberfest-34-contributing-to-ztm-quest-1agb
 - https://dev.to/harshil_patel/hacktoberfest-44-the-final-pr-p08
+- https://dev.to/harshil_patel/hacktoberfest-2024-my-journey-and-key-learnings-5h4k
 
 ---
 #### [cduarte3](https://github.com/cduarte3) - Christian Duarte
