@@ -702,7 +702,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 #### Blog Posts
 - [Adding Comprehensive Test Cases for Bitwise Operations in Theoretica](https://dev.to/fahadalikhanca/adding-comprehensive-test-cases-for-bitwise-operations-in-theoretica-1di8)
--[Implementing the Dancing Links (DLX) Algorithm for Exact Cover in C](https://dev.to/fahadalikhanca/implementing-the-dancing-links-dlx-algorithm-for-exact-cover-in-c-1jnp)
+- [Implementing the Dancing Links (DLX) Algorithm for Exact Cover in C](https://dev.to/fahadalikhanca/implementing-the-dancing-links-dlx-algorithm-for-exact-cover-in-c-1jnp)
 -
 -
 
