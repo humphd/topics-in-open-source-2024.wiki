@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
 | Majd Al Mnayer   | [Clean Code: Open Source Linting & Formatting](https://dev.to/majd_almnayer_2101/clean-code-open-source-linting-formatting-1g8l) | [6769781](https://github.com/Mounayer/OptimizeIt/commit/67697818e66699e52ea49d88daf71f4cacc597df)|
+| Abdullah Al Mamun Fahim| [Adding Static Analysis tools](https://dev.to/aamfahim/adding-static-analysis-tools-11pb)| [d994261](https://github.com/aamfahim/explainer.js/commit/d994261c789467350838c03cbff29be1f27a96b3)|
