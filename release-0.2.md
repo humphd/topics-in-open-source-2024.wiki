@@ -640,7 +640,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. [Week 1 - Pull Request 18](https://github.com/jaiyankargupta/GitExplorer/pull/18)
 2. [Week 2 - Pull Request 22](https://github.com/zer0tonin/Mikochi/pull/22)
-3. [Week 2 - Pull Request 370](https://github.com/numerique-gouv/impress/pull/370)
+3. [Week 3 - Pull Request 370](https://github.com/numerique-gouv/impress/pull/370)
 
 ##### Blog Posts
 
