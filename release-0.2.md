@@ -593,7 +593,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/ajogseneca/getting-involved-in-hacktoberfest--4564
 - https://dev.to/ajogseneca/diving-into-open-source-part-2-30gb
 - https://dev.to/ajogseneca/diving-into-open-source-part-3-nl9
-- tbd
+- https://dev.to/ajogseneca/diving-into-open-source-final-part-and-recap-44lp
 
 ---
 
