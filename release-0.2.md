@@ -659,16 +659,26 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/0xflotus/valid-gtin/issues/81
 - https://github.com/mattermost/docs/issues/7459
+- https://github.com/erxes/erxes/issues/5701
+- 
+  - https://github.com/Zenoo/labrute/issues/983
+  - https://github.com/TabbycatDebate/tabbycat/issues/2514
 
 ##### Pull Requests
 
 - https://github.com/0xflotus/valid-gtin/pull/84
 - https://github.com/mattermost/docs/pull/7466
+- https://github.com/erxes/erxes/pull/5706
+- 
+  - https://github.com/Zenoo/labrute/pull/984
+  - https://github.com/TabbycatDebate/tabbycat/pull/2515
 
 ##### Blog Posts
 
 - https://dev.to/aamfahim/hacktoberfest-week-1-59f4
 - https://dev.to/aamfahim/hacktoberfest-week-2-31oa
+- https://dev.to/aamfahim/hacktoberfest-week-3-634
+- https://dev.to/aamfahim/hacktoberfest-week-4-5172
 
 ---
 #### [gitdevjin](https://github.com/gitdevjin) - Hyunjin Shin
