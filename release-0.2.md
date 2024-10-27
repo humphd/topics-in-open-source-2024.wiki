@@ -499,6 +499,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/harshil_patel/first-open-source-project-for-hacktoberfest-2024-45al
 - https://dev.to/harshil_patel/hacktoberfest-24-pr-to-big-open-source-repo-72k
 - https://dev.to/harshil_patel/hacktoberfest-34-contributing-to-ztm-quest-1agb
+- https://dev.to/harshil_patel/hacktoberfest-44-the-final-pr-p08
 
 ---
 #### [cduarte3](https://github.com/cduarte3) - Christian Duarte
