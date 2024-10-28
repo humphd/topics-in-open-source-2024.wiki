@@ -751,4 +751,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-recap
 
 ---
+
+#### [Rong Chen](https://github.com/Elisassa) - Rong Chen
+
+##### Issues
+
+1. [Issue 1](https://github.com/brisbanesocialchess/awesome-social-chess/issues/38)
+
+##### Pull Requests
+
+1. [Pull Request 1](https://github.com/brisbanesocialchess/awesome-social-chess/pull/68)
+
+##### Blog Posts
+
+1. [Blog 1](https://dev.to/elisassa/my-first-pr-for-hacktoberfest-2e8g)
+
+--- 
  
