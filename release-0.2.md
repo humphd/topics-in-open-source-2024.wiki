@@ -681,6 +681,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/aamfahim/hacktoberfest-week-2-31oa
 - https://dev.to/aamfahim/hacktoberfest-week-3-634
 - https://dev.to/aamfahim/hacktoberfest-week-4-5172
+- https://dev.to/aamfahim/hacktoberfest-recap-4im1
 
 ---
 #### [gitdevjin](https://github.com/gitdevjin) - Hyunjin Shin
