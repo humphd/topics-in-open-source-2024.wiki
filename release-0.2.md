@@ -773,13 +773,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/AdityaSinha2305/ForkTheCaptcha/issues/96
+- https://github.com/harshmangalam/event-blend-frontend/issues/112
 
 ##### Pull Requests
 
 - https://github.com/AdityaSinha2305/ForkTheCaptcha/pull/100
+- https://github.com/harshmangalam/event-blend-frontend/pull/115
 
 ##### Blog Posts
 
 - https://dev.to/inderpreet/adding-a-signup-feature-in-login-page-issue-96-1ep9
-
+- https://dev.to/inderpreet/fixing-the-get-started-link-in-event-blend-frontend-24fb
 ---
