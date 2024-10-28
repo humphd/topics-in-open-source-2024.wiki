@@ -767,4 +767,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. [Blog 1](https://dev.to/elisassa/my-first-pr-for-hacktoberfest-2e8g)
 
 --- 
- 
+ #### [InderParmar](https://github.com/InderParmar) - Inderpreet Singh Parmar
+
+##### Issues
+
+- https://github.com/AdityaSinha2305/ForkTheCaptcha/issues/96
+
+##### Pull Requests
+
+- https://github.com/AdityaSinha2305/ForkTheCaptcha/pull/100
+
+##### Blog Posts
+
+- https://dev.to/inderpreet/adding-a-signup-feature-in-login-page-issue-96-1ep9
+
+---
