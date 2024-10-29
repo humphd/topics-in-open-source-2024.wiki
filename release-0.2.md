@@ -275,7 +275,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 1. [First PR Transformer](https://dev.to/fadingna/happy-hacking-my-first-hacktoberfest-pull-request-1lba)
-2. [Second PR Scrape IT](https://dev.to/fadingna/scrape-it-contributor-1ko6-temp-slug-2118272?preview=477eea5cdff5d1da70300e0ad73b78a185f7015747c7792d8d80c09f5c59905c3627fbedccc5b20ce5a85e39aeafa9f9d54b38f3845da106e4b477fc)
+2. [Second PR Scrape IT](https://dev.to/fadingna/scrape-it-contributor-1pn7)
 3. [Third PR DocsGPT Caching](https://dev.to/fadingna/new-feature-for-caching-llm-response-with-redis-instance-49l)
 4. [Fourth PR Gradio Document API Update](https://dev.to/fadingna/document-api-update-on-graddio-3fcj)
 5. [Recap Hacktober Fest](https://dev.to/fadingna/recap-hacktober-fest-4ln3)
