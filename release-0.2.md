@@ -736,20 +736,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/tldr-pages/tldr/issues/14000
 - https://github.com/denoland/deno/issues/24236
-- https://github.com/example3/issues/3
+- https://github.com/cieslarmichal/faker-cxx/issues/898
 - https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 - https://github.com/tldr-pages/tldr/pull/14262
 - https://github.com/denoland/deno/pull/26534
-- https://github.com/example3/pull/3
+- https://github.com/cieslarmichal/faker-cxx/pull/970
 - https://github.com/example4/pull/4
 
 ##### Blog Posts
 
 - https://dev.to/mayankpareek/my-first-hacktoberfest-pull-request-3m2
-- https://student.blog.com/hacktoberfest-week-two
+- https://dev.to/mayankpareek/my-contribution-to-deno-20-48mg
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
