@@ -290,6 +290,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 * https://github.com/ScottPlot/ScottPlot/issues/4318
 * https://github.com/microsoft/vscode-python/issues/24077
 * https://github.com/mozilla/mozdownload/issues/702
+* https://github.com/google/magika/issues/730
 
 ##### Pull Requests
 
@@ -298,12 +299,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 3. https://github.com/ScottPlot/ScottPlot/pull/4335
 4. https://github.com/microsoft/vscode-python/pull/24300
 5. https://github.com/mozilla/mozdownload/pull/703
+6. https://github.com/google/magika/pull/739
 
 ##### Blog Posts
 
 1. https://dev.to/bregwin/getting-started-with-hacktoberfest-my-first-open-source-contributions-54pc
 2. https://dev.to/bregwin/contributing-to-other-open-source-projects-week-2-p94
 3. https://dev.to/bregwin/contributing-to-open-source-projects-3-dij
+4. https://dev.to/bregwin/from-regex-to-ruff-lessons-learned-in-contributing-to-magika-2be6
 
 ---
 
