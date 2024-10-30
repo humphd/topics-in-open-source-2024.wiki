@@ -141,4 +141,4 @@ When you have completed all the requirements above, please add your details to t
 |Henrique Sagara | [Setting Up Tools for Code Quality](https://dev.to/htsagara/setting-up-tools-for-code-quality-50fj) | [bcec7f5](https://github.com/HTSagara/readme_genie/commit/bcec7f5a13dfeeb2ad918e1857dd50bdf7822bf1) |
 | Peter Wan | [Tips on Improving an Open Source Project](https://dev.to/peterdanwan/tips-on-improving-an-open-source-project-2peg) | [041c920](https://github.com/peterdanwan/gimme_readme/commit/041c920d962dba6b1edaeab84b21e928b2250524) |
 | Cleo Buenaventura | TBD | [108e38d](https://github.com/cleobnvntra/genereadme/commit/108e38dc407bb828c64d8da50c32f32a553c9766)
-
+| Bregwin Jogi | [How to Add Prettier and ESLint to your project](https://dev.to/bregwin/how-to-use-eslint-and-prettier-together-for-your-nodejs-project-k4g) | [de4d196](https://github.com/brokoli777/RefactorCode/commit/de4d1963e745d81b3a7b44746eb20e09cf973911)
