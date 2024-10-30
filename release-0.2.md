@@ -588,6 +588,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
 2. https://dev.to/mpalhutchinson/week-7-hacktoberfest-pull-request-2-5dh9
 3. https://dev.to/mpalhutchinson/week-8-hacktoberfest-pull-request-3-dn4
+4. https://dev.to/mpalhutchinson/week-9-hacktoberfest-pull-request-4-55al
 ---
 ### [ajogseneca](https://github.com/ajogseneca) - Ajo George
 
