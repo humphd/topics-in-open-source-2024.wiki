@@ -580,6 +580,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://github.com/InDieTasten/ASCII-mate/pull/41
 3. https://github.com/bodonovan/wordle_cheat/pull/4
 4. https://github.com/jessesimpson36/yamldifftool/pull/5
+Extra PR 1. https://github.com/TheBaljitSingh/Apna-Blog-Frontend/pull/2
+Extra PR 2. https://github.com/noskofficial/noskofficial.github.io/pull/79
+Extra PR 3. https://github.com/One-Zero-Code/ngx-toastr-message/pull/19
 
 ##### Blog Posts
 1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
