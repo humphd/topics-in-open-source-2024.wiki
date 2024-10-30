@@ -142,3 +142,5 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan | [Tips on Improving an Open Source Project](https://dev.to/peterdanwan/tips-on-improving-an-open-source-project-2peg) | [041c920](https://github.com/peterdanwan/gimme_readme/commit/041c920d962dba6b1edaeab84b21e928b2250524) |
 | Cleo Buenaventura | TBD | [108e38d](https://github.com/cleobnvntra/genereadme/commit/108e38dc407bb828c64d8da50c32f32a553c9766)
 | Bregwin Jogi | [How to Add Prettier and ESLint to your project](https://dev.to/bregwin/how-to-use-eslint-and-prettier-together-for-your-nodejs-project-k4g) | [de4d196](https://github.com/brokoli777/RefactorCode/commit/de4d1963e745d81b3a7b44746eb20e09cf973911)
+| Anh Chien Vu | [Beyond Spellcheck: How Static Analysis Tools Enhance Collaboration in Coding](https://dev.to/anhchienvu/beyond-spellcheck-how-static-analysis-tools-enhance-collaboration-in-coding-2fa9) | [92aea9c
+](https://github.com/AnhChienVu/VShell/commit/92aea9c9bae58e2ad489d56cee51084eafe5e35f)
