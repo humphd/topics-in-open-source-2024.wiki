@@ -139,4 +139,5 @@ When you have completed all the requirements above, please add your details to t
 | Nonthachai Plodthong | [Linting & Formatting](https://dev.to/fadingna/streamlining-python-development-integrating-black-and-flake8-with-vscode-and-pre-commit-hooks-57jj) | [96e1386](https://github.com/fadingNA/chat-completion-api/commit/96e1386ff88f609daf03a07eb97f2c802c7f8e34) |
 |Aryan Khurana|<https://aryank1511.hashnode.dev/integrating-static-analysis-for-cleaner-code>|[825b4bc](https://github.com/AryanK1511/github-echo/commit/825b4bc1dcf1e229d90f1a415f5a1a5e22ec8c1e)|
 |Henrique Sagara | [Setting Up Tools for Code Quality](https://dev.to/htsagara/setting-up-tools-for-code-quality-50fj) | [bcec7f5](https://github.com/HTSagara/readme_genie/commit/bcec7f5a13dfeeb2ad918e1857dd50bdf7822bf1) |
+| Peter Wan | [Tips on Improving an Open Source Project](https://dev.to/peterdanwan/tips-on-improving-an-open-source-project-2peg) | [041c920](https://github.com/peterdanwan/gimme_readme/commit/041c920d962dba6b1edaeab84b21e928b2250524) |
 
