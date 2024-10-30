@@ -572,14 +572,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 1. https://github.com/computerclubkec/computerclubkec.github.io/issues/59
 2. https://github.com/InDieTasten/ASCII-mate/issues/35
 3. https://github.com/bodonovan/wordle_cheat/issues/3
-4. https://github.com/noskofficial/noskofficial.github.io/issues/77
+4. https://github.com/jessesimpson36/yamldifftool/issues/1
 
 ##### Pull Requests
 
 1. https://github.com/computerclubkec/computerclubkec.github.io/pull/61
 2. https://github.com/InDieTasten/ASCII-mate/pull/41
 3. https://github.com/bodonovan/wordle_cheat/pull/4
-4. https://github.com/noskofficial/noskofficial.github.io/pull/79
+4. https://github.com/jessesimpson36/yamldifftool/pull/5
 
 ##### Blog Posts
 1. https://dev.to/mpalhutchinson/week-5-hacktoberfest-pull-request-1-5h64
