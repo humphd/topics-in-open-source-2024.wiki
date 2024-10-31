@@ -346,6 +346,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-24-32ja
 3. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-34-44f
 4. https://dev.to/peterdanwan/devlog-hacktoberfest-2024-44-k2m
+5. https://dev.to/peterdanwan/hacktoberfest-2024-a-retrospective-3a7c
 
 ---
 
