@@ -653,21 +653,21 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 ##### Issues
 
 1. [Issue 1](https://github.com/mlscgescoe/eventGuru/issues/1)
-2. [Issue 2]
+2. [Issue 2](https://github.com/sumanth-0/100LinesOfPythonCode/issues/105#event-14898113117)
 3. [Issue 3](https://github.com/OpenElements/open-elements-website/issues/110)
 4. [Issue 4]
 
 ##### Pull Requests
 
 1. [Pull Request 1](https://github.com/mlscgescoe/eventGuru/pull/5)
-2. [Pull Request 2]
+2. [Pull Request 2](https://github.com/sumanth-0/100LinesOfPythonCode/pull/247)
 3. [Pull Request 3](https://github.com/OpenElements/open-elements-website/pull/123#event-14950823090)
 4. [Pull Request 4]
 
 ##### Blog Posts
 
 1. [Blog 1](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
-2. [Blog 2]
+2. [Blog 2](https://dev.to/msaluja/a-fun-take-on-enhancing-the-meal-selector-cli-tool-491j)
 3. [Blog 3](https://dev.to/msaluja/fixing-rounded-borders-for-blog-previews-a-journey-through-css-and-html-f53)
 4. [Blog 4]
 
