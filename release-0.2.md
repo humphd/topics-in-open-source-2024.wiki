@@ -778,14 +778,14 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 - https://github.com/tldr-pages/tldr/issues/14000
 - https://github.com/denoland/deno/issues/24236
 - https://github.com/cieslarmichal/faker-cxx/issues/898
-- https://github.com/example4/issues/4
+- https://github.com/0xflotus/valid-gtin/issues/109
 
 ##### Pull Requests
 
 - https://github.com/tldr-pages/tldr/pull/14262
 - https://github.com/denoland/deno/pull/26534
 - https://github.com/cieslarmichal/faker-cxx/pull/970
-- https://github.com/example4/pull/4
+- https://github.com/0xflotus/valid-gtin/pull/113
 
 ##### Blog Posts
 
