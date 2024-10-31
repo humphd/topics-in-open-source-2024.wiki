@@ -637,9 +637,9 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 1. [Pull Request-1](https://github.com/freeCodeCamp/Developer_Quiz_Site/pull/1140)
 2. [Pull Request-2](https://github.com/tjtanjin/react-chatbotify/pull/179)
 3. [Pull Request-3](https://github.com/sumanth-0/100LinesOfPythonCode/pull/18)
-4.1 [Pull Request-4.1](https://github.com/aayushai/TranspilerX/pull/50)
-4.2 [Pull Request-4.2](https://github.com/aayushai/TranspilerX/pull/51)
-4.3 [Pull Request-4.3](https://github.com/aayushai/TranspilerX/pull/52)
+4.1. [Pull Request-4.1](https://github.com/aayushai/TranspilerX/pull/50)
+4.2. [Pull Request-4.2](https://github.com/aayushai/TranspilerX/pull/51)
+4.3. [Pull Request-4.3](https://github.com/aayushai/TranspilerX/pull/52)
 
 ##### Blog Posts
 
@@ -665,7 +665,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 1. [Pull Request 1](https://github.com/mlscgescoe/eventGuru/pull/5)
 2. [Pull Request 2](https://github.com/sumanth-0/100LinesOfPythonCode/pull/247)
 3. [Pull Request 3](https://github.com/OpenElements/open-elements-website/pull/123#event-14950823090)
-4. [Pull Request 4]
+4. [Pull Request 4](https://github.com/tjtanjin/react-chatbotify/pull/256)
 
 ##### Blog Posts
 
