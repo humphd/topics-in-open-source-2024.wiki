@@ -658,7 +658,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 1. [Issue 1](https://github.com/mlscgescoe/eventGuru/issues/1)
 2. [Issue 2](https://github.com/sumanth-0/100LinesOfPythonCode/issues/105#event-14898113117)
 3. [Issue 3](https://github.com/OpenElements/open-elements-website/issues/110)
-4. [Issue 4]
+4. [Issue 4](https://github.com/tjtanjin/react-chatbotify/issues/223)
 
 ##### Pull Requests
 
@@ -672,7 +672,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 1. [Blog 1](https://dev.to/msaluja/my-hacktoberfest-2024-contribution-enhancing-documentation-for-eventguru-1l2a)
 2. [Blog 2](https://dev.to/msaluja/a-fun-take-on-enhancing-the-meal-selector-cli-tool-491j)
 3. [Blog 3](https://dev.to/msaluja/fixing-rounded-borders-for-blog-previews-a-journey-through-css-and-html-f53)
-4. [Blog 4]
+4. [Blog 4](https://dev.to/msaluja/hacktoberfest-adventure-with-react-chatbotify-from-shifted-issues-to-success-19g8)
 
 --- 
 #### [vinhyan](https://github.com/vinhyan) - Vinh Nhan
