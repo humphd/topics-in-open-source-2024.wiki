@@ -823,3 +823,28 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 - https://dev.to/inderpreet/adding-a-signup-feature-in-login-page-issue-96-1ep9
 - https://dev.to/inderpreet/fixing-the-get-started-link-in-event-blend-frontend-24fb
 ---
+
+#### [mull028](https://github.com/mulla028) - Amir Mullagaliev
+
+##### Issues
+
+- https://github.com/aspl-lang/aspl/issues/3
+- TBA
+- TBA
+- TBA
+
+##### Pull Requests
+
+- https://github.com/aspl-lang/aspl/pull/4
+- TBA
+- TBA
+- TBA
+
+##### Blog Posts
+
+- https://dev.to/amullagaliev/first-hacktoberfest-experience-n7p
+- TBA
+- TBA
+- TBA
+- TBA
+
