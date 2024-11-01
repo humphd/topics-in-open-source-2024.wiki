@@ -870,9 +870,9 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 
 - https://dev.to/amullagaliev/first-hacktoberfest-experience-n7p
 - https://dev.to/amullagaliev/hard-times-2e5a
-- TBA
-- TBA
-- TBA
+- https://dev.to/amullagaliev/take-smaller-tasks-ibb
+- https://dev.to/amullagaliev/last-contribution-for-hacktoberfest-162
+- 
 --- 
 #### [KrinsKumar](https://github.com/KrinsKumar) - Krinskumar Vaghasia
 
