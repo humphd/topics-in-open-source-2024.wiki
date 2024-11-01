@@ -146,4 +146,4 @@ When you have completed all the requirements above, please add your details to t
 | Lily Huang | [Static Analysis](https://vriskaserket2.wordpress.com/2024/10/30/static-analysis/)| [79742fa](https://github.com/lilyhuang-github/rat-assistant/commit/79742fa69f90ba306a9c7eb979d0ba87f4665b73)
 | Arina Kolodeznikova | [Adding Static Analysis Tools to Maintain the Code Quality](https://dev.to/arilloid/adding-static-analysis-tools-to-maintain-the-code-quality-2pb0) | [116fe13](https://github.com/arilloid/addcom/commit/116fe137fb91ffe8a8c4bd586aace10008ff4a70)
 | Hyunjin Shin | [Lab 06 Blog Post](https://dev.to/jinger-ale/osd600-lab06-39p8)| [f755199](https://github.com/gitdevjin/code-mage/commit/f755199ccbedd687f8e46977d1f3dc8c016e0f8d)
-| Harshil Patel | TBD | [f97df5b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/f97df5b5b4f390a1ddca3e2ea399669fc5cca0df)
+| Harshil Patel | [Blog](https://dev.to/harshil_patel/automating-code-quality-a-guide-to-setting-up-formatters-linters-and-pre-commit-hooks-in-python-projects-331o) | [f97df5b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/f97df5b5b4f390a1ddca3e2ea399669fc5cca0df)
