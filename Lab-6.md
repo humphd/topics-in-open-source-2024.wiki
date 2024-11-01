@@ -147,5 +147,4 @@ When you have completed all the requirements above, please add your details to t
 | Arina Kolodeznikova | [Adding Static Analysis Tools to Maintain the Code Quality](https://dev.to/arilloid/adding-static-analysis-tools-to-maintain-the-code-quality-2pb0) | [116fe13](https://github.com/arilloid/addcom/commit/116fe137fb91ffe8a8c4bd586aace10008ff4a70)
 | Hyunjin Shin | [Lab 06 Blog Post](https://dev.to/jinger-ale/osd600-lab06-39p8)| [f755199](https://github.com/gitdevjin/code-mage/commit/f755199ccbedd687f8e46977d1f3dc8c016e0f8d)
 | Harshil Patel | [Blog](https://dev.to/harshil_patel/automating-code-quality-a-guide-to-setting-up-formatters-linters-and-pre-commit-hooks-in-python-projects-331o) | [f97df5b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/f97df5b5b4f390a1ddca3e2ea399669fc5cca0df)
-| Kannav Sethi | [Blog](https://dev.to/kannav02/local-dev-environment-and-static-code-analysis-1pda) | [882e8d0
-](https://github.com/Kannav02/DialectMorph/commit/882e8d0a5a6c958bb839df3cbbec57a567a63abf)
+| Kannav Sethi | [Blog](https://dev.to/kannav02/local-dev-environment-and-static-code-analysis-1pda) | [882e8d0](https://github.com/Kannav02/DialectMorph/commit/882e8d0a5a6c958bb839df3cbbec57a567a63abf)
