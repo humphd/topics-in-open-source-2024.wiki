@@ -804,9 +804,9 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 
 - https://dev.to/mayankpareek/my-first-hacktoberfest-pull-request-3m2
 - https://dev.to/mayankpareek/my-contribution-to-deno-20-48mg
-- https://student.blog.com/hacktoberfest-week-three
-- https://student.blog.com/hacktoberfest-week-four
-- https://student.blog.com/hacktoberfest-recap
+- https://dev.to/mayankpareek/my-third-hacktoberfest-pr-adding-locale-support-to-faker-c-3p7c
+- https://dev.to/mayankpareek/adding-workflow-filters-to-valid-gtin-48bl
+- [Hacktoberfest-Recap](https://dev.to/mayankpareek/my-hacktoberfest-2024-experience-54fp)
 
 ---
 
