@@ -148,4 +148,5 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjin Shin | [Lab 06 Blog Post](https://dev.to/jinger-ale/osd600-lab06-39p8)| [f755199](https://github.com/gitdevjin/code-mage/commit/f755199ccbedd687f8e46977d1f3dc8c016e0f8d)
 | Harshil Patel | [Blog](https://dev.to/harshil_patel/automating-code-quality-a-guide-to-setting-up-formatters-linters-and-pre-commit-hooks-in-python-projects-331o) | [f97df5b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/f97df5b5b4f390a1ddca3e2ea399669fc5cca0df)
 | Kannav Sethi | [Blog](https://dev.to/kannav02/local-dev-environment-and-static-code-analysis-1pda) | [882e8d0](https://github.com/Kannav02/DialectMorph/commit/882e8d0a5a6c958bb839df3cbbec57a567a63abf)
-| Uday Rana | [Using Oxlint for My Node.js Project](https://dev.to/udayrana/using-oxlint-for-my-nodejs-project-45a) | [0ea10f7](https://github.com/uday-rana/codeshift/commit/0ea10f7b7ac9f99f439f81e9f854a2d511935866)
+| Uday Rana | [Using Oxlint for My Node.js Project](https://dev.to/udayrana/using-oxlint-for-my-nodejs-project-45a) | [0ea10f7](https://github.com/uday-rana/codeshift/commit/0ea10f7b7ac9f99f439f81e9f854a2d511935866) 
+| Adam Davis | [Formatting and Linting](https://dev.to/add00_3/formatting-and-linting-472b) | [54b7209](https://github.com/Add00/DocBot/commit/54b7209a71930d933dbbe8fa7e2cabdf10e1c36e) |
