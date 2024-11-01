@@ -851,21 +851,21 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 ##### Issues
 
 - https://github.com/aspl-lang/aspl/issues/3
-- TBA
-- TBA
-- TBA
+- https://github.com/JabRef/jabref/issues/11997#issuecomment-2426291302
+- https://github.com/py-pdf/pdfly/issues/63
+- https://github.com/py-pdf/pdfly/issues/64
 
 ##### Pull Requests
 
 - https://github.com/aspl-lang/aspl/pull/4
-- TBA
-- TBA
-- TBA
+- https://github.com/JabRef/jabref/pull/12022
+- https://github.com/py-pdf/pdfly/pull/65
+- https://github.com/py-pdf/pdfly/pull/67
 
 ##### Blog Posts
 
 - https://dev.to/amullagaliev/first-hacktoberfest-experience-n7p
-- TBA
+- https://dev.to/amullagaliev/hard-times-2e5a
 - TBA
 - TBA
 - TBA
