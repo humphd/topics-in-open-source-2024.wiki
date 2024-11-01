@@ -473,7 +473,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/LakshmiSowmya04/GradLink/issues/8
-- https://github.com/tarasglek/chatcraft.org/issues/176
 - https://github.com/monyasau/PolyShare/issues/3
 - https://github.com/jaiyankargupta/GitExplorer/issues/2
 - https://github.com/zero-to-mastery/ZTM-Quest/issues/3
@@ -482,7 +481,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Pull Requests
 
 - https://github.com/LakshmiSowmya04/GradLink/pull/35
-- https://github.com/tarasglek/chatcraft.org/pull/695
 - https://github.com/monyasau/PolyShare/pull/4
 - https://github.com/jaiyankargupta/GitExplorer/pull/19
 - https://github.com/zero-to-mastery/ZTM-Quest/pull/89
