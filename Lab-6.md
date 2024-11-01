@@ -144,6 +144,6 @@ When you have completed all the requirements above, please add your details to t
 | Bregwin Jogi | [How to Add Prettier and ESLint to your project](https://dev.to/bregwin/how-to-use-eslint-and-prettier-together-for-your-nodejs-project-k4g) | [de4d196](https://github.com/brokoli777/RefactorCode/commit/de4d1963e745d81b3a7b44746eb20e09cf973911)
 | Anh Chien Vu | [Beyond Spellcheck: How Static Analysis Tools Enhance Collaboration in Coding](https://dev.to/anhchienvu/beyond-spellcheck-how-static-analysis-tools-enhance-collaboration-in-coding-2fa9) | [92aea9c](https://github.com/AnhChienVu/VShell/commit/92aea9c9bae58e2ad489d56cee51084eafe5e35f)
 | Lily Huang | [Static Analysis](https://vriskaserket2.wordpress.com/2024/10/30/static-analysis/)| [79742fa](https://github.com/lilyhuang-github/rat-assistant/commit/79742fa69f90ba306a9c7eb979d0ba87f4665b73)
-| Arina Kolodeznikova | TBD | [116fe13](https://github.com/arilloid/addcom/commit/116fe137fb91ffe8a8c4bd586aace10008ff4a70)
+| Arina Kolodeznikova | [Adding Static Analysis Tools to Maintain the Code Quality](https://dev.to/arilloid/adding-static-analysis-tools-to-maintain-the-code-quality-2pb0) | [116fe13](https://github.com/arilloid/addcom/commit/116fe137fb91ffe8a8c4bd586aace10008ff4a70)
 | Hyunjin Shin | [Lab 06 Blog Post](https://dev.to/jinger-ale/osd600-lab06-39p8)| [f755199](https://github.com/gitdevjin/code-mage/commit/f755199ccbedd687f8e46977d1f3dc8c016e0f8d)
 | Harshil Patel | TBD | [f97df5b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/f97df5b5b4f390a1ddca3e2ea399669fc5cca0df)
