@@ -531,6 +531,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/admiralorbiter/EngageKC/pull/16
 - https://github.com/narasimha-1511/travel-planner-app/pull/2
 - https://github.com/onlook-dev/onlook/pull/572
+- https://github.com/codethesaurus/codethesaur.us/pull/762#issue-2627255281
 
 ##### Blog Posts
 - https://dev.to/cduarte3/release-02-hacktoberfest-week-1-2pnp
