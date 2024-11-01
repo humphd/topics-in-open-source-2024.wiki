@@ -373,6 +373,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - [First Contribution](https://dev.to/udayrana/first-contribution-4n9l)
 - [Finally Contributing Actual Code to Open Source](https://dev.to/udayrana/finally-contributing-actual-code-to-open-source-ldb)
 - [Jumping Into The Deep End](https://dev.to/udayrana/jumping-into-the-deep-end-4j1m)
+- [Dipping Into a Java Project](https://dev.to/udayrana/dipping-into-a-java-project-3jop)
 
 ---
 
