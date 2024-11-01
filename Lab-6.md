@@ -150,3 +150,4 @@ When you have completed all the requirements above, please add your details to t
 | Kannav Sethi | [Blog](https://dev.to/kannav02/local-dev-environment-and-static-code-analysis-1pda) | [882e8d0](https://github.com/Kannav02/DialectMorph/commit/882e8d0a5a6c958bb839df3cbbec57a567a63abf)
 | Uday Rana | [Using Oxlint for My Node.js Project](https://dev.to/udayrana/using-oxlint-for-my-nodejs-project-45a) | [0ea10f7](https://github.com/uday-rana/codeshift/commit/0ea10f7b7ac9f99f439f81e9f854a2d511935866) 
 | Adam Davis | [Formatting and Linting](https://dev.to/add00_3/formatting-and-linting-472b) | [54b7209](https://github.com/Add00/DocBot/commit/54b7209a71930d933dbbe8fa7e2cabdf10e1c36e) |
+| Vinh Nhan | TBD | [84a2001](https://github.com/vinhyan/barrierless/commit/84a20014c01d7470a1de37e8397211ee441aee8d) |
