@@ -639,29 +639,31 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 
 * [Issue-1](https://github.com/freeCodeCamp/Developer_Quiz_Site/issues/1135)
 * [Issue-2](https://github.com/tjtanjin/react-chatbotify/issues/145)
-* [Issue-3](https://github.com/sumanth-0/100LinesOfPythonCode/issues/13)
-* [Issue-4](https://github.com/aayushai/TranspilerX/issues/19)
+* [Issue-3](https://github.com/EzazAA/terminal-cricket/issues/1)
+* [Issue-4](https://github.com/sumanth-0/100LinesOfPythonCode/issues/13)
+* [Issue-5](https://github.com/aayushai/TranspilerX/issues/19)
 
 
 ##### Pull Requests
 
 1. [Pull Request-1](https://github.com/freeCodeCamp/Developer_Quiz_Site/pull/1140)
 2. [Pull Request-2](https://github.com/tjtanjin/react-chatbotify/pull/179)
-3. [Pull Request-3](https://github.com/sumanth-0/100LinesOfPythonCode/pull/18)
-4.1. [Pull Request-4.1](https://github.com/aayushai/TranspilerX/pull/50)
-4.2. [Pull Request-4.2](https://github.com/aayushai/TranspilerX/pull/51)
-4.3. [Pull Request-4.3](https://github.com/aayushai/TranspilerX/pull/52)
+3. [Pull Request-3](https://github.com/EzazAA/terminal-cricket/pull/2)
+4. [Pull Request-4](https://github.com/sumanth-0/100LinesOfPythonCode/pull/18)
+5. [Pull Request-5.1](https://github.com/aayushai/TranspilerX/pull/50)
+6. [Pull Request-5.2](https://github.com/aayushai/TranspilerX/pull/51)
+7. [Pull Request-5.3](https://github.com/aayushai/TranspilerX/pull/52)
 
 ##### Blog Posts
 
 1. [Blog Post-1](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
 2. [Blog Post-2](https://dev.to/tasbi03/my-second-hacktoberfest-adventure-testing-with-jest-for-the-first-time-1ban)
-3. [Blog Post-3](https://dev.to/tasbi03/hacktoberfest-adventure-adding-weather-magic-to-100linesofpythoncode-2m0f)
-4. [Blog Post-4](https://dev.to/tasbi03/my-hacktoberfest-adventure-wrestling-with-javascript-and-the-elusive-green-light-l3n)
-
+3. [Blog Post-3]https://dev.to/tasbi03/my-hacktoberfest-journey-redeeming-myself-and-waiting-for-the-green-light-k75)
+4. [Blog Post-4](https://dev.to/tasbi03/hacktoberfest-adventure-adding-weather-magic-to-100linesofpythoncode-2m0f)
+5. [Blog Post-5](https://dev.to/tasbi03/my-hacktoberfest-adventure-wrestling-with-javascript-and-the-elusive-green-light-l3n)
+6. [final Blog Post](https://dev.to/tasbi03/my-hacktoberfest-2024-journey-a-month-of-code-growth-and-unforgettable-lessons-2n8e)
 
 ---
-
 #### [MadhurSaluja](https://github.com/MadhurSaluja) - Madhur Saluja
 
 ##### Issues
