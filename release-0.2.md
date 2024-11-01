@@ -869,4 +869,29 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 - TBA
 - TBA
 - TBA
+--- 
+#### [KrinsKumar](https://github.com/KrinsKumar) - Krinskumar Vaghasia
 
+##### Issues
+
+- https://github.com/dmotts/yt-to-cloud-uploader/issues/43
+- https://github.com/dscnsec/Stake-frontend-clone/issues/7
+- https://github.com/TejasNasre/nexmeet/issues/217
+- https://github.com/u-ways/logging-http-client/issues/11
+
+##### Pull Requests
+
+- https://github.com/dmotts/yt-to-cloud-uploader/pull/53
+- https://github.com/dscnsec/Stake-frontend-clone/pull/8
+- https://github.com/TejasNasre/nexmeet/pull/234
+- https://github.com/u-ways/logging-http-client/pull/21
+
+##### Blog Posts
+
+- https://dev.to/krinskumar/hacktoberfest-my-first-pr-47gk
+- https://dev.to/krinskumar/second-contributions-for-hacktoberfest-56j6
+- https://dev.to/krinskumar/iiird-merge-in-hacktoberfest-f15
+- https://dev.to/krinskumar/4th-and-final-hacktoberfest-4cpk
+- https://dev.to/krinskumar/hacktoberfest-completed-i7o
+
+---
