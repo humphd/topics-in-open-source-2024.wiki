@@ -308,6 +308,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/bregwin/contributing-to-other-open-source-projects-week-2-p94
 3. https://dev.to/bregwin/contributing-to-open-source-projects-3-dij
 4. https://dev.to/bregwin/from-regex-to-ruff-lessons-learned-in-contributing-to-magika-2be6
+5. https://dev.to/bregwin/a-brief-recap-of-what-i-did-this-month-40e1
 
 ---
 
