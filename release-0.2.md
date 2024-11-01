@@ -556,6 +556,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 - https://dev.to/add00_3/hackoberfest-part-1-1b8j
+- https://dev.to/add00_3/hackoberfest-part-2-3mbc
+- https://dev.to/add00_3/hackoberfest-part-3-3id2
+- https://dev.to/add00_3/hackoberfest-part-4-2gh1
 
 ---
 ### [aldrin312](https://github.com/aldrin312) - Aldrin Fernandez
