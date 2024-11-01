@@ -658,7 +658,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 
 1. [Blog Post-1](https://dev.to/tasbi03/my-hacktoberfest-adventure-contributing-to-freecodecamps-developer-quiz-site-2086)
 2. [Blog Post-2](https://dev.to/tasbi03/my-second-hacktoberfest-adventure-testing-with-jest-for-the-first-time-1ban)
-3. [Blog Post-3]https://dev.to/tasbi03/my-hacktoberfest-journey-redeeming-myself-and-waiting-for-the-green-light-k75)
+3. [Blog Post-3](https://dev.to/tasbi03/my-hacktoberfest-journey-redeeming-myself-and-waiting-for-the-green-light-k75)
 4. [Blog Post-4](https://dev.to/tasbi03/hacktoberfest-adventure-adding-weather-magic-to-100linesofpythoncode-2m0f)
 5. [Blog Post-5](https://dev.to/tasbi03/my-hacktoberfest-adventure-wrestling-with-javascript-and-the-elusive-green-light-l3n)
 6. [final Blog Post](https://dev.to/tasbi03/my-hacktoberfest-2024-journey-a-month-of-code-growth-and-unforgettable-lessons-2n8e)
