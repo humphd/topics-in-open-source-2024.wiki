@@ -545,9 +545,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/admiralorbiter/EngageKC/issues/18
+- https://github.com/codethesaurus/codethesaur.us/issues/739
+- https://github.com/litecanvas/game-engine/issues/8
+- https://github.com/litecanvas/game-engine/issues/9
 
 ##### Pull Requests
 - https://github.com/admiralorbiter/EngageKC/pull/17
+- https://github.com/codethesaurus/codethesaur.us/pull/761
+- https://github.com/litecanvas/game-engine/pull/81
+- https://github.com/litecanvas/game-engine/pull/84
 
 ##### Blog Posts
 - https://dev.to/add00_3/hackoberfest-part-1-1b8j
