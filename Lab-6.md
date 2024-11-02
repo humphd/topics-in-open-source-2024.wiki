@@ -152,7 +152,7 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | [Formatting and Linting](https://dev.to/add00_3/formatting-and-linting-472b) | [54b7209](https://github.com/Add00/DocBot/commit/54b7209a71930d933dbbe8fa7e2cabdf10e1c36e) |
 | Vinh Nhan | [Blog](https://dev.to/vinhyan/adding-static-analysis-tools-to-the-barrierless-project-3837) | [84a2001](https://github.com/vinhyan/barrierless/commit/84a20014c01d7470a1de37e8397211ee441aee8d) |
 | Liam Hutchinson | [Blog](https://dev.to/mpalhutchinson/week-9-lab-6-static-analysis-tooling-5e6i) | [ef5d32a](https://github.com/mpa-LHutchinson/Auto-README/commit/ef5d32a81d72767ac887c0cbedeaa2d6a090718b) |
-| Rong Chen | TBD | [4316b6e](https://github.com/Elisassa/Code-Formatter-Advisor/commit/4316b6e62b5179900fd4288d9546546a0e7db657) |
+| Rong Chen | [Blog](https://dev.to/elisassa/-enhancing-code-quality-adding-formatters-and-linters-to-code-formatter-advisor-4g49) | [4316b6e](https://github.com/Elisassa/Code-Formatter-Advisor/commit/4316b6e62b5179900fd4288d9546546a0e7db657) |
 | Amir Mullagaliev| [Blog](https://dev.to/amullagaliev/contribution-instructions-formate-code-and-linting-1m86) | [bf819af](https://github.com/mulla028/PolyglotCode/commit/bf819af162ca3ab7335288b12e5d0a88321622d1) |
 | Aldrin Fernandez | [Adding Code Formatter and Linter Tools to my code](https://dev.to/aldrin312/adding-code-formatter-and-linter-tools-to-my-code-e9g) | [e3e213a](https://github.com/aldrin312/AutoCommentingTool/commit/e3e213aa398d8fd9821f25f2ed85cb5d068c095e) |
 | Ajo George | [BLOG](https://dev.to/ajogseneca/lab-6-adding-static-analysis-tool-to-docbot-1856) | [4af80b6](https://github.com/ajogseneca/DocBot/commit/4af80b6b9cfb8b121a1478c66db17498a90beece) |
