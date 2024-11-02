@@ -454,6 +454,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/domferr/tilingshell/issues/122
 - https://github.com/mattermost/mattermost/issues/28408
+- https://github.com/distrochooser/distrochooser/issues/318
 
 ##### Pull Requests
 
