@@ -152,3 +152,4 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | [Formatting and Linting](https://dev.to/add00_3/formatting-and-linting-472b) | [54b7209](https://github.com/Add00/DocBot/commit/54b7209a71930d933dbbe8fa7e2cabdf10e1c36e) |
 | Vinh Nhan | [Blog](https://dev.to/vinhyan/adding-static-analysis-tools-to-the-barrierless-project-3837) | [84a2001](https://github.com/vinhyan/barrierless/commit/84a20014c01d7470a1de37e8397211ee441aee8d) |
 | Liam Hutchinson | TBD | [ef5d32a](https://github.com/mpa-LHutchinson/Auto-README/commit/ef5d32a81d72767ac887c0cbedeaa2d6a090718b) |
+| Rong Chen | TBD | [4316b6e](https://github.com/Elisassa/Code-Formatter-Advisor/commit/4316b6e62b5179900fd4288d9546546a0e7db657) |
