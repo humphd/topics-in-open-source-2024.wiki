@@ -157,3 +157,4 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | [Adding Code Formatter and Linter Tools to my code](https://dev.to/aldrin312/adding-code-formatter-and-linter-tools-to-my-code-e9g) | [e3e213a](https://github.com/aldrin312/AutoCommentingTool/commit/e3e213aa398d8fd9821f25f2ed85cb5d068c095e) |
 | Ajo George | [BLOG](https://dev.to/ajogseneca/lab-6-adding-static-analysis-tool-to-docbot-1856) | [4af80b6](https://github.com/ajogseneca/DocBot/commit/4af80b6b9cfb8b121a1478c66db17498a90beece) |
 | Christian Duarte | [Blog](https://dev.to/cduarte3/lab-6-formatting-and-linting-23pb) | [460c938](https://github.com/cduarte3/f2read/commit/460c938a7f00bd3d1e1d3b5d5411a24ce5120818) |
+| Mayank Kumar | [Blog](https://dev.to/mayankpareek/aligning-contributions-for-dev-mate-cli-599e) | [c82691f](https://github.com/mayank-Pareek/dev-mate-cli/commit/c82691f958a3bd2aa47ba20d7736aba3c3a10739)
