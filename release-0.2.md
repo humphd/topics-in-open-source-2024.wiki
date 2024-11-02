@@ -469,6 +469,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/theoforger/hacktoberfest-week-2-72k
 - https://dev.to/theoforger/hacktoberfest-week-3-4ild
 - https://dev.to/theoforger/hacktoberfest-week-4-4bo1
+- https://dev.to/theoforger/hacktoberfest-racap-8cc
 
 ---
 #### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
