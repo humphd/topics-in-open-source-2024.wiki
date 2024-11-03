@@ -255,6 +255,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 2. https://dev.to/cleobnvntra/hacktoberfest-2024-part-2-1ldj
 3. https://dev.to/cleobnvntra/hacktoberfest-2024-part-3-2jlo
 4. https://dev.to/cleobnvntra/hacktoberfest-2024-part-4-887
+5. https://dev.to/cleobnvntra/reflecting-on-hacktoberfest-2024-43k4
 ---
 
 #### [fadingNA](https://github.com/fadingNA) - Nonthachai Plodthong
