@@ -859,6 +859,7 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 - https://dev.to/inderpreet/fixing-the-get-started-link-in-event-blend-frontend-24fb
 - https://dev.to/inder4code/my-first-open-source-contribution-microsoft-542c
 - https://dev.to/inder4code/open-source-working-on-task-migration-for-nested-checkboxes-1b11
+- https://dev.to/inder4code/final-blog-my-hacktoberfest-journey-four-prs-countless-lessons-44cl
 ---
 
 #### [mull028](https://github.com/mulla028) - Amir Mullagaliev
