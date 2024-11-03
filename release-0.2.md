@@ -843,16 +843,19 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 
 - https://github.com/AdityaSinha2305/ForkTheCaptcha/issues/96
 - https://github.com/harshmangalam/event-blend-frontend/issues/112
+- https://github.com/microsoft/torchgeo/issues/2364
 
 ##### Pull Requests
 
 - https://github.com/AdityaSinha2305/ForkTheCaptcha/pull/100
 - https://github.com/harshmangalam/event-blend-frontend/pull/115
+- https://github.com/microsoft/torchgeo/pull/2376
 
 ##### Blog Posts
 
 - https://dev.to/inderpreet/adding-a-signup-feature-in-login-page-issue-96-1ep9
 - https://dev.to/inderpreet/fixing-the-get-started-link-in-event-blend-frontend-24fb
+- https://dev.to/inder4code/my-first-open-source-contribution-microsoft-542c
 ---
 
 #### [mull028](https://github.com/mulla028) - Amir Mullagaliev
