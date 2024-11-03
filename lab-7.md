@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
+| Majd Al Mnayer   | [Testing & Mocking With Jest!](https://dev.to/majd_almnayer_2101/testing-mocking-with-jest-5ok) | [cebe42c](https://github.com/Mounayer/OptimizeIt/commit/cebe42c7799844c740d131456d709ce90d238312)|
