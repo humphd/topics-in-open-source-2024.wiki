@@ -13,5 +13,5 @@ NOTE: source code from this week's lectures is available at https://github.com/h
 ## TODO
 
 * Watch the Video lectures
-* Complete [[Lab 8|lab-8]]
+* Complete [[Lab 7|lab-7]]
 * Work on [[Release 0.3|release-0.3]]
