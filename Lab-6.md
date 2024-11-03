@@ -160,4 +160,4 @@ When you have completed all the requirements above, please add your details to t
 | Mayank Kumar | [Blog](https://dev.to/mayankpareek/aligning-contributions-for-dev-mate-cli-599e) | [c82691f](https://github.com/mayank-Pareek/dev-mate-cli/commit/c82691f958a3bd2aa47ba20d7736aba3c3a10739)
 | Theo | [(not) Adding A Code Linter, and Why Rust is Awesome](https://dev.to/theoforger/not-adding-a-code-linter-and-why-rust-is-awesome-2mfe) | [707b0c4](https://github.com/theoforger/mastermind/commit/707b0c46b51eaee0c356da06e4cc572228eb2c3d) |
 | Krinskumar Vaghasia | [blog](https://dev.to/krinskumar/osd-lab-4-code-formatter-45gd) | [commit](https://github.com/KrinsKumar/Scrappy/commit/6aecb574eb2557415f27f0cf09dc922c0630ff43) |
-| Madhur Saluja | [blog]() | [commit1](https://github.com/MadhurSaluja/Code-Complexity-Pro/commit/2baa3ee11892e33575175982ac31dc5de72b62f7) |
+| Madhur Saluja | [blog](https://dev.to/msaluja/simplifying-development-with-automation-and-consistency-lab-6-walkthrough-1do1) | [commit1](https://github.com/MadhurSaluja/Code-Complexity-Pro/commit/2baa3ee11892e33575175982ac31dc5de72b62f7) |
