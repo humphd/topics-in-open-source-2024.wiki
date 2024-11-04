@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
 | Majd Al Mnayer   | [Testing & Mocking With Jest!](https://dev.to/majd_almnayer_2101/testing-mocking-with-jest-5ok) | [cebe42c](https://github.com/Mounayer/OptimizeIt/commit/cebe42c7799844c740d131456d709ce90d238312)|
+| Inderpreet Singh Parmar   | [BLOG](https://dev.to/inder4code/deep-dive-into-testing-and-tooling-insights-from-lab-7-58o2) | [e024ecb](https://github.com/InderParmar/Tailor4Job/commit/e024ecb26cd134951a83c7042dd7faf9c41da7c7)|
