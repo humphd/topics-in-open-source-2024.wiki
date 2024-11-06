@@ -139,3 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Inderpreet Singh Parmar   | [BLOG](https://dev.to/inder4code/deep-dive-into-testing-and-tooling-insights-from-lab-7-58o2) | [e024ecb](https://github.com/InderParmar/Tailor4Job/commit/e024ecb26cd134951a83c7042dd7faf9c41da7c7)|
 | Nonthachai Plodthong | [unittesting with ChatMinal](https://dev.to/fadingna/unittesting-chatminal-57fc) | [a92b1ff](https://github.com/fadingNA/chat-completion-api/commit/a92b1fff9a954bdb8f29ca518261ee6625a3d70f) |
 | Harshil Patel | Blog | [95b7f7b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/95b7f7b16b1d0423c4dd7c4e19be5cdd94f81293) |
+| Lily Huang | [Automatic tesitng](https://vriskaserket2.wordpress.com/2024/11/06/automated-tests/)|[7c3647c](https://github.com/lilyhuang-github/rat-assistant/commit/7c3647ca690396380ec71b0799ea86ad75a14f1f)
