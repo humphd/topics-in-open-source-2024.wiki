@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 | Majd Al Mnayer   | [Testing & Mocking With Jest!](https://dev.to/majd_almnayer_2101/testing-mocking-with-jest-5ok) | [cebe42c](https://github.com/Mounayer/OptimizeIt/commit/cebe42c7799844c740d131456d709ce90d238312)|
 | Inderpreet Singh Parmar   | [BLOG](https://dev.to/inder4code/deep-dive-into-testing-and-tooling-insights-from-lab-7-58o2) | [e024ecb](https://github.com/InderParmar/Tailor4Job/commit/e024ecb26cd134951a83c7042dd7faf9c41da7c7)|
 | Nonthachai Plodthong | [unittesting with ChatMinal](https://dev.to/fadingna/unittesting-chatminal-57fc) | [a92b1ff](https://github.com/fadingNA/chat-completion-api/commit/a92b1fff9a954bdb8f29ca518261ee6625a3d70f) |
+| Harshil Patel | Blog | [95b7f7b](https://github.com/hpatel292-seneca/ResumeEnhancer/commit/95b7f7b16b1d0423c4dd7c4e19be5cdd94f81293) |
