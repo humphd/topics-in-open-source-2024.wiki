@@ -60,3 +60,22 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
+
+#### [fadingNA](https://github.com/fadingNA) - Nonthachai Plodthong
+
+##### Issues
+
+* https://github.com/arc53/DocsGPT/issues/1417
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/arc53/DocsGPT/pull/1419
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. In progress
+1. In progress
+
+***
