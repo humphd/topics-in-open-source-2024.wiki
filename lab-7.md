@@ -69,7 +69,7 @@ Document how to do both of these in your `CONTRIBUTING.md` file.
 
 Your LLM app is designed to pass input data and a prompt to an LLM and return or write text files.  For the purposes of writing tests, you should mock the interaction with your LLM.
 
-Mocking an LLM HTTP response is a simple way to make your tests reproducible.  Instead of relying on a third-party response from an real LLM, which can fail for many reasons (e.g., out of credits, rate limited, invalid API key), you will make your tests work with a fake version of the LLM's API.
+Mocking an LLM HTTP response is a simple way to make your tests reproducible.  Instead of relying on a third-party response from a real LLM, which can fail for many reasons (e.g., out of credits, rate limited, invalid API key), you will make your tests work with a fake version of the LLM's API.
 
 The basic process works like this:
 
