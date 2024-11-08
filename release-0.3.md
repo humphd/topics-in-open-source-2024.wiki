@@ -22,7 +22,7 @@ For 0.3 you will work on ***at least two new Pull Requests*** (you can do more):
 
 You are asked to work on larger issues, or a larger number of issues, in an existing open source project.  This can be one of the repos you contributed to during Hacktoberfest, or something that you wanted to do but didn't have time during 0.2.
 
-By "larger" I don't mean "huge" or "so complicated I can't possible hope to finish it."  Instead, I want you to stretch yourself a bit more than you did in 0.2.  That might mean working on a bigger code fix, attempting something in a more complex project, trying to implement a feature, etc.
+By "larger" I don't mean "huge" or "so complicated I can't possibly hope to finish it."  Instead, I want you to stretch yourself a bit more than you did in 0.2.  That might mean working on a bigger code fix, attempting something in a more complex project, trying to implement a feature, etc.
 
 In 0.2 doing a small `README` fix, or one-line change was fine.  In 0.3 you should aim higher.  If you're unsure, ask your professor for help deciding.
 
