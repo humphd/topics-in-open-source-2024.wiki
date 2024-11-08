@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 | Anh Chien Vu | [A starting point into Test-Driven Development](https://dev.to/anhchienvu/testing-vshell-a-starting-point-into-test-driven-development-ila)|[f5ccf6d](https://github.com/AnhChienVu/VShell/commit/f5ccf6d94cc4c185c3c8535a887c15599abfa344)
 | Abdullah Al Mamun Fahim | [Adding Jest To Explainer.js](https://dev.to/aamfahim/adding-jest-to-explainerjs-50f)|[7edc2ab](https://github.com/aamfahim/explainer.js/commit/7edc2ab96133812f01f1a8ff3bfc32c0d9b8441d)
 | Ajo George | [BLOG](https://dev.to/ajogseneca/testing-docbot-with-unittest-4ed4)|[d681735](https://github.com/ajogseneca/DocBot/commit/d681735dbdeeb29d10d220e5bac701aadf2f4db0)
+| Henrique Sagara | [Implementing Unit Testing in ReadmeGenie](https://dev.to/htsagara/implementing-unit-testing-in-readmegenie-1jcj) | [a091c3b](https://github.com/HTSagara/readme_genie/commit/a091c3b52a33134d462d50d1018f2a410bfba279)|
