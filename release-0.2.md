@@ -772,19 +772,19 @@ https://github.com/One-Zero-Code/ngx-toastr-message/pull/19,
 #### Issues 
 - [Writing Test Cases](https://github.com/chaotic-society/theoretica/issues/53)
 - [Adding a new feat](https://github.com/AlgoGenesis/C/issues/1131)
--
+- [Beautification of Modal](https://github.com/priyam-03/Recruitify/issues/41)
 -
 
 #### Pull Requests 
 - [Adding Test cases](https://github.com/chaotic-society/theoretica/pull/88)
 - [Adding a new feat](https://github.com/AlgoGenesis/C/pull/1294)
--
+- [Beautification of Modal](https://github.com/priyam-03/Recruitify/pull/67)
 -
 
 #### Blog Posts
 - [Adding Comprehensive Test Cases for Bitwise Operations in Theoretica](https://dev.to/fahadalikhanca/adding-comprehensive-test-cases-for-bitwise-operations-in-theoretica-1di8)
 - [Implementing the Dancing Links (DLX) Algorithm for Exact Cover in C](https://dev.to/fahadalikhanca/implementing-the-dancing-links-dlx-algorithm-for-exact-cover-in-c-1jnp)
--
+-[Enhancing the Shortlist Modal in Recruitify](https://dev.to/fahadalikhanca/enhancing-the-shortlist-modal-in-recruitify-28a3)
 -
 
 ---
