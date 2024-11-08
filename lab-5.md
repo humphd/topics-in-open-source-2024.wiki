@@ -458,3 +458,4 @@ When you have completed all the requirements above, please add your details to t
 | Vinh Nhan | https://dev.to/vinhyan/refactor-how-i-improve-barrierless-project-1m64 |[6796c](https://github.com/vinhyan/barrierless/commit/6796c20617e823cf399da9527fe5901f133ec892) |
 | Uday Rana | [Refactoring codeshift](https://dev.to/udayrana/refactoring-codeshift-1pfb) | [b72837f](https://github.com/uday-rana/codeshift/commit/b72837fb1f295711520f0d9a5a0815bb17349cd3) |
 | Inderpreet Singh Parmar | [Blog Post: Refactoring and Git Rebase for Tailor4Job](https://dev.to/inderpreet/blog-post-refactoring-and-git-rebase-for-tailor4job-1i19) | [c9ddce9a83f20d993fafd46624a4913b3c9ac997](https://github.com/InderParmar/Tailor4Job/commit/c9ddce9a83f20d993fafd46624a4913b3c9ac997) |
+| Krinskumar | [Blog Post](https://dev.to/krinskumar/git-squash-on-terminal-pe0) | [commit](https://github.com/KrinsKumar/Scrappy/commit/71747d8fad9a18ae038718bae7f9471b3c4bdc21) |
