@@ -147,3 +147,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjin Shin | [Lab 07 Blog Post](https://dev.to/jinger-ale/osd600-lab-07-4l1o) | [e71dcef](https://github.com/gitdevjin/code-mage/commit/e71dcef555b8032d7204bd3fe159165d8a57fa8d)|
 | Adam Davis | [Test Test Test](https://dev.to/add00_3/test-test-test-jp5) | [9ae863a](https://github.com/Add00/DocBot/commit/9ae863a6297e023e9b3ecfba7f547708d69eac3d) |
 | Bregwin Jogi | [Testing Troubles with Jest](https://dev.to/bregwin/testing-troubles-with-jest-and-esm-and-how-to-fix-it-pae) | [a1f2ec1](https://github.com/brokoli777/RefactorCode/commit/a1f2ec18102be86353b54d6fa96798ed8a3feeb8) |
+| Christian Duarte | [Lab 7 - Jest Testing](https://dev.to/cduarte3/lab-7-jest-testing-4072) | [f7457ef](https://github.com/cduarte3/f2read/pull/16/commits/f7457eff5fb35ce00e6c4d6c294f5315bff515e3) |
