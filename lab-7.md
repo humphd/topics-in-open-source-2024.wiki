@@ -151,3 +151,4 @@ When you have completed all the requirements above, please add your details to t
 | Liam Hutchinson | TBD | [8094ed9](https://github.com/mpa-LHutchinson/Auto-README/commit/8094ed9ed863423da90b1557de58844c4e579fe5) |
 | Aldrin Fernandez | [Unit testing and mock responses](https://dev.to/aldrin312/unit-testing-and-llm-mock-tests-17e4) | [46e0ce5](https://github.com/aldrin312/AutoCommentingTool/commit/46e0ce581935e3f5a99698b067b5503f4a053edd) |
 | Mayank Kumar | [Adding Jest](https://dev.to/mayankpareek/adding-jest-to-dev-mate-cli-1l1k) | [13034af](https://github.com/mayank-Pareek/dev-mate-cli/commit/13034afab16dcfb9d4ad864f0061ac4202db121d) |
+| Rong Chen | [Blog](https://dev.to/elisassa/testing-framework-for-code-formatter-advisor-4hpg) | [2c8eba5](https://github.com/Elisassa/Code-Formatter-Advisor/commit/2c8eba573b07b7df3136ff5bf7dc22474efcceab) |
