@@ -153,3 +153,4 @@ When you have completed all the requirements above, please add your details to t
 | Mayank Kumar | [Adding Jest](https://dev.to/mayankpareek/adding-jest-to-dev-mate-cli-1l1k) | [13034af](https://github.com/mayank-Pareek/dev-mate-cli/commit/13034afab16dcfb9d4ad864f0061ac4202db121d) |
 | Rong Chen | [Blog](https://dev.to/elisassa/testing-framework-for-code-formatter-advisor-4hpg) | [2c8eba5](https://github.com/Elisassa/Code-Formatter-Advisor/commit/2c8eba573b07b7df3136ff5bf7dc22474efcceab) |
 | Theo | TBD | [ea80435](https://github.com/theoforger/mastermind/commit/ea8043567ebffc474097759e38d6270df9715bf5) |
+| Krinskumar Vaghasia | [blog](https://dev.to/krinskumar/adding-tests-in-my-first-open-source-project-4586) | [commit](https://github.com/KrinsKumar/Scrappy/commit/8ca4536a465c53319dd2d3df76bd34eaa9c3ba14)
