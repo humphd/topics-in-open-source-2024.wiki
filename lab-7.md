@@ -152,6 +152,6 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | [Unit testing and mock responses](https://dev.to/aldrin312/unit-testing-and-llm-mock-tests-17e4) | [46e0ce5](https://github.com/aldrin312/AutoCommentingTool/commit/46e0ce581935e3f5a99698b067b5503f4a053edd) |
 | Mayank Kumar | [Adding Jest](https://dev.to/mayankpareek/adding-jest-to-dev-mate-cli-1l1k) | [13034af](https://github.com/mayank-Pareek/dev-mate-cli/commit/13034afab16dcfb9d4ad864f0061ac4202db121d) |
 | Rong Chen | [Blog](https://dev.to/elisassa/testing-framework-for-code-formatter-advisor-4hpg) | [2c8eba5](https://github.com/Elisassa/Code-Formatter-Advisor/commit/2c8eba573b07b7df3136ff5bf7dc22474efcceab) |
-| Theo | TBD | [ea80435](https://github.com/theoforger/mastermind/commit/ea8043567ebffc474097759e38d6270df9715bf5) |
+| Theo | [Automated Testing with Rust](https://dev.to/theoforger/automated-testing-with-rust-4o1g) | [ea80435](https://github.com/theoforger/mastermind/commit/ea8043567ebffc474097759e38d6270df9715bf5) |
 | Krinskumar Vaghasia | [blog](https://dev.to/krinskumar/adding-tests-in-my-first-open-source-project-4586) | [commit](https://github.com/KrinsKumar/Scrappy/commit/8ca4536a465c53319dd2d3df76bd34eaa9c3ba14)
 | Tasbi Tasbi | [blog](https://dev.to/tasbi03/testing-readcraft-the-epic-adventure-of-bugs-mocks-and-merge-mishaps-104j) | [commit](https://github.com/tasbi03/ReadCraft/commit/6c2c7cadc6e4ae5d7bf1955c82b07054b39951c5)
