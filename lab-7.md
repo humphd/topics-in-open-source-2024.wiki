@@ -149,4 +149,5 @@ When you have completed all the requirements above, please add your details to t
 | Bregwin Jogi | [Testing Troubles with Jest](https://dev.to/bregwin/testing-troubles-with-jest-and-esm-and-how-to-fix-it-pae) | [a1f2ec1](https://github.com/brokoli777/RefactorCode/commit/a1f2ec18102be86353b54d6fa96798ed8a3feeb8) |
 | Christian Duarte | [Lab 7 - Jest Testing](https://dev.to/cduarte3/lab-7-jest-testing-4072) | [f7457ef](https://github.com/cduarte3/f2read/pull/16/commits/f7457eff5fb35ce00e6c4d6c294f5315bff515e3) |
 | Liam Hutchinson | TBD | [8094ed9](https://github.com/mpa-LHutchinson/Auto-README/commit/8094ed9ed863423da90b1557de58844c4e579fe5) |
-| Aldrin Fernandez | [Unit testing and mock responses](https://dev.to/aldrin312/unit-testing-and-llm-mock-tests-17e4) | [46e0ce5](https://github.com/aldrin312/AutoCommentingTool/commit/46e0ce581935e3f5a99698b067b5503f4a053edd)
+| Aldrin Fernandez | [Unit testing and mock responses](https://dev.to/aldrin312/unit-testing-and-llm-mock-tests-17e4) | [46e0ce5](https://github.com/aldrin312/AutoCommentingTool/commit/46e0ce581935e3f5a99698b067b5503f4a053edd) |
+| Mayank Kumar | [Adding Jest](https://dev.to/mayankpareek/adding-jest-to-dev-mate-cli-1l1k) | [13034af](https://github.com/mayank-Pareek/dev-mate-cli/commit/13034afab16dcfb9d4ad864f0061ac4202db121d) |
