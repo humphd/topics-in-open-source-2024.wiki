@@ -148,3 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | [Test Test Test](https://dev.to/add00_3/test-test-test-jp5) | [9ae863a](https://github.com/Add00/DocBot/commit/9ae863a6297e023e9b3ecfba7f547708d69eac3d) |
 | Bregwin Jogi | [Testing Troubles with Jest](https://dev.to/bregwin/testing-troubles-with-jest-and-esm-and-how-to-fix-it-pae) | [a1f2ec1](https://github.com/brokoli777/RefactorCode/commit/a1f2ec18102be86353b54d6fa96798ed8a3feeb8) |
 | Christian Duarte | [Lab 7 - Jest Testing](https://dev.to/cduarte3/lab-7-jest-testing-4072) | [f7457ef](https://github.com/cduarte3/f2read/pull/16/commits/f7457eff5fb35ce00e6c4d6c294f5315bff515e3) |
+| Liam Hutchinson | TBD | [8094ed9](https://github.com/mpa-LHutchinson/Auto-README/commit/8094ed9ed863423da90b1557de58844c4e579fe5) |
