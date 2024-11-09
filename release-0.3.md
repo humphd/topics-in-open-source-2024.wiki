@@ -66,12 +66,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/arc53/DocsGPT/issues/1417
-* https://github.com/example2/issues/2
+* https://github.com/arc53/DocsGPT/issues/1420
 
 ##### Pull Requests
 
 1. https://github.com/arc53/DocsGPT/pull/1419
-1. https://github.com/example2/pull/2
+1. https://github.com/arc53/DocsGPT/pull/1422
 
 ##### Blog Posts
 
