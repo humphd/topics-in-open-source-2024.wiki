@@ -21,6 +21,19 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 13. [[Week 13|week-13]] - Code Review
 14. Week 14 - Course Conclusion
 
+## Labs
+
+1. [[Lab 1|lab-1]]
+2. [[Lab 2|lab-2]]
+3. [[Lab 3|lab-3]]
+4. [[Lab 4|lab-4]]
+5. [[Lab 5|lab-5]]
+6. [[Lab 6|lab-6]]
+7. [[Lab 7|lab-7]]
+8. [[Lab 8|lab-8]]
+9. [[Lab 9|lab-9]]
+10. [[Lab 10|lab-10]]
+
 ## Releases
 
 1. [[Release 0.1|release-0.1]]
