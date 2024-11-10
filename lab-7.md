@@ -157,3 +157,4 @@ When you have completed all the requirements above, please add your details to t
 | Tasbi Tasbi | [blog](https://dev.to/tasbi03/testing-readcraft-the-epic-adventure-of-bugs-mocks-and-merge-mishaps-104j) | [commit](https://github.com/tasbi03/ReadCraft/commit/6c2c7cadc6e4ae5d7bf1955c82b07054b39951c5)
 | Arina Kolodeznikova | [Automated Testing with Pytest](https://dev.to/arilloid/automated-testing-with-pytest-2c9g) | [5e27557](https://github.com/arilloid/addcom/commit/5e27557e24edba7ef56a258ce3e00120df12cbc0)
 | Madhur Saluja | [BLOG](https://dev.to/msaluja/writing-effective-tests-for-my-code-complexity-analyzer-a-deep-dive-d02) | [Commit](https://github.com/MadhurSaluja/Code-Complexity-Pro/commit/34e59633f64f6828122c08d44c7b55fc5addf2a1)|
+| Aryan Khurana | <https://aryank1511.hashnode.dev/adding-test-cases-to-github-echo> | [0121879](https://github.com/AryanK1511/github-echo/commit/0121879048bcf43197c67da88293df19e181f1ed)
