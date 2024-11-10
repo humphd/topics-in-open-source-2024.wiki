@@ -109,3 +109,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
+| Majd Al Mnayer | [GitHub Workflows: The First Line of Defense](https://dev.to/majd_almnayer_2101/github-workflows-the-first-line-of-defense-4lck) | [CI Workflow](https://github.com/Mounayer/OptimizeIt/actions/runs/11768528626) | https://github.com/cleobnvntra/genereadme/pull/19 |
