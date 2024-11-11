@@ -161,3 +161,4 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | progress | [8ff1438](https://github.com/cleobnvntra/genereadme/commit/8ff1438468ac141cb528f0c2519a06332fdb8c7e) |
 | Peter Wan | [Testing LLM Applications: Misadventures in Mocking SDKs vs Direct HTTP Requests](https://dev.to/peterdanwan/testing-llm-applications-misadventures-in-mocking-sdks-vs-direct-http-requests-5dgi)|[df3a854](https://github.com/peterdanwan/gimme_readme/commit/df3a854cafbb5dbaf1bba857a9cda8840c737470)  |
 | Kannav Sethi |https://dev.to/kannav02/testing-with-jest-18gm|[181fcb6](https://github.com/Kannav02/DialectMorph/commit/181fcb6279e6171cc223b4d1ca424a1116836c5e)  |
+| Uday Rana | [Learning from My Own Tests](https://dev.to/udayrana/learning-by-writing-tests-15a0) | [dbf7bd3](https://github.com/uday-rana/codeshift/commit/dbf7bd3428c2fc200f3834175351123d4a876a60)
