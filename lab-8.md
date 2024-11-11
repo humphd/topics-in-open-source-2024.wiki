@@ -113,3 +113,4 @@ When you have completed all the requirements above, please add your details to t
 | Nonthachai Plodthong | [Python Guard](https://dev.to/fadingna/python-github-guards-31n7) | [PR-CI Passed](https://github.com/fadingNA/chat-completion-api/actions/runs/11769717656) | in progress |
 | Abdullah Al Mamun Fahim| [Making CI pipeline for Explainer.js](https://dev.to/aamfahim/making-ci-pipeline-for-explainerjs-gk8) | [CI](https://github.com/aamfahim/explainer.js/actions/runs/11769002263) | [PR](https://github.com/Add00/DocBot/pull/16) |
 | Henrique Sagara | TDB | [CI Workflow](https://github.com/HTSagara/readme_genie/actions/runs/11783411831/job/32820496277) | TBD|
+| Peter Wan | TBD | [CI lint & test workflows pass](https://github.com/peterdanwan/gimme_readme/commit/6b0a0bab5fdc8860981738513e2249a8b515fd19) | [PR to Aryan's `github-echo` repo](https://github.com/AryanK1511/github-echo/pull/54)| 
