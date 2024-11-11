@@ -111,3 +111,4 @@ When you have completed all the requirements above, please add your details to t
 |------|----------------|------------------------------------------------|----------------------------|
 | Majd Al Mnayer | [GitHub Workflows: The First Line of Defense](https://dev.to/majd_almnayer_2101/github-workflows-the-first-line-of-defense-4lck) | [CI Workflow](https://github.com/Mounayer/OptimizeIt/actions/runs/11768528626) | https://github.com/cleobnvntra/genereadme/pull/19 |
 | Nonthachai Plodthong | [Python Guard](https://dev.to/fadingna/python-github-guards-31n7) | [PR-CI Passed](https://github.com/fadingNA/chat-completion-api/actions/runs/11769717656) | in progress |
+| Abdullah Al Mamun Fahim| [Making CI pipeline for Explainer.js](https://dev.to/aamfahim/making-ci-pipeline-for-explainerjs-gk8) | [CI](https://github.com/aamfahim/explainer.js/actions/runs/11769002263) | [PR](https://github.com/Add00/DocBot/pull/16) |
