@@ -64,7 +64,7 @@ When this completes, git will let you create a new Pull Request (or you can do i
 
 NOTE: this might seem odd to you--why would I ever make a pull request to my own repo?  As strange as this sounds, it's often done in projects where a community of developers is working, and one of the people owns the repo.  This allows the owner to also have their code reviewed and go through CI.
 
-In GitHub, make sure your pull request has [triggered your CI workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow), and you have a report of whether it is running, passed, or failed.  If you don't see this in the pull request, something is wrong in Step 6, and you should go back to investigate.
+In GitHub, make sure your pull request has [triggered your CI workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow), and you have a report of whether it is running, passed, or failed.  If you don't see this in the pull request, something is wrong in Step 2, and you should go back to investigate.
 
 If you do see your CI workflow being run, congratulations!  Try making another commit that breaks the tests (e.g., make a new commit on your branch that breaks the logic in your function, so the tests will fail).  Push this broken commit to GitHub and watch your CI build to make sure it fails as you expect.  Go and inspect the workflow's logs to see the error message that your tests produced.  Does it make sense to you?
 
