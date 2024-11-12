@@ -163,3 +163,4 @@ When you have completed all the requirements above, please add your details to t
 | Kannav Sethi |https://dev.to/kannav02/testing-with-jest-18gm|[181fcb6](https://github.com/Kannav02/DialectMorph/commit/181fcb6279e6171cc223b4d1ca424a1116836c5e)  |
 | Uday Rana | [Learning from My Own Tests](https://dev.to/udayrana/learning-by-writing-tests-15a0) | [dbf7bd3](https://github.com/uday-rana/codeshift/commit/dbf7bd3428c2fc200f3834175351123d4a876a60)
 | Vinh Nhan | [A Guide to Setting Up Jest for JavaScript Testing with ESM](https://dev.to/vinhyan/a-guide-to-setting-up-jest-for-javascript-testing-with-esm-22m6) | [4b8f1dd](https://github.com/vinhyan/barrierless/commit/4b8f1ddc1b65df213b665bab5db288c51ca025ff)
+| Amir Mullagaliev | [Testing](https://dev.to/amullagaliev/testing-2hi3) | [fc93ad5](https://github.com/mulla028/PolyglotCode/commit/fc93ad5d29a912ce8014738b9da1691720b6c9d2)
