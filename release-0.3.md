@@ -79,3 +79,22 @@ Add your information and links below:
 1. In progress
 
 ***
+
+#### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
+
+##### Issues
+
+* https://github.com/anjalit03/Dazzle-and-Delight/issues/87
+* 
+
+##### Pull Requests
+
+1. https://github.com/anjalit03/Dazzle-and-Delight/pull/100
+2. 
+
+##### Blog Posts
+
+1. In progress
+1. In progress
+
+***
