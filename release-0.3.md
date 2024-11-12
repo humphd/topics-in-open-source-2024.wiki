@@ -98,3 +98,22 @@ Add your information and links below:
 1. In progress
 
 ***
+
+#### [Mounayer](https://github.com/Mounayer) - Majd Al Mnayer
+
+##### Issues
+
+* https://github.com/tjtanjin/react-chatbotify/issues/165
+* https://github.com/tjtanjin/react-chatbotify/issues/259
+* https://github.com/huggingface/chat-ui/issues/1545
+
+##### Pull Requests
+
+1. https://github.com/tjtanjin/react-chatbotify/pull/260
+2. https://github.com/huggingface/chat-ui/pull/1562
+
+##### Blog Posts
+
+1. [Open Source Contribution: Round 2](https://dev.to/majd_almnayer_2101/open-source-contribution-round-2-1nhg)
+
+***
