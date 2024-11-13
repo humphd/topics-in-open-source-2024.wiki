@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 | Uday Rana | TBD | [uday-rana/codeshift/actions/runs/11787423370](https://github.com/uday-rana/codeshift/actions/runs/11787423370) | [Kannav02/DialectMorph/pull/31](https://github.com/Kannav02/DialectMorph/pull/31)
 | Lily Huang | TBD | [actions](https://github.com/lilyhuang-github/rat-assistant/actions/runs/11809067877/job/32898729785) | tbd |
 | Theo | TBD | [CI Workflow](https://github.com/theoforger/mastermind/actions/runs/11809323889) | TBD |
+| Mayank Kumar | TBD | [CI Workflow Run](https://github.com/mayank-Pareek/dev-mate-cli/actions/runs/11806835449/job/32892289710) | [PR to VShell](https://github.com/AnhChienVu/VShell/pull/21) |
