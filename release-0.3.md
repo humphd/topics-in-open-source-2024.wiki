@@ -117,3 +117,18 @@ Add your information and links below:
 1. [Open Source Contribution: Round 2](https://dev.to/majd_almnayer_2101/open-source-contribution-round-2-1nhg)
 
 ***
+#### [TheoForger](https://github.com/theoforger) - Theo
+
+##### Issues
+
+- https://github.com/Orange-OpenSource/hurl/issues/3253
+
+##### Pull Requests
+
+1. https://github.com/Orange-OpenSource/hurl/pull/3398
+
+##### Blog Posts
+
+1. 
+
+***
