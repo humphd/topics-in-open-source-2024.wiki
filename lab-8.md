@@ -119,3 +119,4 @@ When you have completed all the requirements above, please add your details to t
 | Lily Huang | TBD | [actions](https://github.com/lilyhuang-github/rat-assistant/actions/runs/11809067877/job/32898729785) | tbd |
 | Theo | TBD | [CI Workflow](https://github.com/theoforger/mastermind/actions/runs/11809323889) | [mulla028/PolyglotCode#15](https://github.com/mulla028/PolyglotCode/pull/15) |
 | Mayank Kumar | TBD | [CI Workflow Run](https://github.com/mayank-Pareek/dev-mate-cli/actions/runs/11806835449/job/32892289710) | [PR to VShell](https://github.com/AnhChienVu/VShell/pull/21) |
+| Cleo Buenaventura | TBD | [CI Workflow](https://github.com/cleobnvntra/genereadme/actions/runs/11768352966) | https://github.com/Mounayer/OptimizeIt/pull/18 |
