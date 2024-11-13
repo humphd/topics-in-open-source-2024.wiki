@@ -116,4 +116,5 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan | TBD | [CI lint & test workflows pass](https://github.com/peterdanwan/gimme_readme/commit/6b0a0bab5fdc8860981738513e2249a8b515fd19) | [PR to Aryan's `github-echo` repo](https://github.com/AryanK1511/github-echo/pull/54)| 
 | Anh Chien Vu | [Implementing a CI Pipeline for VShell with GitHub Actions](https://dev.to/anhchienvu/implementing-a-ci-pipeline-for-vshell-with-github-actions-ei1) | [CI workflows pass](https://github.com/AnhChienVu/VShell/commit/dbb861f3053ac3ed16a0d227d0d078f5593100c7) | [PR to Mayank Kumar's `div-mate-cli` repo](https://github.com/mayank-Pareek/dev-mate-cli/pull/19)| 
 | Uday Rana | TBD | [uday-rana/codeshift/actions/runs/11787423370](https://github.com/uday-rana/codeshift/actions/runs/11787423370) | [Kannav02/DialectMorph/pull/31](https://github.com/Kannav02/DialectMorph/pull/31)
-| Lily Huang | TBD | [actions](https://github.com/lilyhuang-github/rat-assistant/actions/runs/11809067877/job/32898729785) | tbd
+| Lily Huang | TBD | [actions](https://github.com/lilyhuang-github/rat-assistant/actions/runs/11809067877/job/32898729785) | tbd |
+| Theo | TBD | [CI Workflow](https://github.com/theoforger/mastermind/actions/runs/11809323889) | TBD |
