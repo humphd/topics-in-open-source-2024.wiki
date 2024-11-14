@@ -120,4 +120,4 @@ When you have completed all the requirements above, please add your details to t
 | Theo | TBD | [CI Workflow](https://github.com/theoforger/mastermind/actions/runs/11809323889) | [mulla028/PolyglotCode#15](https://github.com/mulla028/PolyglotCode/pull/15) |
 | Mayank Kumar | [Setting up CI](https://dev.to/mayankpareek/setting-up-continuous-integration-ci-for-dev-mate-cli-19ea) | [CI Workflow Run](https://github.com/mayank-Pareek/dev-mate-cli/actions/runs/11806835449/job/32892289710) | [PR to VShell](https://github.com/AnhChienVu/VShell/pull/21) |
 | Cleo Buenaventura | TBD | [CI Workflow](https://github.com/cleobnvntra/genereadme/actions/runs/11768352966) | https://github.com/Mounayer/OptimizeIt/pull/18 |
-| Vinh Nhan | TBD | [CI Workflow](https://github.com/vinhyan/barrierless/actions/runs/11828046249) | [PR](https://github.com/brokoli777/RefactorCode/pull/13) |
+| Vinh Nhan | [Blog](https://dev.to/vinhyan/setting-up-a-github-actions-ci-workflow-206i) | [CI Workflow](https://github.com/vinhyan/barrierless/actions/runs/11828046249) | [PR](https://github.com/brokoli777/RefactorCode/pull/13) |
