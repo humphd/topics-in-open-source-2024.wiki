@@ -122,3 +122,4 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | TBD | [CI Workflow](https://github.com/cleobnvntra/genereadme/actions/runs/11768352966) | https://github.com/Mounayer/OptimizeIt/pull/18 |
 | Vinh Nhan | [Blog](https://dev.to/vinhyan/setting-up-a-github-actions-ci-workflow-206i) | [CI Workflow](https://github.com/vinhyan/barrierless/actions/runs/11828046249) | [PR](https://github.com/brokoli777/RefactorCode/pull/13) |
 | Krinskumar | [Blog](https://dev.to/krinskumar/adding-ci-tests-for-my-open-source-3j6j) | [CI Workflow](https://github.com/KrinsKumar/Scrappy/actions/runs/11788058252/job/32834479587) | [PR](https://github.com/Elisassa/Code-Formatter-Advisor/pull/9) |
+| Amir Mullagaliev | TBD | [CI Workflow](https://github.com/mulla028/PolyglotCode/actions/runs/11825529405) | [PR]()
