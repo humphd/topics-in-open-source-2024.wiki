@@ -85,12 +85,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/anjalit03/Dazzle-and-Delight/issues/87
-* 
+* https://github.com/jaiyankargupta/GitExplorer/issues/6
 
 ##### Pull Requests
 
 1. https://github.com/anjalit03/Dazzle-and-Delight/pull/100
-2. 
+2. https://github.com/jaiyankargupta/GitExplorer/pull/20
 
 ##### Blog Posts
 
