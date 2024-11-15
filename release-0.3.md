@@ -95,7 +95,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Blog 1](https://dev.to/anhchienvu/keep-continuing-with-open-source-development-3np2)
-1. In progress
+1. [Blog 2](https://dev.to/anhchienvu/working-with-github-oauth-authentication-48dk)
 
 ***
 
