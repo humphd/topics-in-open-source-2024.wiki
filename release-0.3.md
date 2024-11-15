@@ -146,7 +146,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
+1. https://vriskaserket2.wordpress.com/2024/11/15/pr1/
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
