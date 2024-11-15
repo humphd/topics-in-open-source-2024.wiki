@@ -132,3 +132,21 @@ Add your information and links below:
 1. 
 
 ***
+#### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
+
+##### Issues
+
+* N/A (Found an issue with the project while trying to fix a different issue)
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/City-Bureau/city-scrapers/pull/1133
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+
+***
