@@ -126,3 +126,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjin Shin | [BLOG](https://dev.to/jinger-ale/osd600-lab08-he6) | [CI Workflow](https://github.com/gitdevjin/code-mage/actions/runs/11831363199) | [Pull Request](https://github.com/arilloid/addcom/pull/10)
 | Harshil Patel | TBD | [CI Workflow](https://github.com/hpatel292-seneca/ResumeEnhancer/actions/runs/11786153859/job/32828870368) | [Pull Request](https://github.com/fadingNA/chat-completion-api/pull/22)
 | Liam Hutchinson | TBD | [CI Workflow](https://github.com/mpa-LHutchinson/Auto-README/actions/runs/11862557905) | TBD
+| Rong Chen | [BLOG](https://dev.to/elisassa/building-robust-projects-with-github-actions-and-collaborative-testing-3ci5) | [CI Workflow](https://github.com/Elisassa/Code-Formatter-Advisor/actions/runs/11862794707) | [Pull Request](https://github.com/KrinsKumar/Scrappy/pull/12)
