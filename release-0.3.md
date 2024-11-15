@@ -122,10 +122,13 @@ Add your information and links below:
 ##### Issues
 
 - https://github.com/Orange-OpenSource/hurl/issues/3253
+- https://github.com/mattermost/mattermost/issues/28749
+- https://github.com/Orange-OpenSource/hurl/issues/2144
 
 ##### Pull Requests
 
 1. https://github.com/Orange-OpenSource/hurl/pull/3398
+2. https://github.com/mattermost/mattermost/pull/29285
 
 ##### Blog Posts
 
