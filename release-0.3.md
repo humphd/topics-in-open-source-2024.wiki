@@ -153,3 +153,22 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
+
+#### [hpatel292-seneca](https://github.com/hpatel292-seneca) - Harshil Patel
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/643
+* 
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/730
+1. -
+
+##### Blog Posts
+
+1. -
+1. -
+
+***
