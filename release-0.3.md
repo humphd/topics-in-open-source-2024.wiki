@@ -164,7 +164,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/tarasglek/chatcraft.org/pull/730
-1. -
+1. https://github.com/tarasglek/chatcraft.org/issues/716
 
 ##### Blog Posts
 
