@@ -130,3 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | [Implement CI Workflow](https://dev.to/aldrin312/ci-workflow-13m7)| [CI Workflow](https://github.com/aldrin312/AutoCommentingTool/actions/runs/11824257656) | [Pull request](https://github.com/MadhurSaluja/Code-Complexity-Pro/pull/16)
 | Bregwin Jogi | [Adding CI to my Project](https://dev.to/bregwin/adding-continuous-integration-to-my-project-5cbl)| [Passed CI Workflow](https://github.com/brokoli777/RefactorCode/actions/runs/11865685226) | [Pull request](https://github.com/vinhyan/barrierless/pull/25)
 | Ajo George | TBD | [CI Workflow](https://github.com/ajogseneca/DocBot/actions/runs/11866100403) | TBD
+| Christian Duarte | [BLOG](https://dev.to/cduarte3/lab-8-24kh) | [CI Workflow](https://github.com/cduarte3/f2read/actions/runs/11829323648) | [Pull Request](https://github.com/mpa-LHutchinson/Auto-README/pull/13)
