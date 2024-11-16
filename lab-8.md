@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Harshil Patel | TBD | [CI Workflow](https://github.com/hpatel292-seneca/ResumeEnhancer/actions/runs/11786153859/job/32828870368) | [Pull Request](https://github.com/fadingNA/chat-completion-api/pull/22)
 | Liam Hutchinson | TBD | [CI Workflow](https://github.com/mpa-LHutchinson/Auto-README/actions/runs/11862557905) | TBD
 | Rong Chen | [BLOG](https://dev.to/elisassa/building-robust-projects-with-github-actions-and-collaborative-testing-3ci5) | [CI Workflow](https://github.com/Elisassa/Code-Formatter-Advisor/actions/runs/11862794707) | [Pull Request](https://github.com/KrinsKumar/Scrappy/pull/12)
+| Aldrin Fernandez | [Implement CI Workflow](https://dev.to/aldrin312/ci-workflow-13m7)| [CI Workflow](https://github.com/aldrin312/AutoCommentingTool/actions/runs/11824257656) | [Pull request](https://github.com/MadhurSaluja/Code-Complexity-Pro/pull/16)
