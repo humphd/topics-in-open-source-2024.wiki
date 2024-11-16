@@ -173,4 +173,24 @@ Add your information and links below:
 1. -
 1. -
 
+#### [Hyunjin's github](https://github.com/gitdevjin) - HyunjinShin
+
+##### Issues
+
+* [issue-1](https://github.com/tarasglek/chatcraft.org/issues/655)
+* [issue-2](https://github.com/tarasglek/chatcraft.org/issues/704)
+* [issue-3](https://github.com/tarasglek/chatcraft.org/issues/731)
+
+##### Pull Requests
+
+1. [PR-1](https://github.com/tarasglek/chatcraft.org/pull/705)
+2. [PR-2](https://github.com/tarasglek/chatcraft.org/pull/712)
+3. [PR-3](https://github.com/tarasglek/chatcraft.org/pull/732)
+
+##### Blog Posts
+
+1. - [Blog 1]
+2. - [Blog 2]
+3. - [Blog 3]
+
 ***
