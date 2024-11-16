@@ -159,12 +159,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/tarasglek/chatcraft.org/issues/643
-* 
+* https://github.com/tarasglek/chatcraft.org/issues/716
 
 ##### Pull Requests
 
 1. https://github.com/tarasglek/chatcraft.org/pull/730
-1. https://github.com/tarasglek/chatcraft.org/issues/716
+1. 
 
 ##### Blog Posts
 
