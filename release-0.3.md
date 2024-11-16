@@ -71,12 +71,13 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/arc53/DocsGPT/pull/1419
-1. https://github.com/arc53/DocsGPT/pull/1422
+2. https://github.com/arc53/DocsGPT/pull/1422
+3. https://github.com/arc53/DocsGPT/pull/1442 (Optional)
 
 ##### Blog Posts
 
 1. In progress
-1. In progress
+2. In progress
 
 ***
 
