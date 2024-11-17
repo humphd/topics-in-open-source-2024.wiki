@@ -111,3 +111,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
 | Majd Al Mnayer | [OptimizeIt Is Unleashed!](https://dev.to/majd_almnayer_2101/optimizeit-is-unleashed-3agm) | https://www.npmjs.com/package/optimizeit |
+| Aryan Khurana | <https://aryank1511.hashnode.dev/from-dev-to-deployment> | <https://pypi.org/project/gh-echo/> |
