@@ -177,15 +177,17 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/tarasglek/chatcraft.org/issues/655)
-* https://github.com/tarasglek/chatcraft.org/issues/704)
-* https://github.com/tarasglek/chatcraft.org/issues/731)
+* https://github.com/tarasglek/chatcraft.org/issues/704
+* https://github.com/tarasglek/chatcraft.org/issues/613
+* https://github.com/tarasglek/chatcraft.org/issues/731
+
 
 ##### Pull Requests
 
-1. https://github.com/tarasglek/chatcraft.org/pull/705)
-2. https://github.com/tarasglek/chatcraft.org/pull/712)
-3. https://github.com/tarasglek/chatcraft.org/pull/732)
+1. https://github.com/tarasglek/chatcraft.org/pull/712
+2. https://github.com/tarasglek/chatcraft.org/pull/714
+2. https://github.com/tarasglek/chatcraft.org/pull/732
+
 
 ##### Blog Posts
 
