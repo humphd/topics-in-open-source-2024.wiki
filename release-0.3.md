@@ -191,8 +191,6 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. - [Blog 1]
-2. - [Blog 2]
-3. - [Blog 3]
+1. - [Project Blog - Release 0.3](https://dev.to/jinger-ale/project-release-03-part-1-3f19)
 
 ***
