@@ -75,8 +75,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. In progress
-2. In progress
+1. [Pagination & Backend Multiple Files Worker](https://dev.to/fadingna/docgpt-pagination-13kf)
 
 ***
 
