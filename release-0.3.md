@@ -67,7 +67,6 @@ Add your information and links below:
 
 * https://github.com/arc53/DocsGPT/issues/1417
 * https://github.com/arc53/DocsGPT/issues/1420
-* https://github.com/arc53/DocsGPT/issues/1440
 
 ##### Pull Requests
 
