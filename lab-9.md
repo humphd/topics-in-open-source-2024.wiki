@@ -113,3 +113,4 @@ When you have completed all the requirements above, please add your details to t
 | Majd Al Mnayer | [OptimizeIt Is Unleashed!](https://dev.to/majd_almnayer_2101/optimizeit-is-unleashed-3agm) | https://www.npmjs.com/package/optimizeit |
 | Aryan Khurana | <https://aryank1511.hashnode.dev/from-dev-to-deployment> | <https://pypi.org/project/gh-echo/> |
 | Nonthachai Plodthong | [Chat-minal dispatched](https://dev.to/fadingna/simplifying-package-distribution-with-setuptools-and-pyprojecttoml-38in) | https://pypi.org/project/chat-minal/1.0/ |
+| Abdullah Al Mamun Fahim | [Explainer.js Release 1.0.0](https://dev.to/aamfahim/explainerjs-release-100-1f1b) | https://www.npmjs.com/package/explainer.js |
