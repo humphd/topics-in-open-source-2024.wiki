@@ -73,7 +73,6 @@ Add your information and links below:
 
 1. https://github.com/arc53/DocsGPT/pull/1419
 2. https://github.com/arc53/DocsGPT/pull/1422
-3. https://github.com/arc53/DocsGPT/pull/1442 (Optional)
 
 ##### Blog Posts
 
