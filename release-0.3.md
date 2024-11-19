@@ -172,6 +172,8 @@ Add your information and links below:
 1. -
 1. -
 
+***
+
 #### [Hyunjin's github](https://github.com/gitdevjin) - HyunjinShin
 
 ##### Issues
@@ -191,5 +193,25 @@ Add your information and links below:
 ##### Blog Posts
 
 1. - [Project Blog - Release 0.3](https://dev.to/jinger-ale/project-release-03-part-1-3f19)
+
+***
+
+#### [Aryan's github](https://github.com/AryanK1511) - AryanK1511
+
+##### Issues
+
+- https://github.com/tarasglek/chatcraft.org/issues/722
+- TODO
+
+
+##### Pull Requests
+
+- https://github.com/tarasglek/chatcraft.org/pull/745
+- TODO
+
+##### Blog Posts
+
+- TODO
+- TODO
 
 ***
