@@ -201,7 +201,7 @@ Add your information and links below:
 ##### Issues
 
 - https://github.com/tarasglek/chatcraft.org/issues/722
-- TODO
+- https://github.com/Canner/WrenAI/issues/880
 
 
 ##### Pull Requests
