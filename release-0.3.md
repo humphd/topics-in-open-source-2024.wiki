@@ -234,3 +234,17 @@ Add your information and links below:
 1. https://dev.to/aamfahim/release-03-2-2mgm
 
 ***
+
+[HTSagara](https://github.com/HTSagara/) - Henrique Sagara
+
+##### Issues
+
+* https://github.com/slackapi/python-slack-sdk/pull/1594
+
+##### Pull Requests
+
+1. https://github.com/slackapi/python-slack-sdk/pull/1594
+
+##### Blog Posts
+
+1. [Collaborating to Slack as an Open-Source Developer](https://dev.to/htsagara/collaborating-to-slack-as-an-open-source-developer-2782)
