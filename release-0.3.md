@@ -215,3 +215,22 @@ Add your information and links below:
 - TODO
 
 ***
+
+#### [aamfahim](https://github.com/aamfahim) - Abdullah Al Mamun Fahim
+
+##### Issues
+
+* https://github.com/tjtanjin/react-chatbotify/issues/186
+* https://github.com/Rails-Designer/rails_icons/issues/18
+
+##### Pull Requests
+
+1. https://github.com/tjtanjin/react-chatbotify/pull/266
+1. https://github.com/Rails-Designer/rails_icons/pull/19
+
+##### Blog Posts
+
+1. https://dev.to/aamfahim/release-03-1-6p6
+1. https://dev.to/aamfahim/release-03-2-2mgm
+
+***
