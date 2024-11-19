@@ -249,6 +249,8 @@ Add your information and links below:
 
 1. [Collaborating to Slack as an Open-Source Developer](https://dev.to/htsagara/collaborating-to-slack-as-an-open-source-developer-2782)
 
+***
+
 #### [arilloid](https://github.com/arilloid) - Arina Kolodeznikova
 
 ##### Issues
