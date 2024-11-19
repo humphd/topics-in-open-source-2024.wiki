@@ -207,7 +207,7 @@ Add your information and links below:
 ##### Pull Requests
 
 - https://github.com/tarasglek/chatcraft.org/pull/745
-- TODO
+- https://github.com/Canner/WrenAI/pull/928
 
 ##### Blog Posts
 
