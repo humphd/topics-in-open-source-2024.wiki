@@ -287,3 +287,22 @@ Add your information and links below:
 2. TBD
 
 ***
+
+#### [cleobnvntra](https://github.com/cleobnvntra) - Cleo Buenaventura
+
+##### Issues
+
+1. https://github.com/tjtanjin/react-chatbotify/issues/160
+2. https://github.com/tjtanjin/react-chatbotify/issues/141
+
+##### Pull Requests
+
+1. https://github.com/tjtanjin/react-chatbotify/pull/267
+2. https://github.com/tjtanjin/react-chatbotify/pull/271
+
+##### Blog Posts
+
+1. TBD
+2. TBD
+
+***
