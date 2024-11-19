@@ -212,7 +212,7 @@ Add your information and links below:
 ##### Blog Posts
 
 - TODO
-- TODO
+- https://aryank1511.hashnode.dev/returning-to-wrenai
 
 ***
 
