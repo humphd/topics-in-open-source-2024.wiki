@@ -53,7 +53,7 @@ As you work, keep track of everything you needed to do in order to set up the ne
 
 Refresh your memory about how [git tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging) work.  While we use branches to record our position in a moving line of development, tags allow us to fix a point in the past that we can easily revisit in the future.  We want to be able to easily find the 1.0.0 version of our code, as well as the 1.0.1 version, and neither should ever change once we've made them.
 
-Practice creating some tags.  To begin, try creating an [Annotated Tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging#_annotated_tags) for v0.9.0.  Later, when you do your actual release, you can use `v1.0.0` (or `v1.0.1, `v1.0.2` as you experiment and fix bugs in the process).  When we release software, we never go back and update it, even if there was a bug.  Instead, we always create new tags and releases and leave the old release as-is.
+Practice creating some tags.  To begin, try creating an [Annotated Tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging#_annotated_tags) for v0.9.0.  Later, when you do your actual release, you can use `v1.0.0` (or `v1.0.1`, `v1.0.2` as you experiment and fix bugs in the process).  When we release software, we never go back and update it, even if there was a bug.  Instead, we always create new tags and releases and leave the old release as-is.
 
 When you are done creating tags on `main` you can use `git push --follow-tags` to push them to GitHub.
 
