@@ -248,3 +248,19 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Collaborating to Slack as an Open-Source Developer](https://dev.to/htsagara/collaborating-to-slack-as-an-open-source-developer-2782)
+
+#### [arilloid](https://github.com/arilloid) - Arina Kolodeznikova
+
+##### Issues
+
+* https://github.com/bytechefhq/bytechef/issues/1642
+* https://github.com/bytechefhq/bytechef/issues/1647
+
+##### Pull Requests
+
+1. https://github.com/bytechefhq/bytechef/pull/1743
+2. https://github.com/bytechefhq/bytechef/pull/1753
+
+##### Blog Posts
+
+1. TBD
