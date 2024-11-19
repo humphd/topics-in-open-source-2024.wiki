@@ -211,7 +211,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-- TODO
+- https://aryank1511.hashnode.dev/contributing-to-chatcraft
 - https://aryank1511.hashnode.dev/returning-to-wrenai
 
 ***
