@@ -266,3 +266,24 @@ Add your information and links below:
 ##### Blog Posts
 
 1. TBD
+
+***
+
+#### [Liam](https://github.com/mpa-LHutchinson) - Liam Hutchinson
+
+##### Issues
+
+1. https://github.com/Swifty9/Maverick-AI/issues/57
+2. TBD
+
+##### Pull Requests
+
+1. https://github.com/Swifty9/Maverick-AI/pull/88
+2. TBD
+
+##### Blog Posts
+
+1. TBD
+2. TBD
+
+***
