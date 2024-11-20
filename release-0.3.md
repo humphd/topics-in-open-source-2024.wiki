@@ -367,3 +367,20 @@ Add your information and links below:
 2. TBD
 
 ***
+### [ajogseneca](https://github.com/ajogseneca) - Ajo George
+
+##### Issues
+
+1. [Issue 1](https://github.com/computerclubkec/computerclubkec.github.io/issues/154)
+2. [Issue 2](https://github.com/computerclubkec/computerclubkec.github.io/issues/155)
+
+
+
+##### Pull Requests
+1. [PR 1](https://github.com/computerclubkec/computerclubkec.github.io/pull/156)
+2. [PR 2](https://github.com/computerclubkec/computerclubkec.github.io/pull/157)
+
+##### Blog Posts
+
+1. TBD
+2. TBD
