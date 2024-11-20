@@ -171,7 +171,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/harshil_patel/stepping-out-of-my-comfort-zone-refactoring-menus-in-chatcraft-4ea4
-1. -
+1. https://dev.to/harshil_patel/from-bug-fixes-to-best-practices-my-open-source-contributions-to-chatcraft-and-xunit-3kdc
 
 ***
 
