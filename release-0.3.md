@@ -386,3 +386,24 @@ Add your information and links below:
 
 1. [Blog](https://dev.to/ajogseneca/release-03-more-open-source-4abk)
 
+***
+
+#### [Krinskumar](https://github.com/KrinsKumar) - Krinskumar Vaghasia
+
+##### Issues
+
+1. https://github.com/tarasglek/chatcraft.org/issues/736
+2. https://github.com/tarasglek/chatcraft.org/issues/723
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/741
+2. https://github.com/tarasglek/chatcraft.org/pull/744
+
+##### Blog Posts
+
+1. [first](https://dev.to/krinskumar/proper-contributions-1-1ifb)
+2. [second](https://dev.to/krinskumar/proper-contributions-2-1b05)
+
+***
+
