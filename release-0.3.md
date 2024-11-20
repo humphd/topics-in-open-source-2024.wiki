@@ -348,3 +348,22 @@ Add your information and links below:
 2. 
 
 ***
+
+#### [mayank-Pareek](https://github.com/mayank-Pareek) - Mayank Kumar
+
+##### Issues
+
+1. https://github.com/cieslarmichal/faker-cxx/issues/907
+2. https://github.com/cieslarmichal/faker-cxx/issues/953
+
+##### Pull Requests
+
+1. https://github.com/cieslarmichal/faker-cxx/pull/986
+2. https://github.com/cieslarmichal/faker-cxx/pull/987
+
+##### Blog Posts
+
+1. TBD
+2. TBD
+
+***
