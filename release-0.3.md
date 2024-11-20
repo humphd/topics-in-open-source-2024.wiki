@@ -411,6 +411,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/mattermost/mattermost/issues/29334
+* https://github.com/anfragment/zen/issues/130 (Notable issue, without PR mentioned in the **blog**)
 * TBA
 
 ##### Pull Requests
