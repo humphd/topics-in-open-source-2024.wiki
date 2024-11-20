@@ -346,8 +346,9 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
-2. 
+1.https://dev.to/bregwin/trying-to-do-larger-contributions-to-open-source-3hmm
+2. https://dev.to/bregwin/trying-bigger-tasks-in-open-source-2oji
+ 
 
 ***
 
