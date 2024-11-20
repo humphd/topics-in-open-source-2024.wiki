@@ -423,4 +423,20 @@ Add your information and links below:
 1. TBA
 2. TBA
 ***
+#### [cduarte3](https://github.com/cduarte3) - Christian Duarte
 
+##### Issues
+
+* https://github.com/Swifty9/Maverick-AI/issues/73
+* TBA
+
+##### Pull Requests
+
+1. https://github.com/Swifty9/Maverick-AI/pull/96
+1. TBA
+
+##### Blog Posts
+
+1. TBA
+2. TBA
+***
