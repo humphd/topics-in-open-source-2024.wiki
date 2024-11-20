@@ -128,6 +128,7 @@ Add your information and links below:
 
 1. https://github.com/Orange-OpenSource/hurl/pull/3398
 2. https://github.com/mattermost/mattermost/pull/29285
+3. https://github.com/Orange-OpenSource/hurl/pull/3419
 
 ##### Blog Posts
 
