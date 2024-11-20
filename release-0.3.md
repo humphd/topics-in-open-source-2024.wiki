@@ -326,3 +326,25 @@ Add your information and links below:
 
 ***
 
+#### [brokoli777](https://github.com/brokoli777) - Bregwin Jogi
+
+##### Issues
+
+* https://github.com/Yelp/detect-secrets/issues/880
+* https://github.com/microsoft/vscode-python/issues/23052
+* https://github.com/microsoft/restler-fuzzer/issues/773
+* https://github.com/tjtanjin/react-chatbotify/issues/151
+
+##### Pull Requests
+
+1. https://github.com/Yelp/detect-secrets/pull/893/files
+2. https://github.com/microsoft/vscode-python/pull/24421
+3. https://github.com/microsoft/restler-fuzzer/pull/915/files
+4. https://github.com/tjtanjin/react-chatbotify/pull/273
+
+##### Blog Posts
+
+1. 
+2. 
+
+***
