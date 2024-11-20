@@ -406,4 +406,21 @@ Add your information and links below:
 2. [second](https://dev.to/krinskumar/proper-contributions-2-1b05)
 
 ***
+#### [mulla028](https://github.com/mulla028) - Amir Mullagaliev
+
+##### Issues
+
+* https://github.com/mattermost/mattermost/issues/29334
+* TBA
+
+##### Pull Requests
+
+1. https://github.com/mattermost/mattermost/pull/29346
+1. TBA
+
+##### Blog Posts
+
+1. TBA
+2. TBA
+***
 
