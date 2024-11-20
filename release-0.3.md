@@ -250,6 +250,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Collaborating to Slack as an Open-Source Developer](https://dev.to/htsagara/collaborating-to-slack-as-an-open-source-developer-2782)
+2. [Collaborating to Slack as an Open-Source Developer: Part 2](https://dev.to/htsagara/collaborating-to-slack-as-an-open-source-developer-part-2-366f)
 
 ***
 
