@@ -240,7 +240,7 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/slackapi/python-slack-sdk/pull/1594
+* https://github.com/slackapi/python-slack-sdk/issues/1541
 
 ##### Pull Requests
 
