@@ -170,7 +170,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. -
+1. https://dev.to/harshil_patel/stepping-out-of-my-comfort-zone-refactoring-menus-in-chatcraft-4ea4
 1. -
 
 ***
