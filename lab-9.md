@@ -115,4 +115,5 @@ When you have completed all the requirements above, please add your details to t
 | Nonthachai Plodthong | [Chat-minal dispatched](https://dev.to/fadingna/simplifying-package-distribution-with-setuptools-and-pyprojecttoml-38in) | https://pypi.org/project/chat-minal/1.0/ |
 | Abdullah Al Mamun Fahim | [Explainer.js Release 1.0.0](https://dev.to/aamfahim/explainerjs-release-100-1f1b) | https://www.npmjs.com/package/explainer.js |
 | Uday Rana | TBD | https://www.npmjs.com/package/@uday-rana/codeshift |
-| Anh Chien Vu | [Production Release Workflow](https://dev.to/anhchienvu/vshell-production-release-workflow-48bm) | https://www.npmjs.com/package/vshell |
+| Anh Chien Vu | [Production Release Workflow](https://dev.to/anhchienvu/vshell-production-release-workflow-48bm) | https://www.npmjs.com/package/vshell|
+| Bregwin Jogi | TBD | https://www.npmjs.com/package/refactorcode |
