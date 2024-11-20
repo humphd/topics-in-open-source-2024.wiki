@@ -311,18 +311,18 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/example/issues/1
-* https://github.com/example2/issues/2
+* https://github.com/expressjs/expressjs.com/issues/1684
+* https://github.com/code-charity/youtube/issues/2634
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
+1. https://github.com/expressjs/expressjs.com/pull/1685
+2. https://github.com/code-charity/youtube/pull/2684
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/peterdanwan/contributing-to-expressjs-2088
+2. https://student.blog.com/release-0.3-pr-2
 
 ***
 
