@@ -275,12 +275,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Swifty9/Maverick-AI/issues/57
-2. TBD
+2. https://github.com/objectionary/eoc/issues/382
 
 ##### Pull Requests
 
 1. https://github.com/Swifty9/Maverick-AI/pull/88
-2. TBD
+2. https://github.com/objectionary/eoc/pull/383
 
 ##### Blog Posts
 
