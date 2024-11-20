@@ -383,5 +383,5 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
-2. TBD
+1. [Blog](https://dev.to/ajogseneca/release-03-more-open-source-4abk)
+
