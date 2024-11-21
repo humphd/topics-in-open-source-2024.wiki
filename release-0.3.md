@@ -458,5 +458,5 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Procedural Generation and Noise](https://dev.to/add00_3/procedural-generation-and-noise-3f8f)
-2. TBA
+2. [Quadtrees!](https://dev.to/add00_3/quadtrees-2op8)
 ***
