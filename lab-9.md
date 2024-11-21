@@ -118,3 +118,4 @@ When you have completed all the requirements above, please add your details to t
 | Anh Chien Vu | [Production Release Workflow](https://dev.to/anhchienvu/vshell-production-release-workflow-48bm) | https://www.npmjs.com/package/vshell|
 | Bregwin Jogi | TBD | https://www.npmjs.com/package/refactorcode |
 | Cleo Buenaventura | TBD | https://www.npmjs.com/package/genereadme |
+| Theo | TBD | https://crates.io/crates/mastermind-cli |
