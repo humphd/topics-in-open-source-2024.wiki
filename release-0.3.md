@@ -366,8 +366,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
-2. TBD
+1. [Blog 1](https://dev.to/mayankpareek/increasing-code-coverage-in-faker-cxx-3k46)
+2. [Blog 2](https://dev.to/mayankpareek/introducing-ci-pipeline-for-clang-format-checks-in-faker-cxx-35go)
 
 ***
 ### [ajogseneca](https://github.com/ajogseneca) - Ajo George
