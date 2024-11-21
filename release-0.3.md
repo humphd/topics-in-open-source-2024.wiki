@@ -442,3 +442,21 @@ Add your information and links below:
 1. TBA
 2. TBA
 ***
+
+#### [Add00](https://github.com/Add00) - Adam Davis
+
+##### Issues
+
+* https://github.com/litecanvas/game-engine/issues/88
+* https://github.com/litecanvas/utils/issues/16
+
+##### Pull Requests
+
+1. https://github.com/litecanvas/utils/pull/18
+1. https://github.com/litecanvas/utils/pull/19
+
+##### Blog Posts
+
+1. [Procedural Generation and Noise](https://dev.to/add00_3/procedural-generation-and-noise-3f8f)
+2. TBA
+***
