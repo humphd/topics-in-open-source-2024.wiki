@@ -268,7 +268,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
+1. [Contributing to ByteChef](https://dev.to/arilloid/contributing-to-bytechef-23gb)
 
 ***
 
