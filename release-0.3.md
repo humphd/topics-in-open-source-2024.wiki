@@ -287,7 +287,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/mpalhutchinson/week-12-release-03-pull-request-1-3a4a
-2. TBD
+2. https://dev.to/mpalhutchinson/week-12-release-03-pull-request-2-oc2
 
 ***
 
