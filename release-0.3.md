@@ -430,17 +430,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Swifty9/Maverick-AI/issues/73
-* TBA
+* https://github.com/api3dao/oev-docs/issues/131
 
 ##### Pull Requests
 
 1. https://github.com/Swifty9/Maverick-AI/pull/96
-1. TBA
+1. https://github.com/api3dao/oev-docs/pull/132
 
 ##### Blog Posts
 
-1. TBA
-2. TBA
+1. [Release 0.3 - Maverick-AI PR](https://dev.to/cduarte3/release-03-maverick-ai-pr-ep1)
+2. [Release 0.3 - OEV-docs PR](https://dev.to/cduarte3/release-03-oev-docs-pr-3eno)
 ***
 
 #### [Add00](https://github.com/Add00) - Adam Davis
