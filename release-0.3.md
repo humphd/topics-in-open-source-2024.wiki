@@ -324,7 +324,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/peterdanwan/contributing-to-expressjs-2088
-2. https://student.blog.com/release-0.3-pr-2
+2. https://dev.to/peterdanwan/working-on-a-browser-extension-40bc
 
 ***
 
