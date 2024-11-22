@@ -477,3 +477,17 @@ Add your information and links below:
 1. WIP
 
 ***
+
+#### [aldrin312](https://github.com/aldrin312) - Aldrin Fernandez
+
+##### Issues
+
+* https://github.com/move-fast-and-break-things/aibyss/issues/50
+
+##### Pull Requests
+
+* https://github.com/move-fast-and-break-things/aibyss/pull/78
+
+##### Blog Posts
+ 
+1. [Resizing screens](https://dev.to/aldrin312/resizing-of-screens-for-a-ai-based-game-4ol3)
