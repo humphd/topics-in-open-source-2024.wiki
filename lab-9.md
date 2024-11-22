@@ -122,3 +122,4 @@ When you have completed all the requirements above, please add your details to t
 | Harshil | TBD | https://pypi.org/project/resume-enhancer |
 | Peter Wan | TBD | <https://www.npmjs.com/package/gimme_readme> |
 | Krinskumar Vaghasia | [Blog](https://dev.to/krinskumar/releasing-my-open-source-project-4aa) | [package](https://www.npmjs.com/package/scrappy-cli) 
+| Arina Kolodeznikova | TBD | https://pypi.org/project/addcom/
