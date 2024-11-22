@@ -121,3 +121,4 @@ When you have completed all the requirements above, please add your details to t
 | Theo | TBD | https://crates.io/crates/mastermind-cli |
 | Harshil | TBD | https://pypi.org/project/resume-enhancer |
 | Peter Wan | TBD | <https://www.npmjs.com/package/gimme_readme> |
+| Krinskumar Vaghasia | [Blog](https://dev.to/krinskumar/releasing-my-open-source-project-4aa) | [package](https://www.npmjs.com/package/scrappy-cli) 
