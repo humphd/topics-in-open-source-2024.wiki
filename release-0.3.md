@@ -493,4 +493,4 @@ Add your information and links below:
 ##### Blog Posts
  
 1. [Resizing screens](https://dev.to/aldrin312/resizing-of-screens-for-a-ai-based-game-4ol3)
-2. WIP
+2. [Zooming and Panning](https://dev.to/aldrin312/zooming-and-panning-25j1)
