@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Arina Kolodeznikova | TBD | https://pypi.org/project/addcom/
 | Christian Duarte | [Lab 9 - NPM Release](https://dev.to/cduarte3/lab-9-npm-release-32mj) | https://www.npmjs.com/package/f2read
 | Liam Hutchinson | TBD | https://www.npmjs.com/package/auto-readme-liam
+| Henrique Sagara | [ReadmeGenie Release](https://dev.to/htsagara/readmegenie-is-ready-for-you-automating-releases-with-github-actions-4fmn) | [ReadmeGenie 1.0.0](https://test.pypi.org/project/ReadmeGenie/)
