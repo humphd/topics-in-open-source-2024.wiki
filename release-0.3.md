@@ -488,7 +488,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/move-fast-and-break-things/aibyss/pull/78
-2. WIP
+2. https://github.com/move-fast-and-break-things/aibyss/pull/81
 
 ##### Blog Posts
  
