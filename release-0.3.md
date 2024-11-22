@@ -483,11 +483,14 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/move-fast-and-break-things/aibyss/issues/50
+* https://github.com/move-fast-and-break-things/aibyss/issues/48
 
 ##### Pull Requests
 
-* https://github.com/move-fast-and-break-things/aibyss/pull/78
+1. https://github.com/move-fast-and-break-things/aibyss/pull/78
+2. WIP
 
 ##### Blog Posts
  
 1. [Resizing screens](https://dev.to/aldrin312/resizing-of-screens-for-a-ai-based-game-4ol3)
+2. WIP
