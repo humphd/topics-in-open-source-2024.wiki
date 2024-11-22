@@ -116,7 +116,7 @@ When you have completed all the requirements above, please add your details to t
 | Abdullah Al Mamun Fahim | [Explainer.js Release 1.0.0](https://dev.to/aamfahim/explainerjs-release-100-1f1b) | https://www.npmjs.com/package/explainer.js |
 | Uday Rana | https://dev.to/udayrana/publishing-to-npm-for-the-first-time-59ch | https://www.npmjs.com/package/@uday-rana/codeshift |
 | Anh Chien Vu | [Production Release Workflow](https://dev.to/anhchienvu/vshell-production-release-workflow-48bm) | https://www.npmjs.com/package/vshell|
-| Bregwin Jogi | TBD | https://www.npmjs.com/package/refactorcode |
+| Bregwin Jogi | [Publish to NPM](https://dev.to/bregwin/how-to-publish-your-nodejs-package-to-npm-2gc3) | https://www.npmjs.com/package/refactorcode |
 | Cleo Buenaventura | TBD | https://www.npmjs.com/package/genereadme |
 | Theo | TBD | https://crates.io/crates/mastermind-cli |
 | Harshil | TBD | https://pypi.org/project/resume-enhancer |
