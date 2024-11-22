@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 | Peter Wan | [Re-publishing gimme_readme to npm with GitHub Actions](https://dev.to/peterdanwan/re-publishing-gimmereadme-to-npm-with-github-actions-23cd) | <https://www.npmjs.com/package/gimme_readme> |
 | Krinskumar Vaghasia | [Blog](https://dev.to/krinskumar/releasing-my-open-source-project-4aa) | [package](https://www.npmjs.com/package/scrappy-cli) 
 | Arina Kolodeznikova | TBD | https://pypi.org/project/addcom/
+| Christian Duarte | [Lab 9 - NPM Release](https://dev.to/cduarte3/lab-9-npm-release-32mj) | https://www.npmjs.com/package/f2read
