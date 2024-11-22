@@ -120,6 +120,6 @@ When you have completed all the requirements above, please add your details to t
 | Cleo Buenaventura | TBD | https://www.npmjs.com/package/genereadme |
 | Theo | TBD | https://crates.io/crates/mastermind-cli |
 | Harshil | TBD | https://pypi.org/project/resume-enhancer |
-| Peter Wan | TBD | <https://www.npmjs.com/package/gimme_readme> |
+| Peter Wan | [Re-publishing gimme_readme to npm with GitHub Actions](https://dev.to/peterdanwan/re-publishing-gimmereadme-to-npm-with-github-actions-23cd) | <https://www.npmjs.com/package/gimme_readme> |
 | Krinskumar Vaghasia | [Blog](https://dev.to/krinskumar/releasing-my-open-source-project-4aa) | [package](https://www.npmjs.com/package/scrappy-cli) 
 | Arina Kolodeznikova | TBD | https://pypi.org/project/addcom/
