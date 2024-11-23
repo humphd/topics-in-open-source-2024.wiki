@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Kannav Sethi | [Blog](https://dev.to/kannav02/publishing-my-tool-55kd) | https://www.npmjs.com/package/dialect-morph 
 | Aldrin Fernandez | [Publishing to npm!!](https://dev.to/aldrin312/publishing-to-npm-153i) | https://www.npmjs.com/package/autocomment |
 | Adam Davis | [Releasing a Package](https://dev.to/add00_3/releasing-a-package-2j44) | https://www.npmjs.com/package/docbot |
+| Rong Chen | [blog](https://dev.to/elisassa/osd-lab9-1mob) | https://pypi.org/project/code-formatter-advisor/ |
