@@ -185,12 +185,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/The-OpenROAD-Project/ORAssistant/pull/101
-1. https://github.com/tarasglek/chatcraft.org/pull/740
+2. https://github.com/tarasglek/chatcraft.org/pull/740
 
 ##### Blog Posts
 
-1. In progress
-1. In progress
+1. https://dev.to/kannav02/contributing-to-orassistant-22o2
+2. https://dev.to/kannav02/contributing-to-chatcraft-2n61
 
 
 ***
