@@ -494,3 +494,18 @@ Add your information and links below:
  
 1. [Resizing screens](https://dev.to/aldrin312/resizing-of-screens-for-a-ai-based-game-4ol3)
 2. [Zooming and Panning](https://dev.to/aldrin312/zooming-and-panning-25j1)
+
+#### [Tasbi03](https://github.com/tasbi03) - Tasbi Tasbi
+
+##### Issues
+
+* https://github.com/React-ChatBotify-Plugins/input-validator/issues/1
+
+##### Pull Requests
+
+* https://github.com/React-ChatBotify-Plugins/input-validator/pull/2
+
+
+##### Blog Posts
+ 
+* [Sailing the TypeScript Seas: My Adventure Adding File Upload Validation to React Chatbotifys](https://dev.to/tasbi03/sailing-the-typescript-seas-my-adventure-adding-file-upload-validation-to-react-chatbotify-3mim)
