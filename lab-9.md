@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Liam Hutchinson | TBD | https://www.npmjs.com/package/auto-readme-liam
 | Henrique Sagara | [ReadmeGenie Release](https://dev.to/htsagara/readmegenie-is-ready-for-you-automating-releases-with-github-actions-4fmn) | [ReadmeGenie 1.0.0](https://test.pypi.org/project/ReadmeGenie/)
 | Hyunjin Shin | [Blog Post](https://dev.to/jinger-ale/osd600-lab09-1d6a) | [Code-Mage 1.1.2](https://pypi.org/project/code-mage/)
+| Lily Huang | [Blog](https://vriskaserket2.wordpress.com/2024/11/22/lab-9/) | [npm](https://www.npmjs.com/package/rat-assistant)
