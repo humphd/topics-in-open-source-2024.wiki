@@ -129,3 +129,4 @@ When you have completed all the requirements above, please add your details to t
 | Hyunjin Shin | [Blog Post](https://dev.to/jinger-ale/osd600-lab09-1d6a) | [Code-Mage 1.1.2](https://pypi.org/project/code-mage/)
 | Lily Huang | [Blog](https://vriskaserket2.wordpress.com/2024/11/22/lab-9/) | [npm](https://www.npmjs.com/package/rat-assistant) |
 | Mayank Kumar | [Blog](https://dev.to/mayankpareek/releasing-dev-mate-cli-on-npm-3bnn) | https://www.npmjs.com/package/dev-mate-cli
+| Kannav Sethi | [Blog](https://dev.to/kannav02/publishing-my-tool-55kd) | https://www.npmjs.com/package/dialect-morph
