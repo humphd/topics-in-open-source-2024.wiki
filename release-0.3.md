@@ -193,6 +193,8 @@ Add your information and links below:
 1. In progress
 
 
+***
+
 #### [Hyunjin's github](https://github.com/gitdevjin) - HyunjinShin
 
 ##### Issues
