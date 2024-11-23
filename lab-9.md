@@ -134,3 +134,4 @@ When you have completed all the requirements above, please add your details to t
 | Adam Davis | [Releasing a Package](https://dev.to/add00_3/releasing-a-package-2j44) | https://www.npmjs.com/package/docbot |
 | Rong Chen | [blog](https://dev.to/elisassa/osd-lab9-1mob) | https://pypi.org/project/code-formatter-advisor/ |
 | Vinh Nhan | [Blog](https://dev.to/vinhyan/choosing-npm-for-release-management-5047) | [barrierless - npm](https://www.npmjs.com/package/barrierless) |
+| Fahad Ali Khan | [Blog](https://dev.to/fahadalikhanca/streamlining-c-project-releases-with-cmake-and-vcpkg-225p) | [PR to Vcpkg](https://github.com/microsoft/vcpkg/pull/42334) |
