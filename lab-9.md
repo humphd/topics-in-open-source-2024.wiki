@@ -130,4 +130,5 @@ When you have completed all the requirements above, please add your details to t
 | Lily Huang | [Blog](https://vriskaserket2.wordpress.com/2024/11/22/lab-9/) | [npm](https://www.npmjs.com/package/rat-assistant) |
 | Mayank Kumar | [Blog](https://dev.to/mayankpareek/releasing-dev-mate-cli-on-npm-3bnn) | https://www.npmjs.com/package/dev-mate-cli
 | Kannav Sethi | [Blog](https://dev.to/kannav02/publishing-my-tool-55kd) | https://www.npmjs.com/package/dialect-morph 
-| Aldrin Fernandez | [Publishing to npm!!](https://dev.to/aldrin312/publishing-to-npm-153i) | https://www.npmjs.com/package/autocomment
+| Aldrin Fernandez | [Publishing to npm!!](https://dev.to/aldrin312/publishing-to-npm-153i) | https://www.npmjs.com/package/autocomment |
+| Adam Davis | [Releasing a Package](https://dev.to/add00_3/releasing-a-package-2j44) | https://www.npmjs.com/package/docbot |
