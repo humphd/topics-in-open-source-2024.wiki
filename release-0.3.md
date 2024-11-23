@@ -175,6 +175,24 @@ Add your information and links below:
 
 ***
 
+#### [Kannav02](https://github.com/Kannav02) - Kannav Sethi
+
+##### Issues
+
+* https://github.com/The-OpenROAD-Project/ORAssistant/issues/75
+* https://github.com/tarasglek/chatcraft.org/issues/718
+
+##### Pull Requests
+
+1. https://github.com/The-OpenROAD-Project/ORAssistant/pull/101
+1. https://github.com/tarasglek/chatcraft.org/pull/740
+
+##### Blog Posts
+
+1. In progress
+1. In progress
+
+
 #### [Hyunjin's github](https://github.com/gitdevjin) - HyunjinShin
 
 ##### Issues
