@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 | Aldrin Fernandez | [Publishing to npm!!](https://dev.to/aldrin312/publishing-to-npm-153i) | https://www.npmjs.com/package/autocomment |
 | Adam Davis | [Releasing a Package](https://dev.to/add00_3/releasing-a-package-2j44) | https://www.npmjs.com/package/docbot |
 | Rong Chen | [blog](https://dev.to/elisassa/osd-lab9-1mob) | https://pypi.org/project/code-formatter-advisor/ |
+| Vinh Nhan | [Blog](https://dev.to/vinhyan/choosing-npm-for-release-management-5047) | [barrierless - npm](https://www.npmjs.com/package/barrierless) |
