@@ -32,7 +32,6 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 7. [[Lab 7|lab-7]]
 8. [[Lab 8|lab-8]]
 9. [[Lab 9|lab-9]]
-10. [[Lab 10|lab-10]]
 
 ## Releases
 
