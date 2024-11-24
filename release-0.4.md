@@ -74,3 +74,25 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [hpatel292-seneca](https://github.com/hpatel292-seneca) - Harshil
+
+##### Issues
+
+* https://github.com/nodejs/node/issues/55922
+* https://github.com/tarasglek/chatcraft.org/issues/747
+* https://github.com/tarasglek/chatcraft.org/issues/746
+
+##### Pull Requests
+
+1. https://github.com/nodejs/node/pull/55964
+2. https://github.com/tarasglek/chatcraft.org/pull/751
+3. https://github.com/tarasglek/chatcraft.org/pull/750
+
+##### Blog Posts
+
+1. Planning: https://dev.to/harshil_patel/contributing-to-nodejs-improving-test-runner-coverage-reporting-kmg
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
