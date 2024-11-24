@@ -95,4 +95,27 @@ Add your information and links below:
 1. Progress: https://student.blog.com/0.4-progress
 1. Release: https://student.blog.com/0.4-release
 
+---
+
+#### [fadingNA](https://github.com/fadingNA) - Nonthachai Plodthong
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/701
+* https://github.com/arc53/DocsGPT/issues/1451
+* https://github.com/arc53/DocsGPT/issues/1440
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/752
+2. In planning
+3. https://github.com/arc53/DocsGPT/pull/1442
+
+##### Blog Posts
+
+1. Planning: ..
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+
 ***
