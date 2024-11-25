@@ -133,7 +133,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/theoforger/hurl-ive-come-to-bargain-4lpf
-2. 
+2. https://dev.to/theoforger/going-with-mattermost-49hl
 
 ***
 #### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
