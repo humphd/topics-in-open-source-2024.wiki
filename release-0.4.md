@@ -153,3 +153,19 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/htsagara/continue-contributing-to-open-source-projects-3460
+
+---
+#### [AnhChienVU](https://github.com/AnhChienVu) - Anh Chien Vu
+
+##### Issues
+
+* [Issue 1](https://github.com/code-charity/youtube/issues/294)
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: https://dev.to/anhchienvu/exploring-improvedtube-a-beginners-journey-into-open-source-chrome-extensions-1ido
+
