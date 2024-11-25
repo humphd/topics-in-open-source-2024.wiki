@@ -132,7 +132,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/theoforger/hurl-ive-come-to-bargain-4lpf
+2. 
 
 ***
 #### [lilyhuang-github](https://github.com/lilyhuang-github) - Lily Huang
