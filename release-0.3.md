@@ -433,7 +433,6 @@ Add your information and links below:
 
 * https://github.com/mattermost/mattermost/issues/29334
 * https://github.com/jnsahaj/lumen/issues/24
-* https://github.com/anfragment/zen/issues/130 (Notable issue, without PR mentioned in the **blog**)
 
 ##### Pull Requests
 
@@ -442,8 +441,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBA
-2. TBA
+1. [Open-Source Development is Amazing!](https://dev.to/amullagaliev/open-source-development-is-amazing-4gho)
+
 ***
 #### [cduarte3](https://github.com/cduarte3) - Christian Duarte
 
