@@ -169,3 +169,22 @@ Add your information and links below:
 
 1. Planning: https://dev.to/anhchienvu/exploring-improvedtube-a-beginners-journey-into-open-source-chrome-extensions-1ido
 
+---
+#### [TheoForger](https://github.com/theoforger) - Theo
+
+##### Issues
+
+- https://github.com/Orange-OpenSource/hurl/issues/2144
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning:
+2. Progress:
+3. Release:
+
+---
+
