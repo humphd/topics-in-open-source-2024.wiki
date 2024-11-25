@@ -432,13 +432,13 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/mattermost/mattermost/issues/29334
+* https://github.com/jnsahaj/lumen/issues/24
 * https://github.com/anfragment/zen/issues/130 (Notable issue, without PR mentioned in the **blog**)
-* TBA
 
 ##### Pull Requests
 
 1. https://github.com/mattermost/mattermost/pull/29346
-1. TBA
+1. https://github.com/jnsahaj/lumen/pull/33
 
 ##### Blog Posts
 
