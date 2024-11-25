@@ -138,3 +138,18 @@ Add your information and links below:
 
 
 ***
+
+---
+#### [HTSagara](https://github.com/HTSagara) - Henrique Sagara
+
+##### Issues
+
+* TBD
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: https://dev.to/htsagara/continue-contributing-to-open-source-projects-3460
