@@ -119,3 +119,22 @@ Add your information and links below:
 
 
 ***
+
+---
+
+#### [Mounayer](https://github.com/Mounayer) - Majd Al Mnayer
+
+##### Issues
+
+* TBD
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-1-4039
+
+
+***
