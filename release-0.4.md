@@ -225,4 +225,21 @@ Add your information and links below:
 2. Progress: https://student.blog.com/0.4-progress
 3. Release: https://student.blog.com/0.4-release
 
-***
+---
+#### [Brokoli777](https://github.com/brokoli777) - Bregwin Jogi
+
+##### Issues
+
+* [Issue 1](https://github.com/brave/brave-browser/issues/24120)
+* [Issue 2](https://github.com/github/issue-metrics/issues/417)
+
+##### Pull Requests
+
+1. https://github.com/brave/brave-core/pull/26682
+2. https://github.com/github/issue-metrics/pull/431
+
+##### Blog Posts
+
+1. TBD
+
+---
