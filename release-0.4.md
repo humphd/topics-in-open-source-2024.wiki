@@ -230,8 +230,8 @@ Add your information and links below:
 
 ##### Issues
 
-* [Issue 1](https://github.com/brave/brave-browser/issues/24120)
-* [Issue 2](https://github.com/github/issue-metrics/issues/417)
+* https://github.com/brave/brave-browser/issues/24120
+* https://github.com/github/issue-metrics/issues/417
 
 ##### Pull Requests
 
