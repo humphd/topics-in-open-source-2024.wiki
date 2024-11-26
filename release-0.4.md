@@ -204,3 +204,25 @@ Add your information and links below:
 2. Progress:
 3. Release:
 ---
+
+#### [aamfahim](https://github.com/aamfahim) - Abdullah Al Mamun Fahim
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+2. https://github.com/example2/pull/2
+3. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. Planning: https://dev.to/aamfahim/release-04-planning-15nh
+2. Progress: https://student.blog.com/0.4-progress
+3. Release: https://student.blog.com/0.4-release
+
+***
