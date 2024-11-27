@@ -243,3 +243,25 @@ Add your information and links below:
 1. TBD
 
 ---
+
+#### [cleobnvntra](https://github.com/cleobnvntra) - Cleo Buenaventura
+
+##### Issues
+
+* TBD
+* TBD
+* TBD
+
+##### Pull Requests
+
+1. TBD
+2. TBD
+3. TBD
+
+##### Blog Posts
+
+1. Planning: [A Final Challenge: The Planning Phase](https://dev.to/cleobnvntra/a-final-challenge-the-planning-phase-2p10)
+2. Progress: TBD
+3. Release: TBD
+
+---
