@@ -261,3 +261,21 @@ Add your information and links below:
 3. Release: TBD
 
 ---
+
+#### [aldrin312](https://github.com/aldrin312)
+
+##### Issues
+
+* https://github.com/move-fast-and-break-things/aibyss/issues/84
+
+##### Pull Requests
+
+- TBD
+
+##### Blog Posts
+
+1. Planning: [Planning Phase](https://dev.to/aldrin312/planning-phase-1mfl)
+2. Progress: TBD
+3. Release: TBD
+
+---
