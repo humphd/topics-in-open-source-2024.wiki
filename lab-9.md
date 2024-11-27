@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Fahad Ali Khan | [Blog](https://dev.to/fahadalikhanca/streamlining-c-project-releases-with-cmake-and-vcpkg-225p) | [PR to Vcpkg](https://github.com/microsoft/vcpkg/pull/42334) |
 | Amir Mullagaliev | [PolyglotCode Published, But...](https://dev.to/amullagaliev/polyglotcode-published-but-3nni) | [Maven Central Repository](https://central.sonatype.com/artifact/io.github.mulla028/PolyglotCode) |
 | Ajo George | [Blog](https://dev.to/ajogseneca/docbot-is-out--3c5n)| https://pypi.org/project/docbot-ai/ |
+|Tasbi Tasbi| [Blog](https://dev.to/tasbi03/my-aha-moment-packed-journey-to-releasing-readcraft-3im1) | https://pypi.org/project/readcraft/ |
