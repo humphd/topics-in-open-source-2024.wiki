@@ -248,7 +248,7 @@ Add your information and links below:
 
 ##### Issues
 
-* TBD
+* https://github.com/onlook-dev/onlook/issues/799
 * TBD
 * TBD
 
