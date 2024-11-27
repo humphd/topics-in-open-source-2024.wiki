@@ -92,7 +92,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/harshil_patel/contributing-to-nodejs-improving-test-runner-coverage-reporting-kmg
-1. Progress: https://student.blog.com/0.4-progress
+1. Progress: https://dev.to/harshil_patel/contributing-to-nodejs-implementing-dynamic-colors-for-test-runner-diagnostics-23-4len
 1. Release: https://student.blog.com/0.4-release
 
 ---
