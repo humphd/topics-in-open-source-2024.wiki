@@ -249,14 +249,10 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/onlook-dev/onlook/issues/799
-* TBD
-* TBD
 
 ##### Pull Requests
 
 1. TBD
-2. TBD
-3. TBD
 
 ##### Blog Posts
 
