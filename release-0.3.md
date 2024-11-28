@@ -530,6 +530,8 @@ Add your information and links below:
  
 * [Sailing the TypeScript Seas: My Adventure Adding File Upload Validation to React Chatbotifys](https://dev.to/tasbi03/sailing-the-typescript-seas-my-adventure-adding-file-upload-validation-to-react-chatbotify-3mim)
 
+***
+
 #### [uday-rana](https://github.com/uday-rana) - Uday Rana
 
 **Note:** Only doing one Issue / PR because this issue is really big
@@ -545,5 +547,3 @@ Add your information and links below:
 ##### Blog Posts
 
 * TBD
-
-***
