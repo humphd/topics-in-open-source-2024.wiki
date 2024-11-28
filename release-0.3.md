@@ -534,12 +534,12 @@ Add your information and links below:
 
 ##### Issues
 
-* mattermost/mattermost#26504
+* [mattermost/mattermost#26504](https://github.com/mattermost/mattermost/issues/26504)
 * Only doing one Issue / PR because this issue is really big
 
 ##### Pull Requests
 
-* mattermost/mattermost#29414
+* [mattermost/mattermost#29414](https://github.com/mattermost/mattermost/pull/29414)
 
 ##### Blog Posts
 
