@@ -532,10 +532,11 @@ Add your information and links below:
 
 #### [uday-rana](https://github.com/uday-rana) - Uday Rana
 
+**Note:** Only doing one Issue / PR because this issue is really big
+
 ##### Issues
 
 * [mattermost/mattermost#26504](https://github.com/mattermost/mattermost/issues/26504)
-* Only doing one Issue / PR because this issue is really big
 
 ##### Pull Requests
 
