@@ -108,7 +108,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/tarasglek/chatcraft.org/pull/752
-2. In planning
+2. https://github.com/arc53/DocsGPT/pull/1462
 3. https://github.com/arc53/DocsGPT/pull/1442
 
 ##### Blog Posts
