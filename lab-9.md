@@ -118,7 +118,7 @@ When you have completed all the requirements above, please add your details to t
 | Anh Chien Vu | [Production Release Workflow](https://dev.to/anhchienvu/vshell-production-release-workflow-48bm) | https://www.npmjs.com/package/vshell|
 | Bregwin Jogi | [Publish to NPM](https://dev.to/bregwin/how-to-publish-your-nodejs-package-to-npm-2gc3) | https://www.npmjs.com/package/refactorcode |
 | Cleo Buenaventura | [Releasing GENEREADME](https://dev.to/cleobnvntra/releasing-genereadme-v100-4fi5) | https://www.npmjs.com/package/genereadme |
-| Theo | TBD | https://crates.io/crates/mastermind-cli |
+| Theo | [My First Publish to crates.io (and cross compilation)](https://dev.to/theoforger/my-first-publish-to-cratesio-and-cross-compilation-3a6o) | https://crates.io/crates/mastermind-cli |
 | Harshil | https://dev.to/harshil_patel/publishing-resume-enhancer-to-pypi-372l | https://pypi.org/project/resume-enhancer |
 | Peter Wan | [Re-publishing gimme_readme to npm with GitHub Actions](https://dev.to/peterdanwan/re-publishing-gimmereadme-to-npm-with-github-actions-23cd) | <https://www.npmjs.com/package/gimme_readme> |
 | Krinskumar Vaghasia | [Blog](https://dev.to/krinskumar/releasing-my-open-source-project-4aa) | [package](https://www.npmjs.com/package/scrappy-cli) 
