@@ -513,7 +513,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. WIP
+1. [Blog](https://dev.to/vinhyan/fixing-sorting-and-visibility-issues-a-development-diary-in-open-source-projects-8ai)
 
 ***
 
