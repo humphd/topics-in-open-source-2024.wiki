@@ -330,6 +330,24 @@ Add your information and links below:
 
 ***
 
+#### [Madhur Saluja](https://github.com/MadhurSaluja) - Madhur Saluja
+
+##### Issues
+
+* https://github.com/tjtanjin/react-chatbotify/issues/148
+* https://github.com/tjtanjin/react-chatbotify/issues/164
+
+##### Pull Requests
+
+1. https://github.com/tjtanjin/react-chatbotify/pull/278
+2. https://github.com/tjtanjin/react-chatbotify/pull/279
+
+##### Blog Posts
+
+1. [Blog](https://dev.to/msaluja/debugging-and-fixing-a-complex-jest-test-case-in-react-aok)
+
+***
+
 #### [peterdanwan](https://github.com/peterdanwan) - Peter Wan
 
 ##### Issues
