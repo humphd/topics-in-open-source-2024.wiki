@@ -320,7 +320,7 @@ Add your information and links below:
 
 ***
 
-#### [GitHubUserName](https://github.com/GitHubUserName) - Peter Wan
+#### [peterdanwan](https://github.com/peterdanwan) - Peter Wan
 
 ##### Issues
 
