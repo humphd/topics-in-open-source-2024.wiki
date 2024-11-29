@@ -263,6 +263,7 @@ Add your information and links below:
 
 1. https://dev.to/bregwin/working-on-new-open-source-projects-release-04-part-1-28i0
 2. https://dev.to/bregwin/working-on-new-open-source-projects-release-04-part-2-195p
+3. https://dev.to/bregwin/the-end-of-the-beginning-my-open-source-journey-so-far-3oid
 
 ---
 
