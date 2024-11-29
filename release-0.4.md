@@ -261,7 +261,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/bregwin/working-on-new-open-source-projects-release-04-part-1-28i0
+2. https://dev.to/bregwin/working-on-new-open-source-projects-release-04-part-2-195p
 
 ---
 
