@@ -319,3 +319,21 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Peter Wan
+
+##### Issues
+
+* https://github.com/code-charity/youtube/issues/2634
+
+##### Pull Requests
+
+1. https://github.com/code-charity/youtube/pull/2684
+
+##### Blog Posts
+
+1. Planning: https://dev.to/peterdanwan/learning-by-doing-working-on-improvedtube-4pbe
+2. Progress: https://student.blog.com/0.4-progress
+3. Release: https://student.blog.com/0.4-release
+
+***
