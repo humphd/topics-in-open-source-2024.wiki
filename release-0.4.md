@@ -251,15 +251,17 @@ Add your information and links below:
 
 * https://github.com/brave/brave-browser/issues/24120
 * https://github.com/github/issue-metrics/issues/417
+* https://github.com/apple/ml-mdm/issues/46
 
 ##### Pull Requests
 
 1. https://github.com/brave/brave-core/pull/26682
 2. https://github.com/github/issue-metrics/pull/431
+3. https://github.com/apple/ml-mdm/pull/50
 
 ##### Blog Posts
 
-1. TBD
+1. 
 
 ---
 
