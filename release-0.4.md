@@ -126,15 +126,16 @@ Add your information and links below:
 
 ##### Issues
 
-* TBD
+* https://github.com/huggingface/chat-ui/issues/1592
 
 ##### Pull Requests
 
-1. TBD
+1. https://github.com/huggingface/chat-ui/pull/1562
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-1-4039
+2. Progress: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-2-d0d
 
 
 ***
