@@ -356,3 +356,25 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [arilloid](https://github.com/arilloid) - Arina Koldodeznikova
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. Planning: https://student.blog.com/0.4-planning
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
