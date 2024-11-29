@@ -381,4 +381,23 @@ Add your information and links below:
 1. Progress: https://student.blog.com/0.4-progress
 1. Release: https://student.blog.com/0.4-release
 
+
+***
+
+#### [Liam](https://github.com/mpa-LHutchinson) - Liam
+
+##### Issues
+
+* 
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: TBD
+2. Progress: TBD
+3. Release: TBD
+
 ***
