@@ -504,11 +504,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/numerique-gouv/impress/issues/397
+* https://github.com/FreiFahren/FreiFahren/issues/300
 
 ##### Pull Requests
 
 1. https://github.com/numerique-gouv/impress/pull/441
-2. WIP
+2. https://github.com/FreiFahren/FreiFahren/pull/320
 
 ##### Blog Posts
 
