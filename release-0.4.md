@@ -337,3 +337,21 @@ Add your information and links below:
 3. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [krinskumar](https://github.com/KrinsKumar) - Krinskumar
+
+##### Issues
+
+* https://github.com/activitypods/activitypods/issues/348
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: https://dev.to/krinskumar/04-week-1-objectives-3a00
+2. Progress: TBD
+3. Release: TBD
+
+***
