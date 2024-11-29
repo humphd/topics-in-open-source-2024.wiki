@@ -397,7 +397,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: TBD
+1. Planning: https://dev.to/mpalhutchinson/week-13-release-04-planning-3fmj
 2. Progress: TBD
 3. Release: TBD
 
