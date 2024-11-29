@@ -140,6 +140,23 @@ Add your information and links below:
 ***
 
 ---
+#### [Kannav02](https://github.com/Kannav02) - Kannav Sethi
+
+##### Issues
+
+* https://github.com/The-OpenROAD-Project/ORAssistant/issues/75
+* https://github.com/The-OpenROAD-Project/ORAssistant/issues/108
+
+##### Pull Requests
+
+1. https://github.com/The-OpenROAD-Project/ORAssistant/pull/107
+
+##### Blog Posts
+
+1. Planning: https://dev.to/kannav02/planning-to-resolve-automatic-feedback-loop-4fgd
+2. Progress: https://dev.to/kannav02/progress-on-automatic-feedback-loop-1e43
+
+---
 #### [HTSagara](https://github.com/HTSagara) - Henrique Sagara
 
 ##### Issues
