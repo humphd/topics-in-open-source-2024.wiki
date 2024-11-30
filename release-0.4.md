@@ -114,7 +114,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Plans before code](https://dev.to/fadingna/dare-to-challenge-hard-thing-5blb)
-1. Progress: https://student.blog.com/0.4-progress
+1. Progress: [Progress of Pull Requests](https://dev.to/fadingna/progress-on-contributions-3nnh)
 1. Release: https://student.blog.com/0.4-release
 
 
