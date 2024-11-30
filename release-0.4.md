@@ -424,3 +424,22 @@ Add your information and links below:
 1. Progress: https://student.blog.com/0.4-progress
 1. Release: https://student.blog.com/0.4-release
 
+***
+
+#### [ajogseneca](https://github.com/ajogseneca) - Ajo George
+
+##### Issues
+
+* 
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: [Plan](https://dev.to/ajogseneca/topics-in-open-source-final-run--44g2)
+2. Progress: TBD
+3. Release: TBD
+
+***
