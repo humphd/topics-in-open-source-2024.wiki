@@ -331,15 +331,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/code-charity/youtube/issues/2634
+* https://github.com/code-charity/youtube/issues/2700
 
 ##### Pull Requests
 
 1. https://github.com/code-charity/youtube/pull/2684
+2. https://github.com/code-charity/youtube/pull/2701
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/peterdanwan/learning-by-doing-working-on-improvedtube-4pbe
-2. Progress: https://student.blog.com/0.4-progress
+2. Progress: https://dev.to/peterdanwan/continuous-contributions-10p
 3. Release: https://student.blog.com/0.4-release
 
 ***
