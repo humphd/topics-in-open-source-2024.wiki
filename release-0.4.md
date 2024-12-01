@@ -447,3 +447,21 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [gitdevjin](https://github.com/ajogseneca) - Hyunjin Shin
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/626
+
+##### Pull Requests
+
+1. TBD
+
+##### Blog Posts
+
+1. Planning: [Plan](https://dev.to/jinger-ale/project-chronicles-release-04-58g8)
+2. Progress: TBD
+3. Release: TBD
+
+***
