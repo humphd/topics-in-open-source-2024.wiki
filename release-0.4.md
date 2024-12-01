@@ -448,7 +448,7 @@ Add your information and links below:
 
 ***
 
-#### [gitdevjin](https://github.com/ajogseneca) - Hyunjin Shin
+#### [gitdevjin](https://github.com/gitdevjin) - Hyunjin Shin
 
 ##### Issues
 
