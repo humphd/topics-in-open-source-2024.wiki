@@ -565,4 +565,4 @@ Add your information and links below:
 
 ##### Blog Posts
 
-* TBD
+* [Contributing to Mattermost - I said ":D", not "😄"](https://dev.to/udayrana/contributing-to-mattermost-i-said-d-not--2i2m)
