@@ -337,9 +337,7 @@ Add your information and links below:
 
 1. https://github.com/code-charity/youtube/pull/2684
 2. https://github.com/code-charity/youtube/pull/2701
-
-Small fixes (unrelated to blogs):
-- https://github.com/code-charity/youtube/pull/2694
+3. https://github.com/code-charity/youtube/pull/2694
 
 ##### Blog Posts
 
