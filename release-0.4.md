@@ -332,6 +332,7 @@ Add your information and links below:
 
 1. https://github.com/code-charity/youtube/issues/2634
 2. https://github.com/code-charity/youtube/issues/2700
+3. https://github.com/code-charity/youtube/issues/2693
 
 ##### Pull Requests
 
