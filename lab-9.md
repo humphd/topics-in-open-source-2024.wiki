@@ -139,4 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Amir Mullagaliev | [PolyglotCode Published, But...](https://dev.to/amullagaliev/polyglotcode-published-but-3nni) | [Maven Central Repository](https://central.sonatype.com/artifact/io.github.mulla028/PolyglotCode) |
 | Ajo George | [Blog](https://dev.to/ajogseneca/docbot-is-out--3c5n)| https://pypi.org/project/docbot-ai/ |
 |Tasbi Tasbi| [Blog](https://dev.to/tasbi03/my-aha-moment-packed-journey-to-releasing-readcraft-3im1) | https://pypi.org/project/readcraft/ |
-|Inderpreet Singh Parmar| [Blog](https://dev.to/inder4code/releasing-tailor4job-via-npm-4h7l) | [NPM Package (https://www.npmjs.com/package/tailor4job) |
+|Inderpreet Singh Parmar| [Blog](https://dev.to/inder4code/releasing-tailor4job-via-npm-4h7l) | [NPM Package] (https://www.npmjs.com/package/tailor4job) |
