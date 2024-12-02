@@ -474,7 +474,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. <https://github.com/tarasglek/chatcraft.org/pull/745>
+* <https://github.com/tarasglek/chatcraft.org/pull/745>
 
 ##### Blog Posts
 
