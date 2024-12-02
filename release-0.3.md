@@ -345,6 +345,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Blog](https://dev.to/msaluja/debugging-and-fixing-a-complex-jest-test-case-in-react-aok)
+2. [Blog2](https://dev.to/msaluja/tackling-issue-164-enhancing-voiceservice-tests-in-react-chatbotify-4gh3)
 
 ***
 
