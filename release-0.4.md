@@ -220,7 +220,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Final Chapter: Part 1](https://dev.to/amullagaliev/osd-final-chapter-part-1-4a8i)
-2. Progress:
+2. Progress: [Final Chapter: Part 2](https://dev.to/amullagaliev/osd-final-chapter-part-2-584a)
 3. Release:
 ---
 
