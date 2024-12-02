@@ -470,15 +470,15 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/tarasglek/chatcraft.org/issues/722
+* <https://github.com/tarasglek/chatcraft.org/issues/722>
 
 ##### Pull Requests
 
-1. https://github.com/tarasglek/chatcraft.org/pull/745
+1. <https://github.com/tarasglek/chatcraft.org/pull/745>
 
 ##### Blog Posts
 
-1. Planning: TBD
+1. Planning: <https://aryank1511.hashnode.dev/release-4-p1>
 2. Progress: TBD
 3. Release: TBD
 
