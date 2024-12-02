@@ -465,3 +465,21 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [AryanK1511](https://github.com/AryanK1511) - Aryan Khurana
+
+##### Issues
+
+* https://github.com/tarasglek/chatcraft.org/issues/722
+
+##### Pull Requests
+
+1. https://github.com/tarasglek/chatcraft.org/pull/745
+
+##### Blog Posts
+
+1. Planning: TBD
+2. Progress: TBD
+3. Release: TBD
+
+***
