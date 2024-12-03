@@ -356,7 +356,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. DRAFT PR - https://github.com/assemblee-virtuelle/semapps/pull/1337
 
 ##### Blog Posts
 
