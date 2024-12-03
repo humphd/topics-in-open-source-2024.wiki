@@ -296,7 +296,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Planning Phase](https://dev.to/aldrin312/planning-phase-1mfl)
-2. Progress: TBD
+2. Progress: [The Progress](https://dev.to/aldrin312/the-progress-kd2)
 3. Release: TBD
 
 ---
