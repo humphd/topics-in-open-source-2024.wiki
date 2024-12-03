@@ -361,7 +361,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/krinskumar/04-week-1-objectives-3a00
-2. Progress: TBD
+2. Progress: https://dev.to/krinskumar/04-week-2-progress-1i3d
 3. Release: TBD
 
 ***
