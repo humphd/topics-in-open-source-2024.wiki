@@ -163,14 +163,17 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/slackapi/python-slack-sdk/issues/1541
+* https://github.com/slackapi/bolt-python/issues/1204
 
 ##### Pull Requests
 
 1. https://github.com/slackapi/python-slack-sdk/pull/1598
+2. TBC
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/htsagara/continue-contributing-to-open-source-projects-3460
+2. TBC
 
 ---
 #### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
