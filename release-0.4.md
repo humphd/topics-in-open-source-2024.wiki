@@ -278,7 +278,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [A Final Challenge: The Planning Phase](https://dev.to/cleobnvntra/a-final-challenge-the-planning-phase-2p10)
-2. Progress: TBD
+2. Progress: [A Final Challenge: The Progress](https://dev.to/cleobnvntra/a-final-challenge-the-progress-4dn7)
 3. Release: TBD
 
 ---
