@@ -371,9 +371,7 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/example/issues/1
-* https://github.com/example2/issues/2
-* https://github.com/example2/issues/2
+* https://github.com/move-fast-and-break-things/aibyss/issues/42
 
 ##### Pull Requests
 
