@@ -482,3 +482,20 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+#### [vinhyan](https://github.com/vinhyan) - Vinh Nhan
+
+##### Issues
+
+* <https://github.com/CodeForPhilly/clean-and-green-philly/issues/1024>
+
+##### Pull Requests
+
+* TBD
+
+##### Blog Posts
+
+1. Planning: <https://dev.to/vinhyan/contributing-to-open-source-part-1-the-planning-stage-300o>
+2. Progress: TBD
+3. Release: TBD
+
+***
