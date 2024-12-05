@@ -202,6 +202,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Orange-OpenSource/hurl/pull/3481
+2. https://github.com/Orange-OpenSource/hurl/pull/3419 (Continue on the same PR from Release 0.3)
 
 ##### Blog Posts
 
