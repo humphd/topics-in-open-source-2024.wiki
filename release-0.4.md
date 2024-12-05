@@ -480,7 +480,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: <https://aryank1511.hashnode.dev/release-4-p1>
-2. Progress: TBD
+2. Progress: <https://aryank1511.hashnode.dev/release-4-p2>
 3. Release: TBD
 
 ***
