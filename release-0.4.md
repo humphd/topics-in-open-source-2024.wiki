@@ -216,11 +216,11 @@ Add your information and links below:
 
 ##### Issues
 
-1.
+1. https://github.com/JabRef/jabref/issues/12233
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/JabRef/jabref/pull/12266
 
 ##### Blog Posts
 
