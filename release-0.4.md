@@ -136,6 +136,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-1-4039
 2. Progress: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-2-d0d
+3. Release: https://dev.to/majd_almnayer_2101/the-final-stretch-of-my-open-source-journey-part-3-1a2j
 
 
 ***
