@@ -39,7 +39,7 @@ As you work over the coming weeks I will expect you to write 3 blog posts (rough
 
 1. A post in week 1 describing what you will do in 0.4, why you are choosing this work and project, and how you will approach it.  This is a chance to plan your 0.4 and set goals.  Part of your assessment will be how well you are able to achieve these personal goals.  You are in charge, so set yourself up for success.
 1. A post in week 2 giving an update on your progress to date.  What have you done so far?  What are you stuck on?  What have you managed to figure out?  How will you adjust to meet your goals by the end?  Talk about your research and initial learning.
-1. A final post post discussing your results.  How well did you do achieving your goals?  How did you build?  Discuss the technical features of the work, and the methods by which you accomplished it.  What did you learn from this process?  How were you able to leverage and interact with the community to get your problems solved?
+1. A final post discussing your results.  How well did you do achieving your goals?  How did you build?  Discuss the technical features of the work, and the methods by which you accomplished it.  What did you learn from this process?  How were you able to leverage and interact with the community to get your problems solved?
 
 These posts should tell a technical story over the course of three episodes.  Try to add knowledge to the web and be technical in what you write.  If other people did a Google search looking for info about what you did, would your posts help them?
 
