@@ -169,7 +169,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/slackapi/python-slack-sdk/pull/1598
-2. TBC
+2. https://github.com/slackapi/bolt-python/pull/1220
 
 ##### Blog Posts
 
