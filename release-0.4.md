@@ -339,13 +339,13 @@ Add your information and links below:
 1. https://github.com/code-charity/youtube/pull/2684
 2. https://github.com/code-charity/youtube/pull/2701
 3. https://github.com/code-charity/youtube/pull/2694
-4. https://github.com/NirmalScaria/le-git-graph/pull/86
+4. https://github.com/NirmalScaria/le-git-graph/pull/87
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/peterdanwan/learning-by-doing-working-on-improvedtube-4pbe
 2. Progress: https://dev.to/peterdanwan/continuous-contributions-10p
-3. Release: https://student.blog.com/0.4-release
+3. Release: https://dev.to/peterdanwan/coming-full-circle-it-starts-and-ends-with-git-and-github-n9o
 
 ***
 
