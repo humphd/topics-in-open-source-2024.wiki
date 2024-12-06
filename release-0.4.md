@@ -504,7 +504,7 @@ Add your information and links below:
 
 ##### Issues
 
-* TBD
+* https://github.com/litecanvas/games/issues/1
 
 ##### Pull Requests
 
