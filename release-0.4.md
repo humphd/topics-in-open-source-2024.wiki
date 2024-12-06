@@ -174,7 +174,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/htsagara/continue-contributing-to-open-source-projects-3460
-2. TBC
+2. Progress: https://dev.to/htsagara/open-source-collaboration-progress-10hj
 
 ---
 #### [AnhChienVu](https://github.com/AnhChienVu) - Anh Chien Vu
