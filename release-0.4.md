@@ -499,3 +499,21 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [Add00](https://github.com/Add00) - Adam Davis
+
+##### Issues
+
+* TBD
+
+##### Pull Requests
+
+* TBD
+
+##### Blog Posts
+
+1. Planning: [Planning Minesweeper](https://dev.to/add00_3/planning-minesweeper-foh)
+2. Progress: TBD
+3. Release: TBD
+
+***
