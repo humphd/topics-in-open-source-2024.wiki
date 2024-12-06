@@ -321,9 +321,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Blog](https://dev.to/tasbi03/charting-the-course-for-04-setting-sail-for-success-3pcn)
-1. Progress: [Blog] (https://dev.to/tasbi03/week-2-blog-progress-report-on-04-25md)
-1. Release: https://student.blog.com/0.4-release
-
+1. Progress: [Blog](https://dev.to/tasbi03/week-2-blog-progress-report-on-04-25md)
+1. Release: [TBD]()
 ***
 
 #### [peterdanwan](https://github.com/peterdanwan) - Peter Wan
