@@ -185,12 +185,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. [Pull Request](https://github.com/code-charity/youtube/pull/2712/)
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/anhchienvu/exploring-improvedtube-a-beginners-journey-into-open-source-chrome-extensions-1ido
 2. Progress: https://dev.to/anhchienvu/continuous-progress-in-adding-new-feature-for-improvedtub-3nh9
+3. Release: https://dev.to/anhchienvu/create-a-pull-request-for-a-new-feature-of-improvedtub-4fje
 
 ---
 #### [TheoForger](https://github.com/theoforger) - Theo
