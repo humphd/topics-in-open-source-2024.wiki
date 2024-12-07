@@ -157,6 +157,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/kannav02/planning-to-resolve-automatic-feedback-loop-4fgd
 2. Progress: https://dev.to/kannav02/progress-on-automatic-feedback-loop-1e43
+3. Release: https://dev.to/kannav02/reflecting-on-the-orassistant-project-a-journey-of-collaboration-and-technical-growth-56i0
 
 ---
 #### [HTSagara](https://github.com/HTSagara) - Henrique Sagara
