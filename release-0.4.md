@@ -520,3 +520,21 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [cduarte3](https://github.com/cduarte3) - Christian Duarte
+
+##### Issues
+
+* https://github.com/litecanvas/game-engine/issues/90
+
+##### Pull Requests
+
+* TBD
+
+##### Blog Posts
+
+1. Planning: [The Plan](https://dev.to/cduarte3/release-04-the-plan-3hfi)
+2. Progress: [Progress Report](https://dev.to/cduarte3/release-04-progress-report-2cn5)
+3. Release: TBD
+
+***
