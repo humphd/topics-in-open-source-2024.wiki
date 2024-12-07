@@ -402,7 +402,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/mpalhutchinson/week-13-release-04-planning-3fmj
-2. Progress: TBD
+2. Progress: https://dev.to/mpalhutchinson/week-14-release-04-progress-1217
 3. Release: TBD
 
 ***
