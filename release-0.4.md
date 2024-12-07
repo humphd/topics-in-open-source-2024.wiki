@@ -238,17 +238,19 @@ Add your information and links below:
 
 * https://github.com/adrienpoly/rubyvideo/issues/450
 * https://github.com/adrienpoly/rubyvideo/issues/410
+* https://github.com/adrienpoly/rubyvideo/issues/219
 
 ##### Pull Requests
 
 1. https://github.com/adrienpoly/rubyvideo/pull/465
 2. https://github.com/adrienpoly/rubyvideo/pull/467
+3. https://github.com/adrienpoly/rubyvideo/pull/486
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/aamfahim/release-04-planning-15nh
 2. Progress: https://dev.to/aamfahim/release-04-progress-5b2k
-3. Release: 
+3. Release: https://dev.to/aamfahim/release-04-release-13cn
 
 ---
 #### [Brokoli777](https://github.com/brokoli777) - Bregwin Jogi
