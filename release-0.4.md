@@ -434,7 +434,8 @@ Add your information and links below:
 
 ##### Issues
 
-* 
+* https://github.com/computerclubkec/computerclubkec.github.io/issues/158
+
 
 ##### Pull Requests
 
