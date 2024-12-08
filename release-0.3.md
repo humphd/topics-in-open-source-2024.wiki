@@ -567,3 +567,17 @@ Add your information and links below:
 ##### Blog Posts
 
 * [Contributing to Mattermost - I said ":D", not "😄"](https://dev.to/udayrana/contributing-to-mattermost-i-said-d-not--2i2m)
+
+***
+
+### [Fahad Ali Khan](https://github.com/Fahad-Ali-Khan-ca)
+
+#### Issues
+* [Implement Email Sending Feature](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/issues/3)
+
+* [Implement email generator](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/issues/2)
+#### Pull Requests 
+* [Email Sending Feature](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/pull/5)
+* [feat: Extract email generation](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/pull/4)
+#### Blog
+* [Implementing and Integrating Email Automation in a Python Timesheet Project](https://dev.to/fahadalikhanca/implementing-and-integrating-email-automation-in-a-python-timesheet-project-4bbb)
