@@ -361,13 +361,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. DRAFT PR - https://github.com/assemblee-virtuelle/semapps/pull/1337
+1. PR - https://github.com/assemblee-virtuelle/semapps/pull/1337
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/krinskumar/04-week-1-objectives-3a00
 2. Progress: https://dev.to/krinskumar/04-week-2-progress-1i3d
-3. Release: TBD
+3. Release: https://dev.to/krinskumar/04-week-3-results-4f9a
 
 ***
 
