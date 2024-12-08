@@ -442,12 +442,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. [PR ISSUE-158](https://github.com/computerclubkec/computerclubkec.github.io/pull/159)
 
 ##### Blog Posts
 
 1. Planning: [Plan](https://dev.to/ajogseneca/topics-in-open-source-final-run--44g2)
-2. Progress: TBD
+2. Progress: [Progress](https://dev.to/ajogseneca/topics-in-open-source-final-run-part-2-progress-5dp4)
 3. Release: TBD
 
 ***
