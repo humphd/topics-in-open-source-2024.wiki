@@ -353,7 +353,7 @@ Add your information and links below:
 
 ***
 
-#### [krinskumar](https://github.com/KrinsKumar) - Krinskumar
+#### [krinskumar](https://github.com/KrinsKumar) - Krinskumar - Check out how the issue and the PR are in different repos!!
 
 ##### Issues
 
