@@ -376,18 +376,18 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/move-fast-and-break-things/aibyss/issues/42
+* https://github.com/move-fast-and-break-things/aibyss/issues/43
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
-1. https://github.com/example2/pull/3
+1. https://github.com/move-fast-and-break-things/aibyss/pull/90
+2. https://github.com/move-fast-and-break-things/aibyss/pull/92
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/arilloid/the-open-source-finale-pt1-4kkf
-1. Progress: https://student.blog.com/0.4-progress
-1. Release: https://student.blog.com/0.4-release
+2. Progress: TBD
+3. Release: TBD
 
 
 ***
