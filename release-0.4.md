@@ -283,7 +283,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. https://github.com/onlook-dev/onlook/pull/849
 
 ##### Blog Posts
 
