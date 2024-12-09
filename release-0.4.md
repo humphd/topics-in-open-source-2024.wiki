@@ -484,7 +484,7 @@ Add your information and links below:
 
 1. Planning: <https://aryank1511.hashnode.dev/release-4-p1>
 2. Progress: <https://aryank1511.hashnode.dev/release-4-p2>
-3. Release: TBD
+3. Release: <https://aryank1511.hashnode.dev/release-4-p3>
 
 ***
 #### [vinhyan](https://github.com/vinhyan) - Vinh Nhan
