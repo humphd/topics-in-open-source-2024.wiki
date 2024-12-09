@@ -531,7 +531,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-* TBD
+* [TBD](https://github.com/litecanvas/games/pull/2)
 
 ##### Blog Posts
 
