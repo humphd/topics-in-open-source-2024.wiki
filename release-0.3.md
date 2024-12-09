@@ -581,3 +581,19 @@ Add your information and links below:
 * [feat: Extract email generation](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/pull/4)
 #### Blog
 * [Implementing and Integrating Email Automation in a Python Timesheet Project](https://dev.to/fahadalikhanca/implementing-and-integrating-email-automation-in-a-python-timesheet-project-4bbb)
+
+#### [rong chen](https://github.com/Elisassa) - Uday Rana
+
+##### Issues
+
+* https://github.com/HeyPuter/puter/issues/950
+
+##### Pull Requests
+
+* https://github.com/HeyPuter/puter/pull/1019
+
+##### Blog Posts
+
+* https://dev.to/elisassa/facing-overwhelm-and-overcoming-procrastination-in-release-03-5cjl
+
+***
