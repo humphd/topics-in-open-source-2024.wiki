@@ -531,13 +531,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-* [TBD](https://github.com/litecanvas/games/pull/2)
+* https://github.com/litecanvas/games/pull/2
 
 ##### Blog Posts
 
 1. Planning: [The Plan](https://dev.to/cduarte3/release-04-the-plan-3hfi)
 2. Progress: [Progress Report](https://dev.to/cduarte3/release-04-progress-report-2cn5)
-3. Release: TBD
+3. Release: [Final PR](https://dev.to/cduarte3/release-04-final-pr-23mj)
 
 ***
 
