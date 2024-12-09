@@ -289,7 +289,7 @@ Add your information and links below:
 
 1. Planning: [A Final Challenge: The Planning Phase](https://dev.to/cleobnvntra/a-final-challenge-the-planning-phase-2p10)
 2. Progress: [A Final Challenge: The Progress](https://dev.to/cleobnvntra/a-final-challenge-the-progress-4dn7)
-3. Release: TBD
+3. Release: [A Final Challenge: Release](https://dev.to/cleobnvntra/a-final-challenge-release-2a50)
 
 ---
 
