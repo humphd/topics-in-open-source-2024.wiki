@@ -540,3 +540,19 @@ Add your information and links below:
 3. Release: TBD
 
 ***
+
+#### [uday-rana](https://github.com/uday-rana) - Uday Rana
+
+##### Issues
+
+* [cli/cli/issues/10038](https://github.com/cli/cli/issues/10038)
+
+##### Pull Requests
+
+1. [cli/cli/pull/10043](https://github.com/cli/cli/pull/10043)
+
+##### Blog Posts
+
+1. Planning: TBD
+1. Progress: TBD
+1. Release: TBD
