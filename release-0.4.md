@@ -482,9 +482,9 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: <https://aryank1511.hashnode.dev/release-4-p1>
-2. Progress: <https://aryank1511.hashnode.dev/release-4-p2>
-3. Release: <https://aryank1511.hashnode.dev/release-4-p3>
+1. Planning: <https://aryank1511.hashnode.dev/osd600-21>
+2. Progress: <https://aryank1511.hashnode.dev/osd600-20>
+3. Release: <https://aryank1511.hashnode.dev/osd600-19>
 
 ***
 #### [vinhyan](https://github.com/vinhyan) - Vinh Nhan
