@@ -555,8 +555,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: TBD
-1. Progress: TBD
+1. Planning: Skipped - talked about my plans in my 0.3 blog post
+1. Progress: [Doing More Open Source Stuff: Making Up For Lost Time](https://dev.to/udayrana/doing-more-open-source-stuff-making-up-for-lost-time-3ol2)
 1. Release: TBD
 
 ***
