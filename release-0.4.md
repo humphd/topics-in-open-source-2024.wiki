@@ -570,10 +570,12 @@ Add your information and links below:
 ##### Issues
 
 * [Issue 1](https://github.com/daabChingrii/website/issues/15)
+* [Issue 2](https://github.com/daabChingrii/website/issues/34)
 
 ##### Pull Requests
 
 1. [PR1](https://github.com/daabChingrii/website/pull/33)
+2. [PR2](https://github.com/daabChingrii/website/pull/35)
 
 ##### Blog Posts
 
