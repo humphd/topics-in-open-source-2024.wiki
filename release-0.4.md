@@ -317,17 +317,17 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/React-ChatBotify-Plugins/input-validator/issues/3
+* [Issue](https://github.com/React-ChatBotify-Plugins/input-validator/issues/3)
 
 ##### Pull Requests
 
-1. https://github.com/React-ChatBotify-Plugins/input-validator/pull/4
+1. [PR](https://github.com/React-ChatBotify-Plugins/input-validator/pull/4)
 
 ##### Blog Posts
 
 1. Planning: [Blog](https://dev.to/tasbi03/charting-the-course-for-04-setting-sail-for-success-3pcn)
 1. Progress: [Blog](https://dev.to/tasbi03/week-2-blog-progress-report-on-04-25md)
-1. Release: [TBD]()
+1. Release: [Blog](https://dev.to/tasbi03/the-final-voyage-conquering-input-validation-and-charting-new-paths-2bma)
 ***
 
 #### [peterdanwan](https://github.com/peterdanwan) - Peter Wan
