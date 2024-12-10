@@ -200,6 +200,7 @@ Add your information and links below:
 ##### Issues
 
 - https://github.com/Orange-OpenSource/hurl/issues/2144
+- https://github.com/Orange-OpenSource/hurl/issues/3504
 
 ##### Pull Requests
 
@@ -210,7 +211,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/theoforger/december-surely-looks-busy-139f
-2. Progress:
+2. Progress: https://dev.to/theoforger/december-is-going-well-54an
 3. Release:
 
 ---
