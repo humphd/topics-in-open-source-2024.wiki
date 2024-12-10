@@ -580,7 +580,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Blog1](https://dev.to/msaluja/planning-document-for-issue-15-features-section-improvement-54cj)
-1. Progress: TBD
+1. Progress: [Blog2](https://dev.to/msaluja/week-2-progress-update-1fn2)
 1. Release: TBD
 
 
