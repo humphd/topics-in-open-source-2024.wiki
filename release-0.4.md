@@ -387,8 +387,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/arilloid/the-open-source-finale-pt1-4kkf
-2. Progress: TBD
-3. Release: TBD
+2. Progress: https://dev.to/arilloid/the-open-source-finale-pt-2-39m3
+3. Release: 
 
 
 ***
