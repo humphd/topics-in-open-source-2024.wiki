@@ -404,7 +404,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. https://github.com/bodonovan/wordle_cheat/pull/8
+2. https://github.com/bodonovan/wordle_cheat/pull/9
 
 ##### Blog Posts
 
