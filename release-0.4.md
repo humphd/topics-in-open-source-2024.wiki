@@ -560,6 +560,7 @@ Add your information and links below:
 
 1. [cli/cli#10043](https://github.com/cli/cli/pull/10043)
 2. [mattermost/mattermost#29532](https://github.com/mattermost/mattermost/pull/29532)
+3. [mattermost/mattermost#29558](https://github.com/mattermost/mattermost/pull/29558)
 
 ##### Blog Posts
 
