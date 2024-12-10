@@ -546,6 +546,7 @@ Add your information and links below:
 ##### Issues
 
 * [cli/cli/issues/10038](https://github.com/cli/cli/issues/10038)
+* [mattermost/issues/29524](https://github.com/mattermost/mattermost/issues/29524)
 
 ##### Pull Requests
 
