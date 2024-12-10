@@ -225,7 +225,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/JabRef/jabref/pull/12022 ( Had to finish this PR from Release 0.2 before starting taking action on the second one)
+1. https://github.com/JabRef/jabref/pull/12022 ( Had to finish this from Release 0.2 before taking action on the second one)
 2. https://github.com/JabRef/jabref/pull/12266
 
 ##### Blog Posts
