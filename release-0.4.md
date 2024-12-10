@@ -492,11 +492,14 @@ Add your information and links below:
 
 ##### Issues
 
-* <https://github.com/CodeForPhilly/clean-and-green-philly/issues/1024>
+* <https://github.com/CodeForPhilly/clean-and-green-philly/issues/1024> - Code is ready but I'm unable to commit due to issue 1038 below.
+* <https://github.com/CodeForPhilly/clean-and-green-philly/issues/1038> - Prevents code commits. Waiting for maintainer's response.
+* <https://github.com/CodeForPhilly/clean-and-green-philly/issues/927> - Waiting for UX/UI team for page mockups.
+* <https://github.com/NirmalScaria/le-git-graph/issues/81>
 
 ##### Pull Requests
 
-* TBD
+* <https://github.com/NirmalScaria/le-git-graph/pull/88>
 
 ##### Blog Posts
 
