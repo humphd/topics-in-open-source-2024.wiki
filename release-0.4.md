@@ -599,3 +599,16 @@ Add your information and links below:
 1. Planning: Skipped due to not being able to complete it on time.
 2. Progress: [Blog1](https://dev.to/fahadalikhanca/finding-my-footing-in-open-source-timesheet-automation-51o)
 3. Release: [Blog(TBD)](TBD)
+
+#### [Rong Chen](https://github.com/Elisassa)
+
+##### Issue
+1. [Issue 1](https://github.com/josdem/vetlog-spring-boot/issues/444)
+
+##### Pull Request
+1. 
+
+##### Blogs
+
+1. Progress: 
+2. Release: 
