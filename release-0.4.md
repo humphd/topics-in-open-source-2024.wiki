@@ -220,17 +220,19 @@ Add your information and links below:
 
 ##### Issues
 
-1. https://github.com/JabRef/jabref/issues/12233
+1. https://github.com/JabRef/jabref/issues/11997 ( Had to close this issue before taking action on the second one )
+2. https://github.com/JabRef/jabref/issues/12233
 
 ##### Pull Requests
 
-1. https://github.com/JabRef/jabref/pull/12266
+1. https://github.com/JabRef/jabref/pull/12022 ( Had to finish this PR from Release 0.2 before starting taking action on the second one)
+2. https://github.com/JabRef/jabref/pull/12266
 
 ##### Blog Posts
 
 1. Planning: [Final Chapter: Part 1](https://dev.to/amullagaliev/osd-final-chapter-part-1-4a8i)
 2. Progress: [Final Chapter: Part 2](https://dev.to/amullagaliev/osd-final-chapter-part-2-584a)
-3. Release:
+3. Release: [Final Chapter: Part 3](https://dev.to/amullagaliev/osd-final-chapter-part-3-235l)
 ---
 
 #### [aamfahim](https://github.com/aamfahim) - Abdullah Al Mamun Fahim
