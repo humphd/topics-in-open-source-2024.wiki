@@ -551,6 +551,7 @@ Add your information and links below:
 
 * [cli/cli#10038](https://github.com/cli/cli/issues/10038)
 * [mattermost/mattermost#29524](https://github.com/mattermost/mattermost/issues/29524)
+* [mattermost/mattermost/#29548](https://github.com/mattermost/mattermost/issues/29548)
 
 ##### Pull Requests
 
