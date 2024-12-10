@@ -398,6 +398,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/bodonovan/wordle_cheat/issues/2
+* https://github.com/bodonovan/wordle_cheat/issues/6
 
 ##### Pull Requests
 
