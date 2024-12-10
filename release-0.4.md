@@ -546,17 +546,17 @@ Add your information and links below:
 
 ##### Issues
 
-* [cli/cli/issues/10038](https://github.com/cli/cli/issues/10038)
-* [mattermost/issues/29524](https://github.com/mattermost/mattermost/issues/29524)
+* [cli/cli#10038](https://github.com/cli/cli/issues/10038)
+* [mattermost/mattermost#29524](https://github.com/mattermost/mattermost/issues/29524)
 
 ##### Pull Requests
 
-1. [cli/cli/#10043](https://github.com/cli/cli/pull/10043)
-2. [mattermost/mattermost/#29532](https://github.com/mattermost/mattermost/pull/29532)
+1. [cli/cli#10043](https://github.com/cli/cli/pull/10043)
+2. [mattermost/mattermost#29532](https://github.com/mattermost/mattermost/pull/29532)
 
 ##### Blog Posts
 
-1. Planning: Skipped - Talked about my plans in my 0.3 blog post
+1. Planning: Skipped - Ended up talking about my plans in my 0.3 blog post
 1. Progress: [Doing More Open Source Stuff: Making Up For Lost Time](https://dev.to/udayrana/doing-more-open-source-stuff-making-up-for-lost-time-3ol2)
 1. Release: TBD
 
