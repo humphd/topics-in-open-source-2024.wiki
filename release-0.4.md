@@ -461,13 +461,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBD
+1. https://github.com/tarasglek/chatcraft.org/pull/759
 
 ##### Blog Posts
 
 1. Planning: [Plan](https://dev.to/jinger-ale/project-chronicles-release-04-58g8)
-2. Progress: TBD
-3. Release: TBD
+2. Progress: [Progress](https://dev.to/jinger-ale/project-chronicles-release-04-part-2-330a)
+3. Release: [Release](https://dev.to/jinger-ale/project-chronicles-release-04-final-31b0)
 
 ***
 
