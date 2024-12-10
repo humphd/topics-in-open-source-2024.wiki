@@ -556,3 +556,22 @@ Add your information and links below:
 1. Planning: TBD
 1. Progress: TBD
 1. Release: TBD
+
+#### [Madhur Saluja](https://github.com/MadhurSaluja) - Madhur Saluja
+
+##### Issues
+
+* [Issue 1](https://github.com/daabChingrii/website/issues/15)
+
+##### Pull Requests
+
+1. [PR1](https://github.com/daabChingrii/website/pull/33)
+
+##### Blog Posts
+
+1. Planning: [Blog1](https://dev.to/msaluja/planning-document-for-issue-15-features-section-improvement-54cj)
+1. Progress: TBD
+1. Release: TBD
+
+
+
