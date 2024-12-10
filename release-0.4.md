@@ -583,5 +583,17 @@ Add your information and links below:
 1. Progress: [Blog2](https://dev.to/msaluja/week-2-progress-update-1fn2)
 1. Release: TBD
 
+***
 
+#### [Fahad Ali Khan](https://github.com/Fahad-Ali-Khan-ca)
 
+##### Issue
+1. [Issue 1](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/issues/1)
+
+##### Pull Request
+1. [PR1](https://github.com/Krish-Bhalala/Academic-Learning-Centre-Admin-Scripts/pull/6)
+
+##### Blogs
+1. Planning: Skipped due to not being able to complete it on time.
+2. Progress: [Blog1](https://dev.to/fahadalikhanca/finding-my-footing-in-open-source-timesheet-automation-51o)
+3. Release: [Blog(TBD)](TBD)
