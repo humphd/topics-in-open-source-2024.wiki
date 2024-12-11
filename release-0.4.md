@@ -390,7 +390,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/arilloid/the-open-source-finale-pt1-4kkf
 2. Progress: https://dev.to/arilloid/the-open-source-finale-pt-2-39m3
-3. Release: 
+3. Release: https://dev.to/arilloid/the-open-source-finale-pt-3-5b1l
 
 
 ***
