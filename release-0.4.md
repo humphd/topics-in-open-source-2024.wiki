@@ -453,7 +453,7 @@ Add your information and links below:
 
 1. Planning: [Plan](https://dev.to/ajogseneca/topics-in-open-source-final-run--44g2)
 2. Progress: [Progress](https://dev.to/ajogseneca/topics-in-open-source-final-run-part-2-progress-5dp4)
-3. Release: TBD
+3. Release: [Release](https://dev.to/ajogseneca/topics-in-open-source-final-run-part-3-release-3lk5)
 
 ***
 
