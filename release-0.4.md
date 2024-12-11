@@ -509,7 +509,7 @@ Add your information and links below:
 
 1. Planning: <https://dev.to/vinhyan/contributing-to-open-source-part-1-the-planning-stage-300o>
 2. Progress: <https://dev.to/vinhyan/contributing-to-open-source-part-2-progress-update-22je>
-3. Release: TBD
+3. Release: <https://dev.to/vinhyan/contributing-to-open-source-part-3-adopting-a-new-project-and-final-reflections-37e3>
 
 ***
 
