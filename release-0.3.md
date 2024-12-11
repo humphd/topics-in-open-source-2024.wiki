@@ -597,3 +597,22 @@ Add your information and links below:
 * https://dev.to/elisassa/facing-overwhelm-and-overcoming-procrastination-in-release-03-5cjl
 
 ***
+
+
+#### [Inderpreet Singh Parmar](https://github.com/InderParmar) - Inder Parmar
+
+##### Issues
+
+* https://github.com/harshmangalam/event-blend-frontend/issues/62
+* https://github.com/harshmangalam/event-blend-frontend/issues/78#issuecomment-2526340489
+
+##### Pull Requests
+
+* https://github.com/harshmangalam/event-blend-frontend/pull/121#issuecomment-2535336565 
+* working on it with the maintainer
+
+##### Blog Posts
+
+* TBD
+
+***
