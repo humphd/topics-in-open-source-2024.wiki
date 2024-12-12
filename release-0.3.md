@@ -613,6 +613,5 @@ Add your information and links below:
 
 ##### Blog Posts
 
-* https://dev.to/inder4code/simplifying-event-creation-adding-a-dedicated-button-for-group-admins-4c4h
-
+* https://dev.to/inder4code/enhancing-event-management-adding-date-and-time-features-in-open-source-3hhd
 ***
