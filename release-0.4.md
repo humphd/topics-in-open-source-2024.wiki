@@ -615,5 +615,5 @@ Add your information and links below:
 
 ##### Blogs
 
-1. Progress: 
-2. Release: 
+1. Progress: [Progress](https://dev.to/elisassa/bootstrap-3-to-5-jo9)
+2. Release:  [Release](https://dev.to/elisassa/final-update-failed-to-release-5hh3)
