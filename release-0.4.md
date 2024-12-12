@@ -310,7 +310,7 @@ Add your information and links below:
 
 1. Planning: [Planning Phase](https://dev.to/aldrin312/planning-phase-1mfl)
 2. Progress: [The Progress](https://dev.to/aldrin312/the-progress-kd2)
-3. Release: TBD
+3. Release: [The Release](https://dev.to/aldrin312/the-final-release-5d2m)
 
 ---
 
