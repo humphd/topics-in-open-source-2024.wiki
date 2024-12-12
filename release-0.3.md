@@ -604,12 +604,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/harshmangalam/event-blend-frontend/issues/62
-* https://github.com/harshmangalam/event-blend-frontend/issues/78#issuecomment-2526340489
+* https://github.com/harshmangalam/event-blend-frontend/issues/65#issuecomment-2536545602
 
 ##### Pull Requests
 
 * https://github.com/harshmangalam/event-blend-frontend/pull/121#issuecomment-2535336565 
-* working on it with the maintainer
+* https://github.com/harshmangalam/event-blend-frontend/pull/123
 
 ##### Blog Posts
 
