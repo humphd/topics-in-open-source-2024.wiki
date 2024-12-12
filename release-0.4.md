@@ -617,3 +617,16 @@ Add your information and links below:
 
 1. Progress: [Progress](https://dev.to/elisassa/bootstrap-3-to-5-jo9)
 2. Release:  [Release](https://dev.to/elisassa/final-update-failed-to-release-5hh3)
+
+
+#### [Inderpreet Singh Parmar](https://github.com/InderParmar)
+
+##### Issue
+1. [Issue 1](https://github.com/harshmangalam/event-blend-frontend/issues/78)
+
+##### Pull Request
+1. https://github.com/harshmangalam/event-blend-frontend/pull/122#pullrequestreview-2497540388
+
+##### Blogs
+
+1. TBD
