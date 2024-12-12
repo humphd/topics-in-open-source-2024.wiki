@@ -629,4 +629,4 @@ Add your information and links below:
 
 ##### Blogs
 
-1. TBD
+1. https://dev.to/inder4code/simplifying-event-creation-adding-a-dedicated-button-for-group-admins-4c4h
