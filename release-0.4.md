@@ -526,8 +526,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: [Planning Minesweeper](https://dev.to/add00_3/planning-minesweeper-foh)
-2. Progress: TBD
-3. Release: TBD
+2. Progress: [Minesweeper Progress](https://dev.to/add00_3/minesweeper-progress-1974)
+3. Release: [Minesweeper Release](https://dev.to/add00_3/minesweeper-release-k6h)
 
 ***
 
