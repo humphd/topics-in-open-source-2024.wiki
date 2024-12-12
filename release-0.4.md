@@ -568,7 +568,7 @@ Add your information and links below:
 1. Progress: [Doing More Open Source Stuff: Making Up For Lost Time](https://dev.to/udayrana/doing-more-open-source-stuff-making-up-for-lost-time-3ol2)
 2. Planning: [My Goals Working On Open Source](https://dev.to/udayrana/my-goals-working-on-open-source-4m42)
     - I skipped this at first but then wrote it after my progress post because I thought it was important to lay out my goals.
-3. Release: [Looking Back On My Work](https://dev.to/udayrana/looking-back-on-my-work-32ed-temp-slug-1724702?preview=51c11dd5b6e735b4b16aad4be767a8e4b07b18ac352a0c3afd6555bb79d50a681dfbcc139cf72b142d8ebdd87fbdbea5065db117a02078ad126fb019)
+3. Release: [Looking Back On My Work](https://dev.to/udayrana/looking-back-on-my-work-50ad)
 
 ***
 
