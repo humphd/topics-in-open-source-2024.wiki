@@ -212,7 +212,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/theoforger/december-surely-looks-busy-139f
 2. Progress: https://dev.to/theoforger/december-is-going-well-54an
-3. Release:
+3. Release: https://dev.to/theoforger/december-so-far-recap-4kce
 
 ---
 
