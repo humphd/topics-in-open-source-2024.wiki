@@ -603,7 +603,7 @@ Add your information and links below:
 ##### Blogs
 1. Planning: Skipped due to not being able to complete it on time.
 2. Progress: [Blog1](https://dev.to/fahadalikhanca/finding-my-footing-in-open-source-timesheet-automation-51o)
-3. Release: [Blog(TBD)](TBD)
+3. Release: [Blog](https://dev.to/fahadalikhanca/delivering-a-production-ready-timesheet-automation-and-emailing-solution-265c)
 
 #### [Rong Chen](https://github.com/Elisassa)
 
